@@ -27,6 +27,83 @@ const MOBILE_RE = /^[6-9]\d{9}$/;
 const EMAIL_RE  = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const PAN_RE    = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
 const PIN_RE    = /^\d{6}$/;
+const MAX_FIELD_LENGTHS = {
+  fullName: 120,
+  email: 254,
+  address: 200,
+  city: 100,
+  state: 100,
+};
+const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
+const RATE_LIMIT_MAX_REQUESTS = 5;
+const requestLog = new Map();
+
+function sendJson(res, status, payload) {
+  res.statusCode = status;
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.end(JSON.stringify(payload));
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#039;');
+}
+
+function getClientIp(req) {
+  const forwarded = req.headers['x-forwarded-for'];
+  return typeof forwarded === 'string'
+    ? forwarded.split(',')[0].trim()
+    : req.socket?.remoteAddress || 'unknown';
+}
+
+function isAllowedOrigin(origin) {
+  if (!origin) return true;
+
+  const localOrigin = /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
+  const productionOrigins = new Set([
+    'https://kshamtalaya.org',
+    'https://www.kshamtalaya.org',
+  ]);
+  const deploymentOrigin = process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : null;
+
+  return localOrigin.test(origin)
+    || productionOrigins.has(origin)
+    || origin === deploymentOrigin;
+}
+
+function applyCors(req, res) {
+  const origin = req.headers.origin;
+  if (!isAllowedOrigin(origin)) return false;
+
+  if (origin) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+  }
+  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  return true;
+}
+
+function isRateLimited(ip) {
+  const now = Date.now();
+  const recent = (requestLog.get(ip) || [])
+    .filter(time => now - time < RATE_LIMIT_WINDOW_MS);
+
+  if (recent.length >= RATE_LIMIT_MAX_REQUESTS) {
+    requestLog.set(ip, recent);
+    return true;
+  }
+
+  recent.push(now);
+  requestLog.set(ip, recent);
+  return false;
+}
 
 function trimStr(v) {
   return typeof v === 'string' ? v.trim() : '';
@@ -45,6 +122,8 @@ function validateDonor(body) {
   const fullName = trimStr(body.fullName);
   if (!fullName) {
     errors.push({ field: 'fullName', message: 'Full name is required.' });
+  } else if (fullName.length > MAX_FIELD_LENGTHS.fullName) {
+    errors.push({ field: 'fullName', message: 'Full name is too long.' });
   }
 
   // Mobile
@@ -57,24 +136,32 @@ function validateDonor(body) {
   const email = trimStr(body.email).toLowerCase();
   if (!EMAIL_RE.test(email)) {
     errors.push({ field: 'email', message: 'A valid email address is required.' });
+  } else if (email.length > MAX_FIELD_LENGTHS.email) {
+    errors.push({ field: 'email', message: 'Email address is too long.' });
   }
 
   // Address Line 1
   const address1 = trimStr(body.address1);
   if (!address1) {
     errors.push({ field: 'address1', message: 'Address Line 1 is required.' });
+  } else if (address1.length > MAX_FIELD_LENGTHS.address) {
+    errors.push({ field: 'address1', message: 'Address Line 1 is too long.' });
   }
 
   // City
   const city = trimStr(body.city);
   if (!city) {
     errors.push({ field: 'city', message: 'City or Town is required.' });
+  } else if (city.length > MAX_FIELD_LENGTHS.city) {
+    errors.push({ field: 'city', message: 'City or Town is too long.' });
   }
 
   // State
   const state = trimStr(body.state);
   if (!state) {
     errors.push({ field: 'state', message: 'State is required.' });
+  } else if (state.length > MAX_FIELD_LENGTHS.state) {
+    errors.push({ field: 'state', message: 'State is too long.' });
   }
 
   // PIN Code
@@ -97,7 +184,7 @@ function validateDonor(body) {
       mobile,
       email,
       address1,
-      address2: trimStr(body.address2),
+      address2: trimStr(body.address2).slice(0, MAX_FIELD_LENGTHS.address),
       city,
       state,
       pinCode,
@@ -172,6 +259,18 @@ async function sendNotification(record) {
     timeStyle: 'medium',
     timeZone: 'Asia/Kolkata',
   });
+  const safe = {
+    donationRef: escapeHtml(record.donationRef),
+    fullName: escapeHtml(record.fullName),
+    mobile: escapeHtml(record.mobile),
+    email: escapeHtml(record.email),
+    address1: escapeHtml(record.address1),
+    address2: escapeHtml(record.address2),
+    city: escapeHtml(record.city),
+    state: escapeHtml(record.state),
+    pinCode: escapeHtml(record.pinCode),
+    submittedAt: escapeHtml(submittedAt),
+  };
 
   const html = `
     <div style="font-family:Arial,sans-serif;max-width:640px;margin:0 auto;border:1px solid #e0e0e0;border-radius:12px;overflow:hidden;">
@@ -183,7 +282,7 @@ async function sendNotification(record) {
         <table style="width:100%;border-collapse:collapse;font-size:14px;">
           <tr style="border-bottom:1px solid #f0f0f0;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;width:40%;">Donation Reference</td>
-            <td style="padding:10px 8px;color:#08B9DB;font-weight:bold;">${record.donationRef}</td>
+            <td style="padding:10px 8px;color:#08B9DB;font-weight:bold;">${safe.donationRef}</td>
           </tr>
           <tr style="border-bottom:1px solid #f0f0f0;background:#f9f9f9;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;">Donation Amount</td>
@@ -191,19 +290,19 @@ async function sendNotification(record) {
           </tr>
           <tr style="border-bottom:1px solid #f0f0f0;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;">Full Legal Name</td>
-            <td style="padding:10px 8px;font-weight:bold;">${record.fullName}</td>
+            <td style="padding:10px 8px;font-weight:bold;">${safe.fullName}</td>
           </tr>
           <tr style="border-bottom:1px solid #f0f0f0;background:#f9f9f9;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;">Mobile Number</td>
-            <td style="padding:10px 8px;">+91 ${record.mobile}</td>
+            <td style="padding:10px 8px;">+91 ${safe.mobile}</td>
           </tr>
           <tr style="border-bottom:1px solid #f0f0f0;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;">Email Address</td>
-            <td style="padding:10px 8px;"><a href="mailto:${record.email}">${record.email}</a></td>
+            <td style="padding:10px 8px;"><a href="mailto:${safe.email}">${safe.email}</a></td>
           </tr>
           <tr style="border-bottom:1px solid #f0f0f0;background:#f9f9f9;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;">Billing Address</td>
-            <td style="padding:10px 8px;">${record.address1}${record.address2 ? '<br>' + record.address2 : ''}<br>${record.city}, ${record.state} — ${record.pinCode}</td>
+            <td style="padding:10px 8px;">${safe.address1}${safe.address2 ? '<br>' + safe.address2 : ''}<br>${safe.city}, ${safe.state} — ${safe.pinCode}</td>
           </tr>
           <tr style="border-bottom:1px solid #f0f0f0;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;">PAN (Masked)</td>
@@ -215,7 +314,7 @@ async function sendNotification(record) {
           </tr>
           <tr style="border-bottom:1px solid #f0f0f0;">
             <td style="padding:10px 8px;font-weight:bold;color:#555;">Submission Date & Time</td>
-            <td style="padding:10px 8px;">${submittedAt}</td>
+            <td style="padding:10px 8px;">${safe.submittedAt}</td>
           </tr>
           <tr>
             <td style="padding:10px 8px;font-weight:bold;color:#555;">Payment Status</td>
@@ -246,24 +345,29 @@ async function sendNotification(record) {
 /* -- Handler -- */
 
 export default async function handler(req, res) {
-  // CORS headers
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  if (!applyCors(req, res)) {
+    return sendJson(res, 403, { success: false, error: 'Origin not allowed.' });
+  }
 
   if (req.method === 'OPTIONS') {
-    return res.status(200).end();
+    res.statusCode = 204;
+    return res.end();
   }
 
   if (req.method !== 'POST') {
-    return res.status(405).json({ success: false, error: 'Method not allowed' });
+    return sendJson(res, 405, { success: false, error: 'Method not allowed' });
+  }
+
+  if (isRateLimited(getClientIp(req))) {
+    res.setHeader('Retry-After', String(RATE_LIMIT_WINDOW_MS / 1000));
+    return sendJson(res, 429, { success: false, error: 'Too many requests. Please try again later.' });
   }
 
   try {
     const { errors, data } = validateDonor(req.body);
 
     if (errors.length > 0) {
-      return res.status(400).json({ success: false, errors });
+      return sendJson(res, 400, { success: false, errors });
     }
 
     // Idempotency: check for submission key to prevent duplicates
@@ -299,7 +403,7 @@ export default async function handler(req, res) {
     } catch (emailErr) {
       // Email failed — record is preserved, but report to frontend
       console.error('Email notification failed:', emailErr.message);
-      return res.status(503).json({
+      return sendJson(res, 503, {
         success: false,
         error: `Your details have been recorded, but the email notification to ${adminEmail} could not be sent. Please retry or contact us directly at ${adminEmail}.`,
         donationRef,
@@ -307,7 +411,7 @@ export default async function handler(req, res) {
       });
     }
 
-    return res.status(200).json({
+    return sendJson(res, 200, {
       success: true,
       donationRef,
       recipientEmail: adminEmail,
@@ -315,7 +419,7 @@ export default async function handler(req, res) {
     });
   } catch (err) {
     console.error('Donation handler error:', err);
-    return res.status(500).json({
+    return sendJson(res, 500, {
       success: false,
       error: 'An unexpected error occurred. Please try again.',
     });

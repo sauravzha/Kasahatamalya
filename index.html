@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kshamtalaya</title>
   <meta name="description" content="Kshamtalaya is an Indian education non-profit working in tribal-rural and urban government schools across Rajasthan, Bihar, and Delhi. Every child realises their true potential through meaningful, relevant and compassionate education." />
+  <link rel="canonical" href="https://kshamtalaya.org/" />
   <meta name="keywords" content="Kshamtalaya, education, non-profit, India, Rajasthan, Bihar, Delhi, children, schools, potential" />
   <meta property="og:title" content="Kshamtalaya - Abode of Potential" />
   <meta property="og:description" content="Every child realises their true potential through meaningful, relevant and compassionate education." />
@@ -17,6 +18,9 @@
   <link rel="stylesheet" href="/css/components.css" />
   <link rel="stylesheet" href="/css/animations.css" />
   <link rel="stylesheet" href="/css/enhancements.css" />
+  <link rel="stylesheet" href="/css/programs-section.css" />
+  <link rel="stylesheet" href="/css/annual-impact.css" />
+  <link rel="stylesheet" href="/css/approach-section.css" />
   <!-- Preconnect for Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -328,433 +332,748 @@
       </div>
     </section>
 
-    <section class="section doodle-bg" id="approach" aria-label="Our Approach">
-      <!-- Section Doodles -->
-      <svg class="section-doodle section-doodle--bob1" style="top: 10%; right: 5%; width: 50px;" viewBox="0 0 50 50" aria-hidden="true">
-        <polygon points="25,2 30,18 48,18 34,28 38,45 25,35 12,45 16,28 2,18 20,18" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg class="section-doodle section-doodle--bob2" style="bottom: 15%; left: 3%; width: 35px;" viewBox="0 0 35 35" aria-hidden="true">
-        <circle cx="17.5" cy="17.5" r="14" fill="none" stroke="#4FB6E8" stroke-width="2" stroke-dasharray="5 5"/>
-      </svg>
-      <svg class="section-doodle section-doodle--bob3" style="top: 50%; right: 2%; width: 28px;" viewBox="0 0 28 28" aria-hidden="true">
-        <path d="M5 23 L14 5 L23 23" fill="none" stroke="#FF6F59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-header__eyebrow">Our Approach</div>
-          <h2 class="section-header__title">A <span class="doodle-highlight">3-Pronged<svg class="doodle-highlight__circle" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="100" cy="40" rx="95" ry="35" fill="none" stroke="#FFC72C" stroke-width="2.5" stroke-linecap="round" class="doodle-circle-draw" opacity="0.5"/></svg></span> Approach</h2>
-          <p class="section-header__desc">
-            After 10 years of working across 3 geographies, Kshamtalaya has arrived at a 3-Pronged approach to inch closer to our vision of Holistic Growth of Child through Learning, Well-Being and Governance.
-          </p>
-          <img loading="lazy" src="/assets/approach.png" alt="Child learning on a blackboard" style="width: 100%; max-width: 800px; height: auto; border-radius: 16px; margin: 2.5rem auto 0; display: block; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 3px solid var(--color-teal);" />
-        </div>
-        <style>
-          .approach-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-          }
-          .premium-approach-card {
-            position: relative;
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.95) 0%, rgba(245, 245, 245, 0.8) 100%);
-            backdrop-filter: blur(16px);
-            border-radius: 16px;
-            padding: 1.5rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03), inset 0 0 0 1px rgba(255,255,255,0.8);
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            overflow: hidden;
-            border-top: 4px solid var(--card-color);
-            z-index: 1;
-          }
-          .premium-approach-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.08), inset 0 0 0 2px var(--card-color);
-            background: rgba(255,255,255,1);
-            z-index: 2;
-          }
-          .approach-number {
-            font-family: var(--font-heading);
-            font-size: 4rem;
-            font-weight: 900;
-            line-height: 0.8;
-            color: var(--card-color);
-            opacity: 0.05;
-            position: absolute;
-            right: -0.5rem;
-            bottom: -0.5rem;
-            z-index: 0;
-            transition: all 0.5s ease;
-          }
-          .premium-approach-card:hover .approach-number {
-            opacity: 0.12;
-            transform: scale(1.1) translate(-5px, -5px);
-          }
-          .approach-header {
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-            position: relative;
-            z-index: 1;
-          }
-          .approach-icon-wrap {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 48px;
-            height: 48px;
-            flex-shrink: 0;
-            border-radius: 12px;
-            background: linear-gradient(135deg, var(--card-color) 0%, rgba(255,255,255,0.5) 100%);
-            color: white;
-            font-size: 1.5rem;
-            font-weight: 800;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            z-index: 1;
-            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-          }
-          .premium-approach-card:hover .approach-icon-wrap {
-            transform: rotate(-10deg) scale(1.05);
-          }
-          .approach-title { font-size: 1.15rem; font-weight: 800; color: var(--color-charcoal); line-height: 1.2; margin: 0; }
-          .approach-subtitle { font-size: 0.85rem; font-weight: 700; color: var(--card-color); margin-top: 0.25rem; }
-          .approach-content { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; }
-          .approach-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.4rem; }
-          .approach-list li {
-            position: relative; padding-left: 1.2rem; font-size: 0.85rem; color: var(--color-text-secondary); line-height: 1.4;
-          }
-          .approach-list li::before {
-            content: '✓'; position: absolute; left: 0; top: 0; color: var(--card-color);
-            font-weight: 900; font-size: 0.9rem;
-          }
-        </style>
+    <section class="section approach-section" id="approach" aria-label="Our Approach">
+      <!-- Subtle Indian Folk & Mandala Background Linework -->
+      <div class="approach-bg-decor" aria-hidden="true">
+        <svg class="approach-decor-top-right" viewBox="0 0 280 280" fill="none">
+          <circle cx="240" cy="40" r="160" stroke="#08B4C9" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.16"/>
+          <circle cx="240" cy="40" r="110" stroke="#E8B34F" stroke-width="1.2" opacity="0.18"/>
+          <circle cx="240" cy="40" r="70" stroke="#073F40" stroke-width="1.2" stroke-dasharray="2 4" opacity="0.14"/>
+          <path d="M160 40 Q240 -40 240 40 Q240 120 160 40" stroke="#E8B34F" stroke-width="1" opacity="0.15"/>
+          <path d="M240 -40 Q320 40 240 40 Q160 40 240 -40" stroke="#08B4C9" stroke-width="1" opacity="0.15"/>
+        </svg>
+        <svg class="approach-decor-bottom-left" viewBox="0 0 260 260" fill="none">
+          <circle cx="20" cy="240" r="150" stroke="#E8B34F" stroke-width="1.2" stroke-dasharray="5 7" opacity="0.15"/>
+          <circle cx="20" cy="240" r="100" stroke="#08B4C9" stroke-width="1.2" opacity="0.16"/>
+          <circle cx="20" cy="240" r="60" stroke="#073F40" stroke-width="1" opacity="0.12"/>
+        </svg>
+      </div>
 
-        <div class="approach-grid" data-stagger>
-          <!-- 1. Demonstrate -->
-          <div class="reveal premium-approach-card" style="--card-color: #38B6FF;">
-            <div class="approach-header">
-              <div class="approach-icon-wrap" style="background: linear-gradient(135deg, #38B6FF, #0077B6);">1</div>
-              <div>
-                <h3 class="approach-title">Demonstrate & Support Excellence</h3>
-                <p class="approach-subtitle">in Learning, Governance & Well-being</p>
-              </div>
+      <div class="container">
+        <!-- ════ 1. EDITORIAL SECTION HEADER (2-COLUMN SPLIT) ════ -->
+        <div class="approach-header reveal">
+          <div class="approach-header__col-left">
+            <div class="approach-badge">
+              <span class="approach-badge__dot"></span>
+              OUR APPROACH / FRAMEWORK
             </div>
-            <div class="approach-content">
-              <ul class="approach-list">
-                <li><strong>100 Schools of Excellence</strong> within primary grade government schools</li>
-                <li>Increased child retention</li>
-                <li>Improved quality in learning & well-being</li>
-                <li>Increase in parental engagement in PTMs</li>
-                <li>Print-rich & learner centric classrooms</li>
-              </ul>
-            </div>
+            <h2 class="approach-header__title">
+              A <span class="approach-highlight">3-Pronged<svg class="approach-doodle-draw" viewBox="0 0 200 40" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M4 30 Q 100 38, 196 28" stroke="#E8B34F" stroke-width="3" stroke-linecap="round"/></svg></span> Approach
+            </h2>
           </div>
-          <!-- 2. Cultivate -->
-          <div class="reveal premium-approach-card" style="--card-color: #1CA6A0;">
-            <div class="approach-header">
-              <div class="approach-icon-wrap" style="background: linear-gradient(135deg, #1CA6A0, #0F6E69);">2</div>
-              <div>
-                <h3 class="approach-title">Cultivating Local Leadership</h3>
-              </div>
+
+          <div class="approach-header__col-right">
+            <div class="approach-model-meta">
+              <span class="approach-model-tag">THE KSHAMTALAYA MODEL</span>
             </div>
-            <div class="approach-content">
-              <ul class="approach-list">
-                <li>Cultivating a cadre of local Edu leaders as Community Mentors who support govt. schools builds foundational skills in primary grade students belonging to remote rural geographies</li>
-                <li>Cadre of govt. school teachers who are transformed to happy, purposeful & improved pedagogical leadership</li>
-                <li>Cadre of Learning Festival Community Leaders supporting students develop creative confidence and enhance their 21st century life skills through access to art, music, theatre, movement, game design and other art related mediums.</li>
-              </ul>
-            </div>
-          </div>
-          <!-- 3. Build -->
-          <div class="reveal premium-approach-card" style="--card-color: #FFC72C;">
-            <div class="approach-header">
-              <div class="approach-icon-wrap" style="background: linear-gradient(135deg, #FFC72C, #F9A825);">3</div>
-              <div>
-                <h3 class="approach-title">Building Systemic Excellence</h3>
-                <p class="approach-subtitle">in Policy & Reforms</p>
-              </div>
-            </div>
-            <div class="approach-content">
-              <ul class="approach-list">
-                <li>Supporting the state in the mission of NEP 2020's State Curriculum Framework</li>
-                <li>Advocating curriculum development & building a cadre of 100 Mentor Teachers for well-being curriculum to build happy schools.</li>
-                <li>Partnering with state to support Assessment CELL initiatives & Module Development for Teacher Education</li>
-              </ul>
+            <p class="approach-header__desc">
+              After 10 years of working across 3 geographies, Kshamtalaya has arrived at a 3-pronged approach to inch closer to its vision of holistic growth of the child through learning, well-being and governance.
+            </p>
+            <div class="approach-header__wave" aria-hidden="true">
+              <svg viewBox="0 0 160 16" fill="none">
+                <path d="M0 8 Q 20 0, 40 8 T 80 8 T 120 8 T 160 8" stroke="#08B4C9" stroke-width="1.8" stroke-linecap="round" opacity="0.4"/>
+              </svg>
             </div>
           </div>
         </div>
+
+        <!-- ════ 2. ADVANCED HERO COMPOSITION (ASYMMETRICAL LAYOUT) ════ -->
+        <div class="approach-hero-grid">
+          <!-- LEFT: Philosophy Card (The Child at the Centre) -->
+          <div class="approach-philosophy-card reveal">
+            <div class="philosophy-accent-strip"></div>
+            <div class="philosophy-card__inner">
+              <span class="philosophy-eyebrow">THE CHILD, AT THE CENTRE</span>
+              <h3 class="philosophy-title">Whole-child growth is never one-dimensional.</h3>
+              
+              <div class="philosophy-divider">
+                <span class="philosophy-divider__line"></span>
+                <span class="philosophy-divider__label">THREE CONNECTED FOUNDATIONS</span>
+                <span class="philosophy-divider__line"></span>
+              </div>
+
+              <!-- 3 Interactive Connected Foundations -->
+              <div class="philosophy-foundations" role="group" aria-label="Three Connected Foundations">
+                <!-- 01 Learning -->
+                <button type="button" class="foundation-pill foundation-pill--learning active" data-foundation="learning" aria-pressed="true">
+                  <span class="foundation-pill__num">01</span>
+                  <span class="foundation-pill__name">LEARNING</span>
+                  <span class="foundation-pill__indicator"></span>
+                </button>
+
+                <!-- 02 Well-being -->
+                <button type="button" class="foundation-pill foundation-pill--wellbeing" data-foundation="wellbeing" aria-pressed="false">
+                  <span class="foundation-pill__num">02</span>
+                  <span class="foundation-pill__name">WELL-BEING</span>
+                  <span class="foundation-pill__indicator"></span>
+                </button>
+
+                <!-- 03 Governance -->
+                <button type="button" class="foundation-pill foundation-pill--governance" data-foundation="governance" aria-pressed="false">
+                  <span class="foundation-pill__num">03</span>
+                  <span class="foundation-pill__name">GOVERNANCE</span>
+                  <span class="foundation-pill__indicator"></span>
+                </button>
+              </div>
+
+              <p class="philosophy-footnote">
+                These three dimensions form the child's protective ecosystem inside and outside the classroom.
+              </p>
+            </div>
+          </div>
+
+          <!-- RIGHT: Central Architectural Infographic Frame (STRICT IMAGE PRESERVATION) -->
+          <div class="approach-frame-wrap reveal">
+            <div class="approach-device-frame">
+              <!-- Frame Header / Bezel -->
+              <div class="device-frame__header">
+                <div class="device-frame__dots" aria-hidden="true">
+                  <span class="dot dot--red"></span>
+                  <span class="dot dot--yellow"></span>
+                  <span class="dot dot--green"></span>
+                </div>
+                <div class="device-frame__title">STRATEGIC LEARNING FRAMEWORK</div>
+                <div class="device-frame__tag">IMMUTABLE MODEL</div>
+              </div>
+
+              <!-- Screen Container housing untouched original infographic asset -->
+              <div class="device-frame__screen">
+                <img 
+                  loading="lazy" 
+                  src="/assets/approach.png" 
+                  alt="Kshamtalaya 3-Pronged Approach: Holistic Growth of Child through Learning, Well-Being and Governance" 
+                  class="approach-original-infographic"
+                />
+              </div>
+
+              <!-- Bottom Meta Bar of Frame -->
+              <div class="device-frame__footer">
+                <span class="device-frame__caption-left">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                  THE ORIGINAL 3-PRONGED FRAMEWORK
+                </span>
+                <span class="device-frame__caption-right">MODEL / 01—03</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ════ 3. TRANSIT CONNECTOR BAR ════ -->
+        <div class="approach-connector reveal" aria-hidden="true">
+          <div class="approach-connector__badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            HOW THE APPROACH COMES TO LIFE
+          </div>
+          <div class="approach-connector__line">
+            <span class="connector-track"></span>
+            <span class="connector-node connector-node--1" title="Pillar 01"></span>
+            <span class="connector-node connector-node--2" title="Pillar 02"></span>
+            <span class="connector-node connector-node--3" title="Pillar 03"></span>
+          </div>
+        </div>
+
+        <!-- ════ 4. THREE-PRONGED STRATEGY ARCHITECTURE ════ -->
+        <div class="approach-strategy-architecture reveal">
+          <div class="strategy-grid">
+            
+            <!-- PILLAR 01: BLUE (Demonstrate & Support Excellence) -->
+            <article class="strategy-pillar strategy-pillar--blue" data-pillar="01">
+              <div class="pillar-accent-bar"></div>
+              <div class="pillar-header">
+                <div class="pillar-number-badge">01</div>
+                <div class="pillar-title-wrap">
+                  <h4 class="pillar-title">Demonstrate & Support Excellence</h4>
+                  <span class="pillar-eyebrow">LEARNING / GOVERNANCE / WELL-BEING</span>
+                </div>
+              </div>
+              <div class="pillar-body">
+                <ul class="pillar-list">
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span><strong>100 Schools of Excellence</strong> within primary grade government schools</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Increased child retention</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Improved quality in learning & well-being</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Increase in parental engagement in PTMs</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Print-rich & learner centric classrooms</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Divider 1 -->
+            <div class="strategy-divider" aria-hidden="true"></div>
+
+            <!-- PILLAR 02: TEAL (Cultivating Local Leadership) -->
+            <article class="strategy-pillar strategy-pillar--teal" data-pillar="02">
+              <div class="pillar-accent-bar"></div>
+              <div class="pillar-header">
+                <div class="pillar-number-badge">02</div>
+                <div class="pillar-title-wrap">
+                  <h4 class="pillar-title">Cultivating Local Leadership</h4>
+                  <span class="pillar-eyebrow">GROWING LEADERS FROM WITHIN COMMUNITIES</span>
+                </div>
+              </div>
+              <div class="pillar-body">
+                <ul class="pillar-list">
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Cultivating a cadre of local Edu leaders as Community Mentors who support govt. schools builds foundational skills in primary grade students belonging to remote rural geographies</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Cadre of govt. school teachers who are transformed to happy, purposeful & improved pedagogical leadership</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Cadre of Learning Festival Community Leaders supporting students develop creative confidence and enhance their 21st century life skills through access to art, music, theatre, movement, game design and other art related mediums.</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Divider 2 -->
+            <div class="strategy-divider" aria-hidden="true"></div>
+
+            <!-- PILLAR 03: GOLD (Building Systemic Excellence) -->
+            <article class="strategy-pillar strategy-pillar--gold" data-pillar="03">
+              <div class="pillar-accent-bar"></div>
+              <div class="pillar-header">
+                <div class="pillar-number-badge">03</div>
+                <div class="pillar-title-wrap">
+                  <h4 class="pillar-title">Building Systemic Excellence</h4>
+                  <span class="pillar-eyebrow">POLICY / CURRICULUM / REFORMS</span>
+                </div>
+              </div>
+              <div class="pillar-body">
+                <ul class="pillar-list">
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Supporting the state in the mission of NEP 2020's State Curriculum Framework</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Advocating curriculum development & building a cadre of 100 Mentor Teachers for well-being curriculum to build happy schools.</span>
+                  </li>
+                  <li>
+                    <span class="pillar-bullet"></span>
+                    <span>Partnering with state to support Assessment CELL initiatives & Module Development for Teacher Education</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ════ 5. SECTION FOOTER STRIP ════ -->
+        <div class="approach-footer-strip reveal">
+          <div class="approach-strip__left">
+            <span class="strip-item">LEARNING</span>
+            <span class="strip-dot">·</span>
+            <span class="strip-item">WELL-BEING</span>
+            <span class="strip-dot">·</span>
+            <span class="strip-item">GOVERNANCE</span>
+          </div>
+          <div class="approach-strip__right">
+            <span>KSHAMTALAYA / OUR APPROACH</span>
+          </div>
+        </div>
+
       </div>
     </section>
-    <!-- PROGRAMS AT A GLANCE                     -->
+      </div>
+    </section>
     <!-- ════════════════════════════════════════ -->
-    
-    <section class="section section--cream doodle-bg" id="programs" aria-label="Our Programs">
-      <!-- Section Doodles -->
-      <svg class="section-doodle section-doodle--bob2" style="top: 5%; left: 4%; width: 42px;" viewBox="0 0 42 42" aria-hidden="true">
-        <rect x="6" y="6" width="30" height="30" rx="6" fill="none" stroke="#1CA6A0" stroke-width="2" transform="rotate(12 21 21)" stroke-dasharray="6 4"/>
+    <!-- LEARNING ECOSYSTEM — OUR PROGRAMS       -->
+    <!-- ════════════════════════════════════════ -->
+
+    <section class="eco-programs" id="programs" aria-label="Our Programs">
+      <!-- Hand-drawn decorative doodles -->
+      <svg class="eco-doodle" style="top: 6%; left: 3%; width: 36px;" viewBox="0 0 36 36" aria-hidden="true">
+        <path d="M18 3L21 13L31 13L23 19L26 29L18 23L10 29L13 19L5 13L15 13Z" fill="none" stroke="#FFC72C" stroke-width="1.5" stroke-linejoin="round"/>
       </svg>
-      <svg class="section-doodle section-doodle--bob1" style="bottom: 10%; right: 4%; width: 38px;" viewBox="0 0 38 38" aria-hidden="true">
-        <path d="M19 4 L22 14 L33 14 L24 20 L27 31 L19 25 L11 31 L14 20 L5 14 L16 14 Z" fill="none" stroke="#FFC72C" stroke-width="1.5" stroke-linejoin="round"/>
+      <svg class="eco-doodle" style="bottom: 12%; right: 3%; width: 28px;" viewBox="0 0 28 28" aria-hidden="true">
+        <circle cx="14" cy="14" r="11" fill="none" stroke="#9B51E0" stroke-width="1.5" stroke-dasharray="5 3"/>
       </svg>
-      <svg class="section-doodle section-doodle--bob3" style="top: 45%; right: 2%; width: 24px;" viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="12" r="10" fill="none" stroke="#FF6F59" stroke-width="1.5"/>
-        <circle cx="12" cy="12" r="5" fill="#FF6F59" opacity="0.15"/>
+      <svg class="eco-doodle" style="top: 35%; right: 5%; width: 22px;" viewBox="0 0 22 22" aria-hidden="true">
+        <rect x="4" y="4" width="14" height="14" rx="3" fill="none" stroke="#08B9DB" stroke-width="1.5" transform="rotate(15 11 11)"/>
       </svg>
-      
+      <svg class="eco-doodle" style="bottom: 25%; left: 5%; width: 20px;" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M10 2 Q16 6,10 10 Q4 14,10 18" fill="none" stroke="#F5913E" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+
       <div class="container">
-        <style>
-          .programs-header-layout {
-            display: flex; align-items: center; justify-content: center; gap: 2rem; 
-            max-width: 900px; margin: 0 auto 3rem; text-align: left; flex-wrap: wrap;
-          }
-          .programs-header-text { flex: 1; min-width: 300px; }
-          .programs-header-text .section-header__eyebrow { margin-left: 0; margin-right: 0; }
-          .programs-header-text .section-header__title { margin-left: 0; margin-right: 0; text-align: left; }
-          .programs-header-text .section-header__desc { margin-left: 0; margin-right: 0; text-align: left; }
-          .programs-header-image { flex: 0 0 250px; text-align: center; }
-          .programs-header-image img {
-            width: 100%; height: auto; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            transform: rotate(5deg); transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-          }
-          .programs-header-image img:hover { transform: rotate(0deg) scale(1.05); }
 
-          /* ── Modern Program Cards ── */
-          .prog-grid-alt {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-bottom: 3rem;
-          }
-          
-          .prog-card-alt {
-            display: flex;
-            flex-direction: column;
-            background: #fff;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.06);
-            text-decoration: none;
-            color: #333;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            position: relative;
-            border: 1px solid rgba(0,0,0,0.05);
-          }
-          
-          .prog-card-alt:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
-          }
-          
-          .prog-card-alt__image-wrapper {
-            width: 100%;
-            height: 220px;
-            overflow: hidden;
-            position: relative;
-          }
-          
-          .prog-card-alt__image-wrapper img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
-          }
-          
-          .prog-card-alt:hover .prog-card-alt__image-wrapper img {
-            transform: scale(1.08);
-          }
-          
-          .prog-card-alt__content {
-            padding: 2rem;
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-            background: #fff;
-          }
-          
-          .prog-card-alt__theme {
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            color: var(--theme-color);
-            margin-bottom: 0.5rem;
-            letter-spacing: 1px;
-          }
-          
-          .prog-card-alt__title {
-            font-family: 'Baloo 2', cursive;
-            font-size: 1.6rem;
-            line-height: 1.2;
-            margin-bottom: 1rem;
-            color: #1a1a1a;
-          }
-          
-          .prog-card-alt__location {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 0.85rem;
-            color: #666;
-            margin-bottom: 1rem;
-            font-weight: 600;
-          }
-          
-          .prog-card-alt__desc {
-            font-size: 0.95rem;
-            line-height: 1.6;
-            color: #555;
-            margin-bottom: 1.5rem;
-            flex: 1;
-          }
-          
-          .prog-card-alt__action {
-            font-weight: 700;
-            color: var(--theme-color);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-          }
-          
-          .prog-card-alt__action svg {
-            transition: transform 0.3s ease;
-          }
-          
-          .prog-card-alt:hover .prog-card-alt__action svg {
-            transform: translateX(6px);
-          }
-        </style>
-
-        <div class="reveal programs-header-layout">
-          <div class="programs-header-text">
-            <div class="section-header__eyebrow">What We Do</div>
-            <h2 class="section-header__title">Our <span class="doodle-highlight">Programs<svg class="doodle-highlight__squiggle" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 Q 25 2, 50 8 T 100 8 T 150 8 T 200 8" fill="none" stroke="#1CA6A0" stroke-width="3" stroke-linecap="round" class="doodle-squiggle-draw" opacity="0.4"/></svg></span></h2>
-            <p class="section-header__desc">
-              Five interconnected programs working across three approaches - Demonstration, 
-              Community Leadership, and Systems Excellence - all anchoring the child at the center.
-            </p>
-          </div>
-          <div class="programs-header-image">
-            <img loading="lazy" src="/assets/illustrations/3d_pencils.jpg" alt="Creative 3D Pencils" />
-          </div>
+        <!-- ═══ SECTION HEADER ═══ -->
+        <div class="eco-header reveal">
+          <div class="eco-header__badge">What We Do</div>
+          <h2 class="eco-header__title">
+            Our <span class="eco-header__title-accent">Programs<svg class="eco-header__title-squiggle" viewBox="0 0 200 16" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11 Q 50 3, 100 10 T 196 11" stroke="#FFC72C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/></svg></span>
+          </h2>
+          <p class="eco-header__desc">
+            Five interconnected programs working across three approaches — 
+            <strong>Demonstration</strong>, <strong>Community Leadership</strong>, and 
+            <strong>Systems Excellence</strong> — all anchoring the child at the center.
+          </p>
         </div>
 
-        <div class="prog-grid-alt">
-          
-          <!-- School Excellence Program -->
-          <a href="/programs/cell.html" class="prog-card-alt reveal" style="--theme-color: #1CA6A0;">
-            <div class="prog-card-alt__image-wrapper">
-              <img src="/assets/programs/joyful-learning.jpg" alt="School Excellence Program" loading="lazy">
+        <!-- ═══ INTERACTIVE ECOSYSTEM HUB (CENTERED TOP SHOWCASE) ═══ -->
+        <div class="eco-hub reveal">
+          <div class="eco-hub__inner">
+
+            <!-- Visual: Child at Center Ecosystem Diagram -->
+            <div class="eco-hub__visual">
+              <div class="eco-diagram" role="img" aria-label="Learning ecosystem diagram showing child at the center connected to three approaches">
+
+                <!-- Animated SVG connection rings -->
+                <svg class="eco-ring-svg" viewBox="0 0 400 400">
+                  <!-- Outer dashed orbit -->
+                  <circle cx="200" cy="200" r="145" fill="none" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.6"/>
+                  <!-- Inner soft halo -->
+                  <circle cx="200" cy="200" r="92" fill="none" stroke="#FFC72C" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.35"/>
+                  
+                  <!-- Curved connector arcs between approaches -->
+                  <!-- Top (Demonstration) to Bottom-Right (Community) -->
+                  <path class="eco-ring-path eco-ring-path--demo" d="M230 85 Q 360 160 320 270" />
+                  <!-- Bottom-Right (Community) to Bottom-Left (Systems) -->
+                  <path class="eco-ring-path eco-ring-path--comm" d="M280 340 Q 200 390 120 340" />
+                  <!-- Bottom-Left (Systems) to Top (Demonstration) -->
+                  <path class="eco-ring-path eco-ring-path--sys" d="M80 270 Q 40 160 170 85" />
+                  
+                  <!-- Spoke rays connecting Center to Nodes -->
+                  <path d="M200 142 L200 95" stroke="#F5913E" stroke-width="2" stroke-dasharray="3 3" opacity="0.45"/>
+                  <path d="M245 235 L285 275" stroke="#9B51E0" stroke-width="2" stroke-dasharray="3 3" opacity="0.45"/>
+                  <path d="M155 235 L115 275" stroke="#08B9DB" stroke-width="2" stroke-dasharray="3 3" opacity="0.45"/>
+                </svg>
+
+                <!-- CENTRAL: Child at the Center -->
+                <div class="eco-child-core" title="Child at the Center">
+                  <svg class="eco-child-core__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </svg>
+                  <span class="eco-child-core__label">Child at<br/>the Center</span>
+                </div>
+
+                <!-- NODE 1: Demonstration (Top Center) -->
+                <div class="eco-node eco-node--demo" data-approach="demonstration" tabindex="0" role="button" aria-label="Demonstration Approach: Model, Learn, Scale">
+                  <div class="eco-node__circle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                      <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                    </svg>
+                  </div>
+                  <span class="eco-node__title">Demonstration</span>
+                  <span class="eco-node__sub">Model · Learn · Scale</span>
+                </div>
+
+                <!-- NODE 2: Community Leadership (Bottom-Right) -->
+                <div class="eco-node eco-node--comm" data-approach="community" tabindex="0" role="button" aria-label="Community Leadership: People, Youth, Action">
+                  <div class="eco-node__circle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                      <circle cx="9" cy="7" r="4"/>
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                  </div>
+                  <span class="eco-node__title">Community Leadership</span>
+                  <span class="eco-node__sub">People · Youth · Action</span>
+                </div>
+
+                <!-- NODE 3: Systems Excellence (Bottom-Left) -->
+                <div class="eco-node eco-node--sys" data-approach="systems" tabindex="0" role="button" aria-label="Systems Excellence: Design, Support, Sustain">
+                  <div class="eco-node__circle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="3"/>
+                      <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                  </div>
+                  <span class="eco-node__title">Systems Excellence</span>
+                  <span class="eco-node__sub">Design · Support · Sustain</span>
+                </div>
+              </div>
             </div>
-            <div class="prog-card-alt__content">
-              <div class="prog-card-alt__theme">Demonstration Approach</div>
-              <h3 class="prog-card-alt__title">School Excellence Program</h3>
-              <div class="prog-card-alt__location">
-                <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13C7 13 11.5 9 11.5 5.5C11.5 3 9.5 1 7 1Z"/><circle cx="7" cy="5.5" r="1.5"/></svg>
+
+            <!-- Content: Approach Overview & Dynamic Filters -->
+            <div class="eco-hub__content">
+              <div class="eco-hub__badge">Interactive Ecosystem Map</div>
+              <h3 class="eco-hub__title">Connecting Classroom, Community & Systems</h3>
+              <p class="eco-hub__desc">
+                Every Kshamtalaya intervention anchors the child at its center. We combine school-level demonstration, youth-led community action across hamlets, and systemic governance partnerships with the state.
+              </p>
+
+              <!-- Filter bar -->
+              <div class="eco-filters" role="tablist" aria-label="Filter programmes by approach">
+                <button type="button" class="eco-filter-btn is-active" data-filter="all">
+                  All Programmes <span class="eco-filter-btn__count">5</span>
+                </button>
+                <button type="button" class="eco-filter-btn" data-filter="demonstration">
+                  <span class="eco-filter-btn__dot" style="background:#F5913E;"></span>
+                  Demonstration <span class="eco-filter-btn__count">2</span>
+                </button>
+                <button type="button" class="eco-filter-btn" data-filter="community">
+                  <span class="eco-filter-btn__dot" style="background:#9B51E0;"></span>
+                  Community <span class="eco-filter-btn__count">2</span>
+                </button>
+                <button type="button" class="eco-filter-btn" data-filter="systems">
+                  <span class="eco-filter-btn__dot" style="background:#08B9DB;"></span>
+                  Systems <span class="eco-filter-btn__count">1</span>
+                </button>
+              </div>
+
+              <div class="eco-hub__tip">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #08B9DB; flex-shrink: 0;"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <span>Click any node or tab above to filter. Click any card below to view details and field photo gallery.</span>
+              </div>
+            </div>
+
+          </div><!-- /eco-hub__inner -->
+        </div><!-- /eco-hub -->
+
+        <!-- ═══ FULL-WIDTH PROGRAMMES GRID ═══ -->
+        <div class="eco-cards-grid reveal" id="ecoCardsGrid">
+
+          <!-- CARD 1: School Excellence (Featured) -->
+          <article class="eco-card eco-card--featured reveal" data-prog-id="school-excellence" data-category="demonstration" style="--eco-accent:#F5913E;" tabindex="0" role="button" aria-haspopup="dialog">
+            <div class="eco-card__img">
+              <img src="/assets/programs/joyful-learning.jpg" alt="Children in joyful learning session" loading="lazy" />
+              <span class="eco-card__cat eco-card__cat--demo">Demonstration</span>
+              <span class="eco-card__gallery-chip">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                6 Photos
+              </span>
+            </div>
+            <div class="eco-card__body">
+              <div class="eco-card__loc">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 Bihar, Delhi & Rajasthan
               </div>
-              <p class="prog-card-alt__desc">We embed dedicated facilitators directly inside government schools to systematically transition them into self-sustaining hubs of quality learning, student well-being, and structured institutional governance.</p>
-              <div class="prog-card-alt__action">
-                Learn More
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <h3 class="eco-card__title">School Excellence Program</h3>
+              <p class="eco-card__desc">We embed dedicated facilitators directly inside government schools to systematically transition them into self-sustaining hubs of quality learning and student well-being.</p>
+              <div class="eco-card__tags">
+                <span class="eco-card__tag">C.E.L.L. Labs</span>
+                <span class="eco-card__tag">FLN Learning</span>
+                <span class="eco-card__tag">Well-being</span>
+              </div>
+              <div class="eco-card__action">
+                <span class="eco-card__action-label">Explore Programme & Gallery</span>
+                <svg class="eco-card__action-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </div>
             </div>
-          </a>
+          </article>
 
-          <!-- Teacher Support Program -->
-          <a href="/programs/learning-festivals.html" class="prog-card-alt reveal" style="--theme-color: #FFC72C;">
-            <div class="prog-card-alt__image-wrapper">
-              <img src="/assets/programs/teachers-workshop.jpg" alt="Teacher Support Program" loading="lazy">
+          <!-- CARD 2: Teacher Support -->
+          <article class="eco-card reveal" data-prog-id="teacher-support" data-category="demonstration" style="--eco-accent:#F5913E;" tabindex="0" role="button" aria-haspopup="dialog">
+            <div class="eco-card__img">
+              <img src="/assets/programs/teachers-workshop.jpg" alt="Teachers in professional workshop" loading="lazy" />
+              <span class="eco-card__cat eco-card__cat--demo">Demonstration</span>
+              <span class="eco-card__gallery-chip">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                5 Photos
+              </span>
             </div>
-            <div class="prog-card-alt__content">
-              <div class="prog-card-alt__theme" style="color: #d89f00;">Demonstration Approach</div>
-              <h3 class="prog-card-alt__title">Teacher Support Program</h3>
-              <div class="prog-card-alt__location">
-                <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13C7 13 11.5 9 11.5 5.5C11.5 3 9.5 1 7 1Z"/><circle cx="7" cy="5.5" r="1.5"/></svg>
-                Multiple Locations
+            <div class="eco-card__body">
+              <div class="eco-card__loc">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                All Regions
               </div>
-              <p class="prog-card-alt__desc">A targeted, peer-led professional development model that equips public school educators with the precise instructional toolkits and mental health frameworks needed to manage complex classrooms.</p>
-              <div class="prog-card-alt__action" style="color: #d89f00;">
-                Learn More
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <h3 class="eco-card__title">Teacher Support Program</h3>
+              <p class="eco-card__desc">A targeted, peer-led professional development model that equips educators with instructional toolkits and mental health frameworks.</p>
+              <div class="eco-card__tags">
+                <span class="eco-card__tag">SEE Learning</span>
+                <span class="eco-card__tag">Teacher Well-being</span>
+                <span class="eco-card__tag">Peer Mentorship</span>
+              </div>
+              <div class="eco-card__action">
+                <span class="eco-card__action-label">Explore Programme & Gallery</span>
+                <svg class="eco-card__action-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </div>
             </div>
-          </a>
+          </article>
 
-          <!-- Fale Fale Shiksha Muhim -->
-          <a href="/programs/fale-fale.html" class="prog-card-alt reveal" style="--theme-color: #FF6F59;">
-            <div class="prog-card-alt__image-wrapper">
-              <img src="/assets/programs/fale-fale.jpg" alt="Fale Fale Shiksha Muhim" loading="lazy">
+          <!-- CARD 3: Fale Fale Shiksha Muhim -->
+          <article class="eco-card reveal" data-prog-id="fale-fale" data-category="community" style="--eco-accent:#9B51E0;" tabindex="0" role="button" aria-haspopup="dialog">
+            <div class="eco-card__img">
+              <img src="/assets/programs/fale-fale.jpg" alt="Doorstep learning in tribal hamlet" loading="lazy" />
+              <span class="eco-card__cat eco-card__cat--comm">Community</span>
+              <span class="eco-card__gallery-chip">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                4 Photos
+              </span>
             </div>
-            <div class="prog-card-alt__content">
-              <div class="prog-card-alt__theme">Community Leadership</div>
-              <h3 class="prog-card-alt__title">Fale Fale Shiksha Muhim</h3>
-              <div class="prog-card-alt__location">
-                <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13C7 13 11.5 9 11.5 5.5C11.5 3 9.5 1 7 1Z"/><circle cx="7" cy="5.5" r="1.5"/></svg>
-                Gogunda, Rajasthan
+            <div class="eco-card__body">
+              <div class="eco-card__loc">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Kotra & Gogunda, Rajasthan
               </div>
-              <p class="prog-card-alt__desc">A localized, doorstep-delivery learning model that maps, trains, and deploys neighborhood youth to bridge foundational literacy deficits right inside children's homes.</p>
-              <div class="prog-card-alt__action">
-                Learn More
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <h3 class="eco-card__title">Fale Fale Shiksha Muhim</h3>
+              <p class="eco-card__desc">A doorstep-delivery learning model deploying neighborhood youth to bridge foundational literacy right inside children's homes.</p>
+              <div class="eco-card__tags">
+                <span class="eco-card__tag">Doorstep Circles</span>
+                <span class="eco-card__tag">Tribal Hamlets</span>
+                <span class="eco-card__tag">Youth Champions</span>
+              </div>
+              <div class="eco-card__action">
+                <span class="eco-card__action-label">Explore Programme & Gallery</span>
+                <svg class="eco-card__action-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </div>
             </div>
-          </a>
+          </article>
 
-          <!-- Learning Festivals Internship -->
-          <a href="/programs/learning-festivals.html" class="prog-card-alt reveal" style="--theme-color: #9B51E0;">
-            <div class="prog-card-alt__image-wrapper">
-              <img src="/assets/programs/learning-festival.jpg" alt="Learning Festivals Internship" loading="lazy">
+          <!-- CARD 4: Learning Festivals -->
+          <article class="eco-card reveal" data-prog-id="learning-festivals" data-category="community" style="--eco-accent:#9B51E0;" tabindex="0" role="button" aria-haspopup="dialog">
+            <div class="eco-card__img">
+              <img src="/assets/programs/learning-festivals/lf-student-writing.jpg" alt="Children exploring and experimenting in Learning Festival" loading="lazy" />
+              <span class="eco-card__cat eco-card__cat--comm">Community</span>
+              <span class="eco-card__gallery-chip">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                12 Photos
+              </span>
             </div>
-            <div class="prog-card-alt__content">
-              <div class="prog-card-alt__theme">Community Leadership</div>
-              <h3 class="prog-card-alt__title">Learning Festivals Internship</h3>
-              <div class="prog-card-alt__location">
-                <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13C7 13 11.5 9 11.5 5.5C11.5 3 9.5 1 7 1Z"/><circle cx="7" cy="5.5" r="1.5"/></svg>
-                Multiple Locations
+            <div class="eco-card__body">
+              <div class="eco-card__loc">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Rajasthan, Bihar & Delhi
               </div>
-              <p class="prog-card-alt__desc">A short-term immersion track where outside talent pairs with local youth to run intensive, project-based camps focused on children's practical reasoning and self-expression.</p>
-              <div class="prog-card-alt__action">
-                Learn More
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <h3 class="eco-card__title">Learning Festivals</h3>
+              <p class="eco-card__desc">Where Learning Comes Alive — creating spaces for children to discover their abilities through creativity, exploration, and practical experiences.</p>
+              <div class="eco-card__tags">
+                <span class="eco-card__tag">7 Studios</span>
+                <span class="eco-card__tag">Samasya Samadhaan</span>
+                <span class="eco-card__tag">Youth Mentorship</span>
+                <span class="eco-card__tag">1,200+ Festivals</span>
+              </div>
+              <div class="eco-card__action">
+                <span class="eco-card__action-label">Explore Programme & Gallery</span>
+                <svg class="eco-card__action-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </div>
             </div>
-          </a>
+          </article>
 
-          <!-- STAR Parents -->
-          <a href="/donate.html#partner" class="prog-card-alt reveal" style="--theme-color: #01BADE;">
-            <div class="prog-card-alt__image-wrapper">
-              <img src="/assets/programs/star-parents.jpg" alt="STAR Parents" loading="lazy">
+          <!-- CARD 5: STAR Parents Program -->
+          <article class="eco-card reveal" data-prog-id="star-parents" data-category="systems" style="--eco-accent:#08B9DB;" tabindex="0" role="button" aria-haspopup="dialog">
+            <div class="eco-card__img">
+              <img src="/assets/programs/star-parents.jpg" alt="Parents in school committee meeting" loading="lazy" />
+              <span class="eco-card__cat eco-card__cat--sys">Systems</span>
+              <span class="eco-card__gallery-chip">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                3 Photos
+              </span>
             </div>
-            <div class="prog-card-alt__content">
-              <div class="prog-card-alt__theme">Systems Excellence</div>
-              <h3 class="prog-card-alt__title">STAR Parents</h3>
-              <div class="prog-card-alt__location">
-                <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 9 7 13 7 13C7 13 11.5 9 11.5 5.5C11.5 3 9.5 1 7 1Z"/><circle cx="7" cy="5.5" r="1.5"/></svg>
-                Delhi (Adopted by MCD)
+            <div class="eco-card__body">
+              <div class="eco-card__loc">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Delhi (Adopted by MCD) & Rajasthan
               </div>
-              <p class="prog-card-alt__desc">A structural intervention that organizes and coaches parents to actively run School Management Committees, establishing a permanent system of civic oversight and at-home learning routines.</p>
-              <div class="prog-card-alt__action">
-                Learn More
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <h3 class="eco-card__title">STAR Parents Program</h3>
+              <p class="eco-card__desc">Organizing parents to actively run School Management Committees, establishing permanent civic oversight and at-home learning.</p>
+              <div class="eco-card__tags">
+                <span class="eco-card__tag">SMC Empowerment</span>
+                <span class="eco-card__tag">MCD Adopted</span>
+                <span class="eco-card__tag">Civic Oversight</span>
+              </div>
+              <div class="eco-card__action">
+                <span class="eco-card__action-label">Explore Programme & Gallery</span>
+                <svg class="eco-card__action-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </div>
             </div>
-          </a>
+          </article>
 
+        </div><!-- /eco-cards-grid -->
+
+        <!-- Bottom CTAs -->
+        <div class="eco-bottom-cta reveal">
+          <a href="/programs.html" class="btn btn--secondary" style="padding: 0.85rem 2rem;">
+            Explore Detailed Programs Page
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8H12M12 8L8 4M12 8L8 12"/></svg>
+          </a>
+          <a href="/contact.html" class="btn" style="background-color: #0C4957; color: white; padding: 0.85rem 2rem; border-radius: 8px; font-weight: 700;">
+            Partner With Us
+          </a>
+        </div>
+      </div><!-- /container -->
+    </section>
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- PROGRAMME DETAIL MODAL (HIGH-IMPACT EDITORIAL & EXPANDABLE GALLERY) -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <div class="prog-modal-overlay" id="progModalOverlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="progModalTitle">
+      <div class="prog-modal-container">
+        <!-- Modal Header -->
+        <div class="prog-modal-header">
+          <div class="prog-modal-header__info">
+            <span class="prog-modal-header__badge" id="progModalBadge">Approach</span>
+            <span class="prog-modal-header__location" id="progModalLocation">Location</span>
+          </div>
+          <div class="prog-modal-header__controls">
+            <button type="button" class="prog-modal-nav-btn" id="progModalPrev" aria-label="Previous Program" title="Previous Program">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <span class="prog-modal-counter" id="progModalCounter">1 / 5</span>
+            <button type="button" class="prog-modal-nav-btn" id="progModalNext" aria-label="Next Program" title="Next Program">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+            <button type="button" class="prog-modal-close-btn" id="progModalClose" aria-label="Close dialog" title="Close modal">&times;</button>
+          </div>
         </div>
 
-        <div class="text-center reveal" style="margin-top: 1rem;">
-          <a href="/programs.html" class="btn btn--secondary">
-            Explore All Programs
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8H12M12 8L8 4M12 8L8 12"/></svg>
+        <!-- Modal Body -->
+        <div class="prog-modal-body">
+          <!-- Left Column: Story & Interventions -->
+          <div class="prog-modal-details">
+            <div class="prog-modal-title-wrap">
+              <h2 id="progModalTitle">Program Title</h2>
+              <div class="prog-modal-tagline" id="progModalTagline">Tagline</div>
+            </div>
+            <div class="prog-modal-stats" id="progModalStats"></div>
+            <div class="prog-modal-box prog-modal-box--challenge">
+              <div class="prog-modal-box__title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF6F59" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                The Challenge
+              </div>
+              <p class="prog-modal-box__text" id="progModalChallenge"></p>
+            </div>
+            <div class="prog-modal-box prog-modal-box--response">
+              <div class="prog-modal-box__title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Our Response
+              </div>
+              <p class="prog-modal-box__text" id="progModalResponse"></p>
+            </div>
+            <div>
+              <div class="prog-modal-pillars-title">Core Interventions</div>
+              <div class="prog-modal-pillars-grid" id="progModalPillars"></div>
+            </div>
+            <!-- Dynamic Rich Custom Content (Studios, Process Timeline, Samasya Samadhaan Spotlight) -->
+            <div id="progModalRich"></div>
+          </div>
+
+          <!-- Right Column: Interactive Slideshow & Fieldwork Photo Gallery -->
+          <div class="prog-modal-gallery">
+            <div class="prog-modal-gallery__header">
+              <div class="prog-modal-gallery__title-wrap">
+                <div class="prog-modal-gallery__title">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  <span>Fieldwork Gallery</span>
+                  <span class="prog-gallery-count-pill" id="progModalGalleryCount">12 Photos</span>
+                </div>
+              </div>
+              <div class="prog-modal-gallery__actions">
+                <!-- Play / Pause Autoplay Slideshow Button -->
+                <button type="button" class="prog-gallery-tool-btn prog-gallery-tool-btn--play" id="progGalleryPlayToggle" aria-label="Toggle Slideshow" title="Pause or Resume Auto Slideshow">
+                  <span class="prog-gallery-play-icon" id="progGalleryPlayIcon">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+                  </span>
+                  <span class="prog-gallery-tool-btn__text" id="progGalleryPlayLabel">Slideshow On</span>
+                </button>
+                <!-- Expand / Shrink Photo Section (Bada / Chota View) -->
+                <button type="button" class="prog-gallery-tool-btn prog-gallery-tool-btn--size" id="progGallerySizeToggle" aria-label="Toggle Gallery Size" title="Bada / Chota Photo View (Toggle Large Mode)">
+                  <span class="prog-gallery-size-icon" id="progGallerySizeIcon">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                  </span>
+                  <span class="prog-gallery-tool-btn__text" id="progGallerySizeLabel">Enlarge Photo</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Featured Slide Showcase -->
+            <div class="prog-modal-gallery__featured" id="progModalFeaturedBox" title="Click to open Fullscreen Lightbox">
+              <!-- Autoplay Progress Bar -->
+              <div class="prog-gallery-progress-track">
+                <div class="prog-gallery-progress-bar" id="progGalleryProgressBar"></div>
+              </div>
+
+              <!-- Featured Image -->
+              <img id="progModalFeaturedImg" src="/assets/programs/joyful-learning.jpg" alt="Featured programme photo" />
+
+              <!-- Overlaid Top Bar (Index Pill + Fullscreen Trigger) -->
+              <div class="prog-gallery-top-bar">
+                <span class="prog-gallery-idx-pill" id="progModalPhotoIdxBadge">Photo 01 / 12</span>
+                <button type="button" class="prog-gallery-zoom-badge" id="progModalZoomTrigger" title="Open Fullscreen Lightbox">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+                  Full Screen
+                </button>
+              </div>
+
+              <!-- Overlaid Floating Carousel Arrows (Prev / Next) -->
+              <button type="button" class="prog-gallery-slide-arrow prog-gallery-slide-arrow--prev" id="progGallerySlidePrev" aria-label="Previous slide" title="Previous photo">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button type="button" class="prog-gallery-slide-arrow prog-gallery-slide-arrow--next" id="progGallerySlideNext" aria-label="Next slide" title="Next photo">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+
+              <!-- Caption Bar -->
+              <div class="prog-modal-gallery__caption-bar">
+                <div class="prog-modal-gallery__caption-title" id="progModalCapTitle"></div>
+                <div class="prog-modal-gallery__caption-text" id="progModalCapText"></div>
+              </div>
+            </div>
+
+            <!-- Thumbs Strip Header -->
+            <div class="prog-modal-gallery__thumbs-info">
+              <span class="thumbs-title">Explore Photos</span>
+              <span class="thumbs-subtext" id="progSlideshowStatusText">Auto-advancing every 4s &bull; Click any thumbnail to jump</span>
+            </div>
+            <!-- Thumbnails Container -->
+            <div class="prog-modal-gallery__thumbs" id="progModalThumbs"></div>
+          </div>
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="prog-modal-footer">
+          <div class="prog-modal-footer__ctas">
+            <a href="/contact.html" class="prog-modal-btn-primary">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Partner With This Program
+            </a>
+            <a href="/donate.html" class="prog-modal-btn-secondary">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Support Our Work
+            </a>
+          </div>
+          <a href="/programs.html" style="font-size:0.85rem; font-weight:700; color:#0C4957; display:inline-flex; align-items:center; gap:4px;">
+            Full Programs Page <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
         </div>
       </div>
-    </section>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- FULL-SCREEN LIGHTBOX                            -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <div class="prog-lightbox-overlay" id="progLightboxOverlay" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="prog-lightbox-top">
+        <div class="prog-lightbox-counter" id="progLightboxCounter">1 / 6</div>
+        <button type="button" class="prog-lightbox-close" id="progLightboxClose" aria-label="Close">&times;</button>
+      </div>
+      <div class="prog-lightbox-content">
+        <button type="button" class="prog-lightbox-nav prog-lightbox-nav--prev" id="progLightboxPrev" aria-label="Previous"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="prog-lightbox-img-wrap">
+          <img id="progLightboxImg" src="/assets/programs/joyful-learning.jpg" alt="Enlarged photo" />
+        </div>
+        <button type="button" class="prog-lightbox-nav prog-lightbox-nav--next" id="progLightboxNext" aria-label="Next"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+      <div class="prog-lightbox-bottom">
+        <div class="prog-lightbox-title" id="progLightboxTitle"></div>
+        <div class="prog-lightbox-caption" id="progLightboxCaption"></div>
+      </div>
+    </div>
 
     <!-- ════════════════════════════════════════ -->
         <!-- ════════════════════════════════════════ -->
@@ -1008,528 +1327,618 @@
     <!-- ACHIEVEMENTS & IMPACT 2025-26            -->
     <!-- ════════════════════════════════════════ -->
     
-    <!-- ACHIEVEMENTS & IMPACT 2025 -->
-    <section class="section" id="achievements-2025" aria-label="Achievements 2025" style="background-color: #FFFFFF; padding: 6rem 0;">
+    <!-- ACHIEVEMENTS & IMPACT 2025–26 -->
+    <section class="achieve-section" id="achievements-2025" aria-label="Achievements & Impact 2025–26">
+      <!-- Decorative background folk doodles -->
+      <svg class="achieve-doodle" style="top: 4%; left: 3%; width: 34px;" viewBox="0 0 34 34" aria-hidden="true">
+        <circle cx="17" cy="17" r="14" fill="none" stroke="#FFC72C" stroke-width="2" stroke-dasharray="4 4"/>
+      </svg>
+      <svg class="achieve-doodle" style="top: 18%; right: 4%; width: 28px;" viewBox="0 0 28 28" aria-hidden="true">
+        <polygon points="14,2 18,10 26,10 20,16 22,24 14,19 6,24 8,16 2,10 10,10" fill="none" stroke="#9B51E0" stroke-width="1.5"/>
+      </svg>
+      <svg class="achieve-doodle" style="bottom: 8%; left: 4%; width: 26px;" viewBox="0 0 26 26" aria-hidden="true">
+        <rect x="5" y="5" width="16" height="16" rx="4" fill="none" stroke="#1CA6A0" stroke-width="1.5" transform="rotate(20 13 13)"/>
+      </svg>
+      <svg class="achieve-doodle" style="bottom: 12%; right: 3%; width: 30px;" viewBox="0 0 30 30" aria-hidden="true">
+        <path d="M15 3 Q24 9, 15 15 Q6 21, 15 27" fill="none" stroke="#FF6F59" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+
       <div class="container" style="max-width: 1280px; margin: 0 auto; padding: 0 1.5rem;">
         
-        <div class="section-header reveal" style="text-align: center; margin-bottom: 3.5rem;">
-          <h2 style="font-family: var(--font-heading); font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: var(--color-charcoal); margin-bottom: 1rem;">
-            ANNUAL REPORT 2025–26<br>
-            <span class="doodle-highlight" style="color: var(--color-teal);">Achievements & Impact in 2025–26</span>
+        <!-- ═══ SECTION HEADER ═══ -->
+        <div class="achieve-header reveal">
+          <div class="achieve-badge">Annual Report 2025–26</div>
+          <h2 class="achieve-title">
+            Achievements & Impact in <span class="achieve-title__year">2025–26<svg class="achieve-title__squiggle" viewBox="0 0 200 16" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11 Q 50 3, 100 10 T 196 11" stroke="#FFC72C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/></svg></span>
           </h2>
-          <p style="max-width: 800px; margin: 0 auto; font-size: 1.25rem; color: var(--color-text-secondary); line-height: 1.6;">
-            A year of scaling impact across 3 states - reaching thousands of children, empowering teachers, and strengthening communities.
+          <p class="achieve-desc">
+            A year of scaling impact across 3 states – reaching thousands of children, empowering teachers, and strengthening communities.
           </p>
         </div>
 
-        <style>
-          .achieve-toggle-wrapper {
-            display: flex;
-            justify-content: center;
-            margin-bottom: 4rem;
-          }
-          .achieve-toggle {
-            display: inline-flex;
-            background: #F1F5F9;
-            border-radius: 50px;
-            padding: 6px;
-            box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
-            position: relative;
-          }
-          .achieve-toggle-btn {
-            background: transparent;
-            border: none;
-            padding: 12px 30px;
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: #64748B;
-            cursor: pointer;
-            border-radius: 40px;
-            position: relative;
-            z-index: 2;
-            transition: color 0.3s ease;
-          }
-          .achieve-toggle-btn.active {
-            color: #FFFFFF;
-          }
-          .achieve-toggle-pill {
-            position: absolute;
-            top: 6px;
-            bottom: 6px;
-            left: 6px;
-            width: 50%; /* JS will update this */
-            background: var(--color-teal);
-            border-radius: 40px;
-            z-index: 1;
-            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-            box-shadow: 0 4px 15px rgba(8, 185, 219, 0.4);
-          }
-
-          .achieve-panel {
-            display: none;
-            opacity: 0;
-            transform: translateY(20px);
-            transition: all 0.5s ease;
-          }
-          .achieve-panel.active {
-            display: block;
-            opacity: 1;
-            transform: translateY(0);
-          }
-
-          /* STATE CARDS */
-          .state-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-          }
-          .state-card {
-            background: #FFFFFF;
-            border-radius: 24px;
-            border: 1px solid #E2E8F0;
-            padding: 3rem 2.5rem;
-            text-align: center;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
-            transition: all 0.4s cubic-bezier(0.2, 1, 0.3, 1);
-            position: relative;
-            overflow: hidden;
-            z-index: 1;
-          }
-          .state-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 6px;
-            background: var(--card-color, var(--color-teal));
-            z-index: 2;
-          }
-          .state-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
-            border-color: #CBD5E1;
-          }
-          .state-icon-wrapper {
-            width: 80px;
-            height: 80px;
-            background: var(--card-bg, #F0FDF4);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 2rem;
-            transition: transform 0.4s ease;
-          }
-          .state-card:hover .state-icon-wrapper {
-            transform: scale(1.1) rotate(5deg);
-          }
-          .state-icon-wrapper svg {
-            width: 40px;
-            height: 40px;
-            color: var(--card-color, var(--color-teal));
-          }
-          .state-title {
-            font-family: var(--font-heading);
-            font-size: 2.2rem;
-            font-weight: 800;
-            color: var(--color-charcoal);
-            margin-bottom: 2rem;
-          }
-          .state-stat-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-            text-align: left;
-          }
-          .state-stat {
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-          }
-          .state-stat svg {
-            width: 20px;
-            height: 20px;
-            color: var(--card-color, var(--color-teal));
-          }
-          .state-stat-val {
-            font-size: 1.5rem;
-            font-weight: 800;
-            color: var(--color-charcoal);
-          }
-          .state-stat-label {
-            font-size: 0.9rem;
-            color: var(--color-text-secondary);
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-          }
-
-          /* PROGRAMS BENTO GRID */
-          .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(12, 1fr);
-            gap: 1.5rem;
-            grid-auto-rows: minmax(180px, auto);
-          }
-          .bento-item {
-            background: #FFFFFF;
-            border-radius: 20px;
-            border: 1px solid #E2E8F0;
-            padding: 2rem;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
-            transition: all 0.3s ease;
-            display: flex;
-            flex-direction: column;
-            position: relative;
-            overflow: hidden;
-          }
-          .bento-item:hover {
-            box-shadow: 0 15px 30px rgba(0,0,0,0.06);
-            transform: translateY(-5px);
-          }
-          .bento-item::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; bottom: 0; width: 4px;
-            background: var(--bento-color, var(--color-teal));
-          }
-          
-          /* Spans */
-          .bento-col-4 { grid-column: span 4; }
-          .bento-col-6 { grid-column: span 6; }
-          .bento-col-8 { grid-column: span 8; }
-          .bento-col-12 { grid-column: span 12; }
-          
-          @media (max-width: 1024px) {
-            .bento-col-4, .bento-col-8 { grid-column: span 6; }
-          }
-          @media (max-width: 768px) {
-            .bento-col-4, .bento-col-6, .bento-col-8 { grid-column: span 12; }
-          }
-
-          .bento-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 1rem;
-          }
-          .bento-badge {
-            background: var(--bento-bg, #F1F5F9);
-            color: var(--bento-color, #64748B);
-            font-size: 0.75rem;
-            font-weight: 800;
-            padding: 4px 12px;
-            border-radius: 20px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-          }
-          .bento-title {
-            font-family: var(--font-heading);
-            font-size: 1.4rem;
-            font-weight: 800;
-            color: var(--color-charcoal);
-            margin-bottom: 0.75rem;
-            line-height: 1.3;
-          }
-          .bento-desc {
-            font-size: 1rem;
-            color: var(--color-text-secondary);
-            line-height: 1.5;
-            margin-bottom: 1.5rem;
-            flex-grow: 1;
-          }
-          .bento-stats {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-top: auto;
-            padding-top: 1.5rem;
-            border-top: 1px dashed #E2E8F0;
-          }
-          .bento-stat {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.95rem;
-            color: var(--color-charcoal);
-            font-weight: 600;
-          }
-          .bento-stat svg {
-            width: 16px;
-            height: 16px;
-            color: var(--bento-color, var(--color-teal));
-          }
-
-          /* SVG Icons */
-          .icon-school { stroke-width: 2; stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-          .icon-user { stroke-width: 2; stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-          .icon-users { stroke-width: 2; stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-          .icon-map { stroke-width: 2; stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-          .icon-star { stroke-width: 2; stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-        </style>
-
-        <div class="achieve-toggle-wrapper reveal">
-          <div class="achieve-toggle" id="achieveToggle">
-            <div class="achieve-toggle-pill" id="achievePill"></div>
-            <button class="achieve-toggle-btn active" data-target="panelState" onclick="switchAchieveTab('panelState', this)">Impact by State</button>
-            <button class="achieve-toggle-btn" data-target="panelProgram" onclick="switchAchieveTab('panelProgram', this)">Programs in 2025-26</button>
+        <!-- ═══ INTERACTIVE TABS ═══ -->
+        <div class="achieve-tabs-wrap reveal">
+          <div class="achieve-tabs" role="tablist" aria-label="Annual Report Views">
+            <div class="achieve-tab-pill" id="achieveTabPill"></div>
+            <button type="button" class="achieve-tab-btn active" data-target="panelState" id="tabState" role="tab" aria-selected="true" aria-controls="panelState">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Impact by State
+            </button>
+            <button type="button" class="achieve-tab-btn" data-target="panelProgram" id="tabProgram" role="tab" aria-selected="false" aria-controls="panelProgram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              Programs in 2025–26
+            </button>
           </div>
         </div>
 
-        <!-- PANEL: BY STATE -->
-        <div id="panelState" class="achieve-panel active">
-          <div class="state-grid">
+        <!-- ═══ TAB PANEL 1: IMPACT BY STATE ═══ -->
+        <div id="panelState" class="achieve-panel active" role="tabpanel" aria-labelledby="tabState">
+          <div class="state-cards-grid">
             
-            <!-- RAJASTHAN -->
-            <div class="state-card reveal" style="--card-color: #9B51E0; --card-bg: #F5EEFC;">
-              <div class="state-icon-wrapper">
-                <svg viewBox="0 0 24 24" class="icon-map"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <!-- ── CARD 1: RAJASTHAN (PURPLE THEME) ── -->
+            <article class="state-card state-card--rajasthan reveal">
+              <!-- Real Field Photograph Header -->
+              <div class="state-card__media">
+                <img src="/assets/programs/fale-fale.jpg" alt="Children learning in Kotra tribal hamlets, Rajasthan" loading="lazy" />
+                <span class="state-card__badge">Rajasthan</span>
+                <span class="state-card__photo-label">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  Doorstep Learning Circles
+                </span>
               </div>
-              <h3 class="state-title">Rajasthan</h3>
-              <div class="state-stat-grid">
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
-                    <span class="state-stat-val">60</span>
+
+              <!-- Card Body -->
+              <div class="state-card__body">
+                <!-- State Title & Genuine SVG Map -->
+                <div class="state-card__header">
+                  <div class="state-card__title-wrap">
+                    <h3 class="state-card__name">Rajasthan</h3>
+                    <span class="state-card__region">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                      Western Tribal Belt · Kotra & Gogunda
+                    </span>
                   </div>
-                  <span class="state-stat-label">Schools</span>
+                  <!-- Authentic Rajasthan SVG Boundary Map -->
+                  <div class="state-card__map-wrap" title="Geographic boundary of Rajasthan">
+                    <svg viewBox="25 170 190 175" aria-hidden="true">
+                      <path d="m 120.995,173.07186 0.008,1.79233 -1.504,1.80242 -0.077,1.86084 13.144,0.64681 0,0 -0.293,0.86242 0.599,0.12392 0.416,0.89466 -1.848,1.88906 0.141,1.05283 1.127,0.0645 1.273,-0.65689 0.393,0.37782 -0.814,4.57302 1.002,0.87753 -0.743,1.65129 -0.756,-0.19142 -0.287,0.41005 0.046,0.5914 0.555,0.15314 0.815,1.36012 -0.02,0.81506 0.964,-0.0695 0.175,-0.99037 2.228,0.39393 1.769,-1.15761 1.801,0.94906 0.543,1.99081 0.794,0.24482 1.023,-0.37076 0.799,1.3158 0.631,0.13702 1.502,-1.0075 0.911,0.81003 2.005,-1.40647 -0.09,1.38229 0.635,0.23575 0.266,-0.68409 0.789,-0.17631 0.104,1.75606 -0.827,1.11228 0.734,0.34054 -0.326,1.39538 1.039,0.134 0.093,1.1566 1.599,0.13803 0.113,0.84932 -1.035,1.17877 0.969,2.14798 -0.31,1.17172 0.636,0.89466 0.561,3.24515 1.305,0.2962 0.231,1.343 3.122,2.10969 -0.166,1.19288 2.489,0.33348 0.694,0.5904 0.676,1.20093 1.341,0.89466 -0.158,0.93395 0.876,0.4171 -0.166,0.50778 1.001,1.13545 -0.583,0.2549 0.027,-0.55413 -0.808,-0.11787 -1.918,1.88502 0.962,0.31636 0.052,0.70021 0.651,-0.90574 0.418,0.35363 -0.634,0.46244 0.099,0.42315 -0.839,0.13702 0.43,0.49367 -0.714,0.21762 0.638,0.3889 -0.497,1.13343 -0.516,-0.3365 -0.312,0.42818 0.11,0.38688 1.016,0.17833 -0.3,1.05787 1.813,0.39998 0.804,-0.48864 1.776,1.44676 1.054,-0.7939 -0.632,-0.54506 0.116,-0.8332 -0.674,-0.38083 0.273,-1.37221 -0.513,-0.62163 1.233,-0.77678 -0.765,-0.65588 1.545,-0.27706 0.646,0.28512 0.318,0.78383 0.923,-0.23978 0.279,-0.90675 -1.197,-0.63875 1.218,-0.65185 -1.602,-1.19691 1.19,0.0332 0.855,0.93496 1.972,-0.39696 0.562,1.14553 -0.772,-0.12594 -0.258,0.44531 1.027,0.67603 -0.919,0.35867 1.774,0.25087 -0.006,1.62912 1.272,-0.93395 1.279,-0.21862 -0.185,-1.84775 2.936,-1.43871 0.206,-1.29363 1.029,-0.35866 2.329,1.96764 -0.903,3.47989 0.01,1.72887 0.413,0.13802 -0.255,2.01298 -0.479,0.0373 -0.412,2.41295 0.638,0.71331 -0.704,0.0343 0.454,0.96719 0.661,-0.39191 0.76,0.42516 0.482,-2.00391 1.794,0.0776 -0.249,-0.60047 -0.977,-0.34053 0.369,-0.9944 1.847,1.03369 0.522,-0.36472 -0.017,-0.56319 0.629,0.16423 -0.251,0.56319 0.526,-0.87854 0.794,0.85738 0.644,-0.71835 0.278,0.22568 0,0 0.593,0.44028 -0.136,1.64323 0.815,0.53296 0.121,1.02362 -0.652,0.97828 0.815,0.43221 -0.413,0.52793 0.099,0.97224 0.99,0.31937 0.293,0.91582 0.694,0.37277 -0.301,0.86645 0.35,0.61961 1.368,0.42113 1.618,1.29061 0.828,-0.39393 -0.47,1.01152 1.1,1.45584 -0.098,0.50979 0.701,0.39897 -0.385,0.58435 -1.036,0.16724 -0.3,1.06996 -1.934,0.6579 0.481,0.6589 0.927,-0.25489 -0.173,0.96921 1.465,0.50375 0.962,-0.84932 0.633,1.20698 0.392,-0.001 0.087,-0.73447 0.598,0.20654 -0.391,0.81406 -1.83,0.33852 -4.741,2.5127 0.351,1.12537 -0.222,1.15258 0.747,0.0131 -0.335,0.53599 0.943,-0.47554 -0.259,-0.48964 0.356,-1.41352 0.475,0.60954 1.755,-0.25288 2.33,-1.1415 0.065,-0.82514 0.722,-0.50173 2.862,1.13545 0.205,-0.82514 0.88,0.58233 1.355,-0.2549 0.321,1.17071 0.54,-0.32844 -0.117,-0.95511 1.24,0.24583 0.207,-1.13545 1.966,0.33752 0.223,-0.35464 0.969,0.71633 -0.746,0.96115 -0.742,-0.14004 0.391,1.23519 0,0 -1.023,0.21258 0.318,0.83521 -1.597,-0.12996 0.34,0.99641 -0.564,0.38789 -0.071,1.29362 -1.958,-0.46042 -0.928,0.88257 -1.116,0.0665 -0.318,0.98433 -1.235,0.47956 -0.155,1.05687 -1.437,0.22366 -0.636,0.96115 -0.968,-0.0957 -3.032,2.18829 -1.992,0.18739 0.099,0.98231 -2.047,0.18135 -0.936,1.44273 -1.818,1.36113 -1.655,-0.0131 -0.677,1.10119 -1.192,0.20956 -1.02,1.15761 -2.057,0.9128 -1.201,1.48807 0.206,0.42718 -0.71,1.36012 -1.055,0.26295 0.136,0.45842 -0.608,0.45538 -1.826,-0.14709 -0.409,0.88559 -0.709,-0.0776 -1.327,1.77622 0.027,1.49109 -1.01,0.36875 -0.097,0.53699 0.692,0.51685 0.199,3.32474 0.921,2.03313 0.516,0.25389 0.284,0.98634 1.644,1.00951 1.794,0.2156 0.07,0.55715 1.526,-0.42516 1.051,0.1884 1.018,1.09112 0.354,-0.50577 1.37,-0.0907 1.074,-0.89567 2.714,0.65589 0.316,-1.43972 1.313,-1.16366 0.467,-0.29822 1.174,0.54405 -0.522,2.0291 0.741,0.12392 -0.464,1.12437 1.188,1.05485 0.243,0.77073 -0.571,0.11284 0.163,1.73491 -2.003,0.68107 -0.849,-0.81909 -1.94,0.12795 -1.154,1.03369 -0.779,0.25792 -1.749,-0.50879 -2.917,1.612 0.771,2.0966 0.621,0.0675 -0.147,0.66697 0.734,0.34758 -0.468,0.53297 -1.986,0.22165 -0.63,0.47151 0.957,1.60494 1.3,0.0826 0.886,-0.43121 0.424,0.77981 1.145,0.48057 0.686,1.57976 0.11,1.67345 -0.301,1.00045 -0.384,-0.0524 -0.638,1.17272 -0.757,0.39293 -1.061,-0.61861 -0.037,-1.28758 -0.697,0.42114 -0.28,-0.55514 -1.081,0.34558 0.769,1.50419 -0.233,3.00335 0.712,1.55658 1.471,1.49009 -0.593,0.404 -0.339,1.32386 -0.92,-0.18035 -1.149,0.42718 -0.965,-1.18884 -1.128,0.0151 -0.564,-0.50577 0.593,-1.27347 -0.2,-0.83421 -1.604,0.51181 -0.049,0.47554 -0.543,-0.17027 0.195,0.45136 -0.661,0.66998 0.292,0.46245 -1.011,0.39695 -1.287,-1.56263 -0.35,0.3355 -0.62,-0.23374 -0.192,0.44934 -1.833,-1.06291 -0.924,0.8725 -1.406,-0.0252 -0.438,-1.56464 0.242,-0.60148 -0.434,-0.47352 -0.889,1.06391 0.24,0.95612 -0.694,1.0891 0.28,2.32329 -1.837,0.45136 -1.816,1.15459 0.327,2.12179 -2.035,1.10925 -0.376,-0.25288 -1.391,0.48763 -0.359,0.46949 -0.571,-0.82917 -0.993,-0.32139 -0.088,0.6176 0.649,0.43423 -0.236,0.89768 -0.637,-0.005 -0.062,1.344 -0.684,-0.94705 -1.45,0.0363 -0.554,-0.58636 0.421,-0.35665 -0.326,-0.42315 -2.179,-1.39538 0.173,-1.37524 1.038,-1.56162 1.101,0.59745 0.354,0.70726 1.065,-0.18236 0.721,-0.77375 0.654,1.48001 1.29,-0.66293 0.368,-1.47296 1.134,-0.30729 0.042,-0.82514 -0.967,0.0363 -0.279,-0.67099 -0.686,-0.0141 0.628,-1.8679 1.117,-0.58737 -0.328,-1.31277 -0.965,-0.16623 -0.569,-0.85738 -0.231,-1.31983 0.594,-0.0937 -0.137,-0.43927 0.888,-1.07802 1.175,1.29564 1.292,-0.85738 0.059,-0.83622 -0.434,-0.39595 0.711,-0.54808 -0.386,-0.43222 0.226,-0.44531 -1.129,-0.95611 -0.525,0.39796 -0.214,-0.40804 0.432,-0.91682 -0.453,-0.42516 0.243,-1.34703 -1.656,-0.806 -3.063,1.76312 -0.658,-0.79088 -2.722,0.67905 -3.865,-0.91078 -1.053,0.23777 -0.658,-1.05485 0.438,-0.96618 0.952,-0.62969 -1.059,-1.0891 0.144,-0.59443 0.319,0.46144 0.555,-0.13098 -0.472,0.84428 1.079,0.13098 0.561,0.9279 2.331,-1.16869 0.149,-0.66697 -2.056,0.13199 -0.308,0.40602 -1.043,-0.46748 0.662,-0.77376 -0.56,-0.89667 0.2,-0.34255 0.795,1.76513 0.495,-1.44978 -0.388,-1.00448 0.682,-0.43121 -0.125,-0.40904 -3.903,-0.0615 0.11,1.24527 -1.019,0.60853 0.066,1.76513 -1.309,0.16422 -0.271,0.52491 -2.581,-0.75361 -0.149,-0.84529 -0.592,-0.49367 -0.366,0.29519 -0.437,-0.86342 -0.476,1.05888 0.676,1.74095 -0.147,1.39942 0.203,-0.47151 1.223,0.59845 1.886,-0.20553 0.276,1.00045 -0.562,10e-4 0.135,1.02161 -0.789,0.17631 -0.404,0.93294 -1.047,0.11687 -1.958,-3.2391 -0.503,2.49154 0.875,0.37076 -0.704,0.80599 0.139,0.59946 -0.882,0.3224 0.184,0.97324 -0.938,1.00649 1.403,0.63473 0.793,-0.17934 0.03,0.67301 0.834,-0.12392 -1.489,2.20541 -0.07,1.26139 -0.646,0.78584 2.447,0.0453 0.515,0.43725 0.242,0.64379 -0.517,0.46446 2.341,4.22343 -1.5,2.15705 -0.328,1.41855 0.73,3.18672 -0.689,1.19187 0.672,1.20093 -0.705,0.17027 -1.269,1.57371 -0.89,0.46043 -0.375,-0.32039 -1.075,1.0881 -0.69,-0.0736 -0.962,0.89869 -0.865,0.0695 -0.825,0.8876 -0.068,1.02362 -1.098,1.11933 0.736,1.05585 0.386,-0.42012 1.557,0.93999 1.149,-0.28411 0.439,0.67704 -0.567,0.4443 1.062,-0.22064 -0.002,0.4705 -0.631,0.39696 -0.971,-0.15415 -1.279,1.29161 -1.305,0.29016 -0.7,0.98735 -2.535,-0.52894 -1.432,1.12336 0,0 -0.842,-0.73648 0.118,-0.54002 -0.882,-1.5858 -0.806,-0.0866 -0.514,0.90775 -1.172,-0.60651 0.142,-2.06739 -0.672,-0.60147 -1.198,-0.007 -0.247,-0.82816 -0.877,-0.1209 -0.413,-0.90271 -0.497,0.0826 -0.176,0.73346 -0.934,0.0987 -1.301,-2.50463 -1.027,0.27806 -0.384,-0.54807 -0.808,1.04981 -0.459,-0.98634 -1.067,0.3496 -0.428,-0.27303 0.537,-1.1818 -0.446,-1.00548 0.495,-1.71274 -1.748,-0.74253 -1.335,0.88257 -0.104,-1.98175 -0.612,-0.12896 -1.231,-1.61098 -0.933,0.29015 -0.277,-0.47654 -0.012,-1.7067 1.31,-1.58782 -0.411,-1.36415 0.182,-1.39034 -0.923,-0.84832 0.08,-0.92286 -0.802,0.30023 -0.056,0.95108 -0.868,1.06392 -0.946,0.38284 -0.982,-0.93596 0.521,-1.07399 -2.295,-0.92791 -0.659,-1.06593 1.303,-2.82603 0.747,0.14609 0.258,-0.96821 0.379,0.21561 0.427,-0.70122 -0.428,-0.24684 -0.859,0.56924 -1.779,-1.0085 0.489,-0.73346 -0.292,-1.57774 -0.907,0.68006 -0.801,-0.39494 -0.261,0.27102 -0.774998,2.00189 0.588998,0.45539 -1.414,0.86645 -1.168,-0.90876 -2.838,0.10478 -0.818,-1.33594 0.079,-0.87451 -2.276,-0.35263 -0.919,-0.79189 -0.922,1.3037 0.15,0.93093 -0.901,0.0635 -0.586,-1.23015 0.121,-1.0075 0,0 -1.088,0.12493 -0.682,-1.23721 0,0 -1.315,0.32442 -0.923,-0.96216 0.591,-0.4574 0.979,0.30325 0.581,-0.72137 -0.81,0.21359 -1.781,-0.55412 -0.405,0.46849 -0.947,-0.0443 -1.685,-0.88257 0.007,-1.02261 -0.686,-0.20251 -2.267,1.82458 -0.504,-0.93697 -0.913,-0.18034 -0.379,1.63819 -0.976,-0.40703 -0.267,-1.12336 -2.877,0.85939 -0.941,-0.86342 -2.686,-0.0736 -2.203,1.20396 -0.671,-0.72741 -1.115,1.05182 -3.99,-1.68554 0,0 -3.384,-5.86565 -1.071,-4.85009 -2.677,-2.80285 -0.465,-1.29967 -1.466,-1.58681 0.286,-2.97313 -0.458,-4.18413 -1.025,-0.21963 -1.691,0.69618 -2.859,0.30124 -2.513,-0.87249 -3.842,-5.66415 -0.283,-3.02249 1.886,-4.00178 0.236,-5.66012 -0.339,-1.49815 -2.125,-1.13948 -3.912,0.42819 -1.339,-0.25993 -1.957,-1.44778 -4.485,-2.22153 -0.501,-1.3571 0.617,-4.95587 1.359,-3.50206 5.942,-5.60068 1.555,-2.34847 1.675,-1.2755 1.916,-4.99416 1.029,-1.59386 4.38,-4.13577 2.461,-0.61256 1.651,0.33751 2.292,2.50665 0.132,1.78629 1.659,2.8885 2.649,0.44531 8.138,-3.40232 2.863,-0.56621 5.203,-0.0756 5.005,-2.09962 0.752,-4.02898 1.31,-1.90518 3.947,-3.59878 2.46,-7.32551 1.732,-2.37165 6.837,-4.0985 4.824,-2.21145 1.221,-2.88447 1.867,-2.4462 3.812,-7.41417 2.513,-9.20651 4.601,-2.04824 3.685,-1.06593 z"/>
+                    </svg>
+                  </div>
                 </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-                    <span class="state-stat-val">35</span>
+
+                <!-- 4 Impact Metrics Grid (Exact verified data) -->
+                <div class="state-metrics-grid">
+                  <!-- Metric 1: Schools -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="60">60</div>
+                    <div class="state-metric-tile__label">Schools</div>
                   </div>
-                  <span class="state-stat-label">Fellows</span>
+
+                  <!-- Metric 2: Fellows -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="35">35</div>
+                    <div class="state-metric-tile__label">Fellows</div>
+                  </div>
+
+                  <!-- Metric 3: Direct Children -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="1,644">1,644</div>
+                    <div class="state-metric-tile__label">Direct Children</div>
+                  </div>
+
+                  <!-- Metric 4: Blocks -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="3">3</div>
+                    <div class="state-metric-tile__label">Blocks</div>
+                  </div>
                 </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                    <span class="state-stat-val">1,644</span>
+
+                <!-- Grounded Narrative -->
+                <p class="state-card__narrative">
+                  Transforming tribal and rural government schools into self-sustaining learning hubs through local youth facilitators and foundational literacy circles.
+                </p>
+              </div>
+            </article>
+
+            <!-- ── CARD 2: BIHAR (TEAL THEME) ── -->
+            <article class="state-card state-card--bihar reveal">
+              <!-- Real Field Photograph Header -->
+              <div class="state-card__media">
+                <img src="/assets/programs/learning-festival.jpg" alt="Children and youth celebrating in Bihar Learning Festival" loading="lazy" />
+                <span class="state-card__badge">Bihar</span>
+                <span class="state-card__photo-label">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  Learning Festival Melas
+                </span>
+              </div>
+
+              <!-- Card Body -->
+              <div class="state-card__body">
+                <!-- State Title & Genuine SVG Map -->
+                <div class="state-card__header">
+                  <div class="state-card__title-wrap">
+                    <h3 class="state-card__name">Bihar</h3>
+                    <span class="state-card__region">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                      Eastern Rural Corridors · Samastipur & Purnia
+                    </span>
                   </div>
-                  <span class="state-stat-label">Direct Children</span>
+                  <!-- Authentic Bihar SVG Boundary Map -->
+                  <div class="state-card__map-wrap" title="Geographic boundary of Bihar">
+                    <svg viewBox="314 235 110 82" aria-hidden="true">
+                      <path d="m 416.975,260.26064 0.017,0.0796 0,0 -0.017,-0.0796 z m -83.434,-22.94171 0.695,-0.0735 -0.041,0.73144 1.192,0.38487 0.057,0.63976 0.955,-0.22568 0.83,1.60091 6.826,1.08608 1.487,2.91268 -0.348,2.81293 -0.661,1.13545 2.388,1.05082 0.332,-0.35061 0.438,0.51785 0.757,-0.55916 1.293,1.17071 1.482,0.21964 0.336,0.47654 -0.225,0.56521 1.939,0.68913 -0.796,0.73547 3.627,-0.26296 -0.389,1.28557 0.694,1.2503 2.597,0.40602 1.534,-1.16869 0.964,0.21661 3.789,-2.11574 2.095,1.79334 -0.044,3.3187 1.783,1.21504 0.701,-0.16423 -0.025,0.96418 2.057,-1.05082 0.256,-0.88761 1.427,-0.36068 2.304,0.88559 -0.049,0.52692 1.174,-0.19243 0.525,0.6176 0.731,-0.67301 1.564,-0.0584 4.5,1.90417 0.598,0.96619 3.364,1.75405 0.716,-0.85335 1.425,0.46244 1.27,-0.53901 -0.049,-0.56419 0.799,-0.0826 0.06,-0.63774 1.729,-0.35867 0.619,-1.29363 0.564,0.0353 0.411,3.17563 1.489,1.08205 1.961,-0.16522 0.202,0.87249 0.975,0.0584 0.597,0.55211 0.584,-1.41049 2.046,-0.75664 2.918,1.39237 0.961,-0.2952 0.542,-0.9813 1.171,0.64681 0.685,-0.1078 0.488,-1.33091 1.234,0.76671 0.826,-1.17676 0.81,1.60394 1.357,0.60248 0.13,0.64379 0.674,0.002 0.097,-0.63473 1.261,-1.07097 0.183,-2.30011 0,0 0.822,0.57729 0.479,-0.6186 1.318,-0.34255 0.045,0.46043 -1.138,0.97929 0.309,0.43523 0.68,-0.0997 0.058,0.68208 0.814,0.59442 -0.784,0.65084 0.15,0.43524 0.627,-0.13601 0.509,0.63775 -1.625,1.69058 -1.461,0.67502 -1.563,1.80241 -0.678,-0.0463 -0.51,0.8604 -1.026,-0.25994 0.085,1.65028 -0.633,-0.0725 -0.142,0.3617 -0.381,-0.51483 -1.482,1.08608 -0.255,2.54393 -0.548,0.54405 0.399,0.94805 1.843,0.45942 -0.576,0.54002 0.568,0.32139 -0.252,1.04981 0.71,-0.0363 0.599,1.08709 1.834,0.79391 -0.272,1.25131 0.392,0.0927 -0.696,1.06794 0.308,1.16769 0.776,0.76268 -0.051,0.54405 -0.896,-0.13098 -0.42,-0.56319 -0.068,0.37983 -0.368,-0.19949 -0.013,-0.51583 -1.256,-0.26498 -0.566,0.74152 -0.414,-0.27202 -0.33,1.17575 -0.62,0.0191 -0.526,0.70625 -0.572,-0.2428 -0.466,0.91984 0.139,0.62868 0.484,0.13299 -0.102,0.92387 1.518,1.26844 -0.705,1.0075 0.29,0.81305 -1.027,-0.49267 0,0 -0.09,-0.59543 -1.581,-0.23676 -0.495,-1.24627 -1.616,-0.0292 -0.562,-0.85839 -0.684,0.40502 -0.161,1.14451 -1.219,-0.31434 0.297,0.75865 -0.482,0.50073 -0.011,1.07096 -1.682,-0.76166 -0.459,0.52087 -0.972,-0.41811 -0.678,3.10108 -0.849,-0.38386 -0.82,0.3768 -1.352,1.51125 0.237,3.20787 -0.149,0.62868 -0.765,0.0665 -0.752,0.76973 0.379,0.48058 -0.967,4.49545 -2.52,-0.83219 -0.67,1.29866 0.273,1.10422 -0.728,-0.65991 -0.456,0.38889 -0.368,-0.41005 -0.769,0.0846 0.115,-0.69014 -0.601,-0.58334 -0.55,0.0413 -0.403,0.97324 -1.323,0.35061 -1.37,-1.02563 -1.177,1.61602 -0.858,0.39897 -0.358,2.1369 -0.477,0.0715 -0.285,1.22612 -0.767,-0.24281 -1.357,-1.48606 -1.499,-0.42214 0.697,-1.07097 -0.176,-1.14754 0.394,-0.59543 -1.229,0.18941 -0.979,-0.82816 -0.469,0.61357 -1.291,-0.42416 -0.186,-2.34545 -0.793,-0.94906 -0.994,0.11485 0.241,-0.88357 -2.099,1.09615 -1.519,-1.57472 -2.104,0.0312 -0.848,-0.54808 -0.84,2.52277 -0.986,0.60853 0.317,2.42605 -1.845,-0.48662 -0.173,0.87249 -0.659,-10e-4 -0.388,0.93898 -0.666,-0.6045 -4.27,0.55413 -0.012,0.67905 -2.748,0.79189 0.392,0.76973 -1.674,1.15761 -0.502,-0.17429 0.224,-1.22411 -0.479,0.57024 -1.316,0.0665 -0.458,0.83521 -1.476,0.0887 -0.374,-2.08955 -0.958,0.23677 -0.037,-1.35912 -0.781,-0.41408 -2.437,1.68554 -0.433,1.44274 -1.796,-0.4292 -0.141,0.65387 -0.925,0.17732 0.083,0.8473 -0.669,1.20598 -0.817,-1.18784 -0.776,0.16724 0.106,-0.63976 -0.844,-0.70323 -0.97,-0.14105 -0.436,-0.63674 0.321,-0.17832 -0.779,-0.45237 0.021,-0.69014 0.674,-0.50677 -0.699,-1.45784 -0.497,0.0403 0.228,0.28411 -0.48,0.48763 -0.464,-0.51685 -0.366,0.41509 -0.611,-0.46546 -0.323,0.18941 0.134,0.84629 -0.695,-0.68912 -0.126,0.81808 -0.633,0.54002 -1.319,-3.01745 -1.142,-0.59442 -1.334,2.07846 -1.266,0.34658 -3.168,0.64379 -4.574,-0.50878 0,0 0.904,-2.28702 -0.918,-0.58838 0.339,-0.68107 -0.69,-0.56722 -0.019,-0.7395 -0.56,0.10478 -1.389,-1.17575 0.075,-1.12941 -0.762,-0.86745 -0.212,-3.23507 -0.538,-0.15818 0.82,-2.47542 -0.461,-1.32486 0.299,-0.40703 0.809,-0.18739 0.44,-0.9803 1.068,-0.0625 1.657,-1.52334 0.517,0.22064 1.219,-0.49568 0.583,-0.89265 0.812,-0.0776 -0.288,-0.16523 0.405,-0.41106 0.197,0.23072 0.596,-0.56723 0.616,0.52693 0.784,-0.53599 -0.104,-0.47957 0.921,-0.12292 -0.589,-0.67401 0.856,-0.18135 1.38,-1.97066 3.338,-1.83869 -0.144,-1.35105 0.519,-0.5773 1.126,-0.24683 0.965,0.64177 0.18,0.78585 1.731,0.18941 -0.042,-0.36371 0.732,0.1209 0.267,-1.69058 1.019,-0.0957 0.458,1.14552 0.982,-0.3496 0.829,0.85235 0.758,-0.15113 0.236,-0.9813 -0.094,0.78383 0.438,0.20452 0.069,-1.21907 1.569,0.1884 -0.629,-0.7526 0.412,-0.77879 -1.334,-1.01153 -0.618,0.0746 0.035,-1.01153 -2.205,-0.34255 -0.314,-0.90775 -1.191,-0.65286 -1.152,0.28814 -1.979,-1.2503 -0.745,0.21157 0.021,-0.7929 -1.595,-1.65934 -0.879,-0.0736 -0.647,-1.0619 -0.139,-2.23362 1.42,0.45538 0.704,-0.95208 0.97,0.37479 0.469,-1.66439 -0.217,-1.33291 -2.079,-0.24583 -1.278,-1.49916 -0.607,0.32441 -1.667,-0.36672 -0.002,-1.58983 1.263,0.22265 0.243,-0.54707 1.541,-0.27102 0.728,-1.31679 -0.016,-1.01455 3.986,1.02059 2.977,-0.65185 -0.255,-1.03369 -1.603,-0.30628 -0.578,-1.62006 -1.061,0.5632 -0.28,-0.2408 -0.196,-0.41307 0.579,-1.21303 -0.234,-1.2634 -0.667,-0.2015 -0.844,0.85738 -0.78,-0.4977 0.192,-0.75059 -0.842,-0.31131 -0.222,0.55714 -0.796,-0.34255 -0.091,-0.94402 -0.477,-0.2559 0.455,-0.45237 -0.122,-1.9485 -1.048,-0.56319 0.627,-0.63271 -1.702,0.0584 0.824,-2.53285 -0.509,-0.81708 -1.183,-0.57528 0.58,-1.05586 -0.188,-0.49972 -1.299,0.33348 -0.538,-0.27303 0.619,-0.66595 0,0 1.045,-0.78686 -0.694,-0.18034 -0.104,-0.86443 1.318,-0.49368 2.013,0.37278 1.427,-1.31982 0.048,-0.64682 0.423,0.0826 z"/>
+                    </svg>
+                  </div>
                 </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-map"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
-                    <span class="state-stat-val">3</span>
+
+                <!-- 4 Impact Metrics Grid (Exact verified data) -->
+                <div class="state-metrics-grid">
+                  <!-- Metric 1: Schools -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="70">70</div>
+                    <div class="state-metric-tile__label">Schools</div>
                   </div>
-                  <span class="state-stat-label">Blocks</span>
+
+                  <!-- Metric 2: Direct Children -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="7,418">7,418</div>
+                    <div class="state-metric-tile__label">Direct Children</div>
+                  </div>
+
+                  <!-- Metric 3: Teachers -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="210+">210+</div>
+                    <div class="state-metric-tile__label">Teachers</div>
+                  </div>
+
+                  <!-- Metric 4: Volunteers -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="175+">175+</div>
+                    <div class="state-metric-tile__label">Volunteers</div>
+                  </div>
+                </div>
+
+                <!-- Grounded Narrative -->
+                <p class="state-card__narrative">
+                  Expanding experiential pedagogy and foundational literacy across rural classrooms through community Learning Festivals and mentor teacher networks.
+                </p>
+              </div>
+            </article>
+
+            <!-- ── CARD 3: DELHI (CORAL THEME) ── -->
+            <article class="state-card state-card--delhi reveal">
+              <!-- Real Field Photograph Header -->
+              <div class="state-card__media">
+                <img src="/assets/programs/teachers-workshop.jpg" alt="Teachers in professional development workshop in Delhi" loading="lazy" />
+                <span class="state-card__badge">Delhi</span>
+                <span class="state-card__photo-label">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  Teacher Well-being & SMC Circles
+                </span>
+              </div>
+
+              <!-- Card Body -->
+              <div class="state-card__body">
+                <!-- State Title & Genuine SVG Map -->
+                <div class="state-card__header">
+                  <div class="state-card__title-wrap">
+                    <h3 class="state-card__name">Delhi</h3>
+                    <span class="state-card__region">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                      Urban Public School Systems · MCD Clusters
+                    </span>
+                  </div>
+                  <!-- Authentic Delhi SVG Boundary Map -->
+                  <div class="state-card__map-wrap" title="Geographic boundary of Delhi">
+                    <svg viewBox="180 203 13 15" aria-hidden="true">
+                      <path d="m 188.413,205.10421 0.637,0.75563 -0.427,0.95813 0.581,0.18336 1.261,1.79838 0.807,-0.0816 -0.257,1.70468 0.523,0.85436 -0.887,1.00649 0.919,1.37926 0,0 -1.99,0.58233 -0.354,0.49166 0.312,0.83824 -1.567,0.48662 -0.994,-0.81003 -0.222,-1.22814 -0.737,-0.63069 -0.496,0.1209 -0.894,-0.65789 -0.011,0.67703 -0.776,-0.31333 -1.865,0.44129 -0.874,-1.14452 -0.055,-0.82212 0.415,-0.0222 0.484,-1.08206 1.171,-0.001 -0.343,-0.46849 0.776,-1.15056 -0.257,-2.76054 1.868,-0.38487 0.927,-1.14451 1.104,0.45841 0.223,0.56823 z"/>
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- 4 Impact Metrics Grid (Exact verified data) -->
+                <div class="state-metrics-grid">
+                  <!-- Metric 1: Schools -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="16">16</div>
+                    <div class="state-metric-tile__label">Schools</div>
+                  </div>
+
+                  <!-- Metric 2: Champion Teachers -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="1,272">1,272</div>
+                    <div class="state-metric-tile__label">Champion Teachers</div>
+                  </div>
+
+                  <!-- Metric 3: Direct Students -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="4,053">4,053</div>
+                    <div class="state-metric-tile__label">Direct Students</div>
+                  </div>
+
+                  <!-- Metric 4: Star Parents -->
+                  <div class="state-metric-tile">
+                    <div class="state-metric-tile__top">
+                      <div class="state-metric-tile__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                      </div>
+                    </div>
+                    <div class="state-metric-tile__val achieve-count-up" data-target="234">234</div>
+                    <div class="state-metric-tile__label">STAR Parents</div>
+                  </div>
+                </div>
+
+                <!-- Grounded Narrative -->
+                <p class="state-card__narrative">
+                  Embedding Social, Emotional & Ethical (SEE) Learning and coaching parent-led School Management Committees across Municipal Corporation of Delhi (MCD) schools.
+                </p>
+              </div>
+            </article>
+
+          </div><!-- /state-cards-grid -->
+
+          <!-- ═══ BOTTOM IMPACT JOURNEY ═══ -->
+          <div class="impact-journey reveal">
+            <div class="impact-journey__header">
+              <div class="impact-journey__tag">The Impact Corridor</div>
+              <h3 class="impact-journey__title">Three States. One Shared Commitment to Learning.</h3>
+              <p class="impact-journey__desc">
+                From tribal hamlets in Kotra to municipal classrooms in Delhi and vibrant village melas in Bihar — our facilitators, educators, and communities unite around the promise of holistic education.
+              </p>
+            </div>
+
+            <!-- Visual Transit Route (State Maps as Main Focus) -->
+            <div class="impact-journey__corridor">
+              <!-- Node 1: Rajasthan (Western Belt) -->
+              <div class="journey-node journey-node--rajasthan" style="--node-color: #9B51E0; --node-tint: rgba(155, 81, 224, 0.08); --node-border: rgba(155, 81, 224, 0.28); --node-shadow: rgba(155, 81, 224, 0.18);">
+                <!-- Genuine Rajasthan State Map Silhouette (Main Focus) -->
+                <div class="journey-node__map-wrap" title="Geographic boundary of Rajasthan">
+                  <div class="journey-node__map-inner">
+                    <svg viewBox="25 170 190 175" class="journey-node__map-svg" aria-hidden="true">
+                      <path d="m 120.995,173.07186 0.008,1.79233 -1.504,1.80242 -0.077,1.86084 13.144,0.64681 0,0 -0.293,0.86242 0.599,0.12392 0.416,0.89466 -1.848,1.88906 0.141,1.05283 1.127,0.0645 1.273,-0.65689 0.393,0.37782 -0.814,4.57302 1.002,0.87753 -0.743,1.65129 -0.756,-0.19142 -0.287,0.41005 0.046,0.5914 0.555,0.15314 0.815,1.36012 -0.02,0.81506 0.964,-0.0695 0.175,-0.99037 2.228,0.39393 1.769,-1.15761 1.801,0.94906 0.543,1.99081 0.794,0.24482 1.023,-0.37076 0.799,1.3158 0.631,0.13702 1.502,-1.0075 0.911,0.81003 2.005,-1.40647 -0.09,1.38229 0.635,0.23575 0.266,-0.68409 0.789,-0.17631 0.104,1.75606 -0.827,1.11228 0.734,0.34054 -0.326,1.39538 1.039,0.134 0.093,1.1566 1.599,0.13803 0.113,0.84932 -1.035,1.17877 0.969,2.14798 -0.31,1.17172 0.636,0.89466 0.561,3.24515 1.305,0.2962 0.231,1.343 3.122,2.10969 -0.166,1.19288 2.489,0.33348 0.694,0.5904 0.676,1.20093 1.341,0.89466 -0.158,0.93395 0.876,0.4171 -0.166,0.50778 1.001,1.13545 -0.583,0.2549 0.027,-0.55413 -0.808,-0.11787 -1.918,1.88502 0.962,0.31636 0.052,0.70021 0.651,-0.90574 0.418,0.35363 -0.634,0.46244 0.099,0.42315 -0.839,0.13702 0.43,0.49367 -0.714,0.21762 0.638,0.3889 -0.497,1.13343 -0.516,-0.3365 -0.312,0.42818 0.11,0.38688 1.016,0.17833 -0.3,1.05787 1.813,0.39998 0.804,-0.48864 1.776,1.44676 1.054,-0.7939 -0.632,-0.54506 0.116,-0.8332 -0.674,-0.38083 0.273,-1.37221 -0.513,-0.62163 1.233,-0.77678 -0.765,-0.65588 1.545,-0.27706 0.646,0.28512 0.318,0.78383 0.923,-0.23978 0.279,-0.90675 -1.197,-0.63875 1.218,-0.65185 -1.602,-1.19691 1.19,0.0332 0.855,0.93496 1.972,-0.39696 0.562,1.14553 -0.772,-0.12594 -0.258,0.44531 1.027,0.67603 -0.919,0.35867 1.774,0.25087 -0.006,1.62912 1.272,-0.93395 1.279,-0.21862 -0.185,-1.84775 2.936,-1.43871 0.206,-1.29363 1.029,-0.35866 2.329,1.96764 -0.903,3.47989 0.01,1.72887 0.413,0.13802 -0.255,2.01298 -0.479,0.0373 -0.412,2.41295 0.638,0.71331 -0.704,0.0343 0.454,0.96719 0.661,-0.39191 0.76,0.42516 0.482,-2.00391 1.794,0.0776 -0.249,-0.60047 -0.977,-0.34053 0.369,-0.9944 1.847,1.03369 0.522,-0.36472 -0.017,-0.56319 0.629,0.16423 -0.251,0.56319 0.526,-0.87854 0.794,0.85738 0.644,-0.71835 0.278,0.22568 0,0 0.593,0.44028 -0.136,1.64323 0.815,0.53296 0.121,1.02362 -0.652,0.97828 0.815,0.43221 -0.413,0.52793 0.099,0.97224 0.99,0.31937 0.293,0.91582 0.694,0.37277 -0.301,0.86645 0.35,0.61961 1.368,0.42113 1.618,1.29061 0.828,-0.39393 -0.47,1.01152 1.1,1.45584 -0.098,0.50979 0.701,0.39897 -0.385,0.58435 -1.036,0.16724 -0.3,1.06996 -1.934,0.6579 0.481,0.6589 0.927,-0.25489 -0.173,0.96921 1.465,0.50375 0.962,-0.84932 0.633,1.20698 0.392,-0.001 0.087,-0.73447 0.598,0.20654 -0.391,0.81406 -1.83,0.33852 -4.741,2.5127 0.351,1.12537 -0.222,1.15258 0.747,0.0131 -0.335,0.53599 0.943,-0.47554 -0.259,-0.48964 0.356,-1.41352 0.475,0.60954 1.755,-0.25288 2.33,-1.1415 0.065,-0.82514 0.722,-0.50173 2.862,1.13545 0.205,-0.82514 0.88,0.58233 1.355,-0.2549 0.321,1.17071 0.54,-0.32844 -0.117,-0.95511 1.24,0.24583 0.207,-1.13545 1.966,0.33752 0.223,-0.35464 0.969,0.71633 -0.746,0.96115 -0.742,-0.14004 0.391,1.23519 0,0 -1.023,0.21258 0.318,0.83521 -1.597,-0.12996 0.34,0.99641 -0.564,0.38789 -0.071,1.29362 -1.958,-0.46042 -0.928,0.88257 -1.116,0.0665 -0.318,0.98433 -1.235,0.47956 -0.155,1.05687 -1.437,0.22366 -0.636,0.96115 -0.968,-0.0957 -3.032,2.18829 -1.992,0.18739 0.099,0.98231 -2.047,0.18135 -0.936,1.44273 -1.818,1.36113 -1.655,-0.0131 -0.677,1.10119 -1.192,0.20956 -1.02,1.15761 -2.057,0.9128 -1.201,1.48807 0.206,0.42718 -0.71,1.36012 -1.055,0.26295 0.136,0.45842 -0.608,0.45538 -1.826,-0.14709 -0.409,0.88559 -0.709,-0.0776 -1.327,1.77622 0.027,1.49109 -1.01,0.36875 -0.097,0.53699 0.692,0.51685 0.199,3.32474 0.921,2.03313 0.516,0.25389 0.284,0.98634 1.644,1.00951 1.794,0.2156 0.07,0.55715 1.526,-0.42516 1.051,0.1884 1.018,1.09112 0.354,-0.50577 1.37,-0.0907 1.074,-0.89567 2.714,0.65589 0.316,-1.43972 1.313,-1.16366 0.467,-0.29822 1.174,0.54405 -0.522,2.0291 0.741,0.12392 -0.464,1.12437 1.188,1.05485 0.243,0.77073 -0.571,0.11284 0.163,1.73491 -2.003,0.68107 -0.849,-0.81909 -1.94,0.12795 -1.154,1.03369 -0.779,0.25792 -1.749,-0.50879 -2.917,1.612 0.771,2.0966 0.621,0.0675 -0.147,0.66697 0.734,0.34758 -0.468,0.53297 -1.986,0.22165 -0.63,0.47151 0.957,1.60494 1.3,0.0826 0.886,-0.43121 0.424,0.77981 1.145,0.48057 0.686,1.57976 0.11,1.67345 -0.301,1.00045 -0.384,-0.0524 -0.638,1.17272 -0.757,0.39293 -1.061,-0.61861 -0.037,-1.28758 -0.697,0.42114 -0.28,-0.55514 -1.081,0.34558 0.769,1.50419 -0.233,3.00335 0.712,1.55658 1.471,1.49009 -0.593,0.404 -0.339,1.32386 -0.92,-0.18035 -1.149,0.42718 -0.965,-1.18884 -1.128,0.0151 -0.564,-0.50577 0.593,-1.27347 -0.2,-0.83421 -1.604,0.51181 -0.049,0.47554 -0.543,-0.17027 0.195,0.45136 -0.661,0.66998 0.292,0.46245 -1.011,0.39695 -1.287,-1.56263 -0.35,0.3355 -0.62,-0.23374 -0.192,0.44934 -1.833,-1.06291 -0.924,0.8725 -1.406,-0.0252 -0.438,-1.56464 0.242,-0.60148 -0.434,-0.47352 -0.889,1.06391 0.24,0.95612 -0.694,1.0891 0.28,2.32329 -1.837,0.45136 -1.816,1.15459 0.327,2.12179 -2.035,1.10925 -0.376,-0.25288 -1.391,0.48763 -0.359,0.46949 -0.571,-0.82917 -0.993,-0.32139 -0.088,0.6176 0.649,0.43423 -0.236,0.89768 -0.637,-0.005 -0.062,1.344 -0.684,-0.94705 -1.45,0.0363 -0.554,-0.58636 0.421,-0.35665 -0.326,-0.42315 -2.179,-1.39538 0.173,-1.37524 1.038,-1.56162 1.101,0.59745 0.354,0.70726 1.065,-0.18236 0.721,-0.77375 0.654,1.48001 1.29,-0.66293 0.368,-1.47296 1.134,-0.30729 0.042,-0.82514 -0.967,0.0363 -0.279,-0.67099 -0.686,-0.0141 0.628,-1.8679 1.117,-0.58737 -0.328,-1.31277 -0.965,-0.16623 -0.569,-0.85738 -0.231,-1.31983 0.594,-0.0937 -0.137,-0.43927 0.888,-1.07802 1.175,1.29564 1.292,-0.85738 0.059,-0.83622 -0.434,-0.39595 0.711,-0.54808 -0.386,-0.43222 0.226,-0.44531 -1.129,-0.95611 -0.525,0.39796 -0.214,-0.40804 0.432,-0.91682 -0.453,-0.42516 0.243,-1.34703 -1.656,-0.806 -3.063,1.76312 -0.658,-0.79088 -2.722,0.67905 -3.865,-0.91078 -1.053,0.23777 -0.658,-1.05485 0.438,-0.96618 0.952,-0.62969 -1.059,-1.0891 0.144,-0.59443 0.319,0.46144 0.555,-0.13098 -0.472,0.84428 1.079,0.13098 0.561,0.9279 2.331,-1.16869 0.149,-0.66697 -2.056,0.13199 -0.308,0.40602 -1.043,-0.46748 0.662,-0.77376 -0.56,-0.89667 0.2,-0.34255 0.795,1.76513 0.495,-1.44978 -0.388,-1.00448 0.682,-0.43121 -0.125,-0.40904 -3.903,-0.0615 0.11,1.24527 -1.019,0.60853 0.066,1.76513 -1.309,0.16422 -0.271,0.52491 -2.581,-0.75361 -0.149,-0.84529 -0.592,-0.49367 -0.366,0.29519 -0.437,-0.86342 -0.476,1.05888 0.676,1.74095 -0.147,1.39942 0.203,-0.47151 1.223,0.59845 1.886,-0.20553 0.276,1.00045 -0.562,10e-4 0.135,1.02161 -0.789,0.17631 -0.404,0.93294 -1.047,0.11687 -1.958,-3.2391 -0.503,2.49154 0.875,0.37076 -0.704,0.80599 0.139,0.59946 -0.882,0.3224 0.184,0.97324 -0.938,1.00649 1.403,0.63473 0.793,-0.17934 0.03,0.67301 0.834,-0.12392 -1.489,2.20541 -0.07,1.26139 -0.646,0.78584 2.447,0.0453 0.515,0.43725 0.242,0.64379 -0.517,0.46446 2.341,4.22343 -1.5,2.15705 -0.328,1.41855 0.73,3.18672 -0.689,1.19187 0.672,1.20093 -0.705,0.17027 -1.269,1.57371 -0.89,0.46043 -0.375,-0.32039 -1.075,1.0881 -0.69,-0.0736 -0.962,0.89869 -0.865,0.0695 -0.825,0.8876 -0.068,1.02362 -1.098,1.11933 0.736,1.05585 0.386,-0.42012 1.557,0.93999 1.149,-0.28411 0.439,0.67704 -0.567,0.4443 1.062,-0.22064 -0.002,0.4705 -0.631,0.39696 -0.971,-0.15415 -1.279,1.29161 -1.305,0.29016 -0.7,0.98735 -2.535,-0.52894 -1.432,1.12336 0,0 -0.842,-0.73648 0.118,-0.54002 -0.882,-1.5858 -0.806,-0.0866 -0.514,0.90775 -1.172,-0.60651 0.142,-2.06739 -0.672,-0.60147 -1.198,-0.007 -0.247,-0.82816 -0.877,-0.1209 -0.413,-0.90271 -0.497,0.0826 -0.176,0.73346 -0.934,0.0987 -1.301,-2.50463 -1.027,0.27806 -0.384,-0.54807 -0.808,1.04981 -0.459,-0.98634 -1.067,0.3496 -0.428,-0.27303 0.537,-1.1818 -0.446,-1.00548 0.495,-1.71274 -1.748,-0.74253 -1.335,0.88257 -0.104,-1.98175 -0.612,-0.12896 -1.231,-1.61098 -0.933,0.29015 -0.277,-0.47654 -0.012,-1.7067 1.31,-1.58782 -0.411,-1.36415 0.182,-1.39034 -0.923,-0.84832 0.08,-0.92286 -0.802,0.30023 -0.056,0.95108 -0.868,1.06392 -0.946,0.38284 -0.982,-0.93596 0.521,-1.07399 -2.295,-0.92791 -0.659,-1.06593 1.303,-2.82603 0.747,0.14609 0.258,-0.96821 0.379,0.21561 0.427,-0.70122 -0.428,-0.24684 -0.859,0.56924 -1.779,-1.0085 0.489,-0.73346 -0.292,-1.57774 -0.907,0.68006 -0.801,-0.39494 -0.261,0.27102 -0.774998,2.00189 0.588998,0.45539 -1.414,0.86645 -1.168,-0.90876 -2.838,0.10478 -0.818,-1.33594 0.079,-0.87451 -2.276,-0.35263 -0.919,-0.79189 -0.922,1.3037 0.15,0.93093 -0.901,0.0635 -0.586,-1.23015 0.121,-1.0075 0,0 -1.088,0.12493 -0.682,-1.23721 0,0 -1.315,0.32442 -0.923,-0.96216 0.591,-0.4574 0.979,0.30325 0.581,-0.72137 -0.81,0.21359 -1.781,-0.55412 -0.405,0.46849 -0.947,-0.0443 -1.685,-0.88257 0.007,-1.02261 -0.686,-0.20251 -2.267,1.82458 -0.504,-0.93697 -0.913,-0.18034 -0.379,1.63819 -0.976,-0.40703 -0.267,-1.12336 -2.877,0.85939 -0.941,-0.86342 -2.686,-0.0736 -2.203,1.20396 -0.671,-0.72741 -1.115,1.05182 -3.99,-1.68554 0,0 -3.384,-5.86565 -1.071,-4.85009 -2.677,-2.80285 -0.465,-1.29967 -1.466,-1.58681 0.286,-2.97313 -0.458,-4.18413 -1.025,-0.21963 -1.691,0.69618 -2.859,0.30124 -2.513,-0.87249 -3.842,-5.66415 -0.283,-3.02249 1.886,-4.00178 0.236,-5.66012 -0.339,-1.49815 -2.125,-1.13948 -3.912,0.42819 -1.339,-0.25993 -1.957,-1.44778 -4.485,-2.22153 -0.501,-1.3571 0.617,-4.95587 1.359,-3.50206 5.942,-5.60068 1.555,-2.34847 1.675,-1.2755 1.916,-4.99416 1.029,-1.59386 4.38,-4.13577 2.461,-0.61256 1.651,0.33751 2.292,2.50665 0.132,1.78629 1.659,2.8885 2.649,0.44531 8.138,-3.40232 2.863,-0.56621 5.203,-0.0756 5.005,-2.09962 0.752,-4.02898 1.31,-1.90518 3.947,-3.59878 2.46,-7.32551 1.732,-2.37165 6.837,-4.0985 4.824,-2.21145 1.221,-2.88447 1.867,-2.4462 3.812,-7.41417 2.513,-9.20651 4.601,-2.04824 3.685,-1.06593 z" />
+                    </svg>
+                    <span class="journey-node__beacon" style="top: 68%; left: 42%;"></span>
+                  </div>
+                  <span class="journey-node__badge">West Belt</span>
+                </div>
+                <!-- State Name & Grounded Metrics (Below the Map) -->
+                <div class="journey-node__info">
+                  <h4 class="journey-node__name">Rajasthan</h4>
+                  <div class="journey-node__stat">60 Schools · 3 Blocks</div>
+                  <div class="journey-node__tag">Foundational Literacy & Tribal Youth</div>
+                </div>
+              </div>
+
+              <!-- Connecting Corridor Route: Rajasthan ➔ Delhi -->
+              <div class="journey-line">
+                <div class="journey-line__track">
+                  <svg viewBox="0 0 120 28" fill="none" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="corridorGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#9B51E0" />
+                        <stop offset="100%" stop-color="#FF6F59" />
+                      </linearGradient>
+                    </defs>
+                    <line x1="6" y1="14" x2="114" y2="14" stroke="url(#corridorGrad1)" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round" class="journey-line__path" />
+                    <polygon points="65,14 56,9 58,14 56,19" fill="#FF6F59" />
+                  </svg>
+                </div>
+                <span class="journey-line__label">Shared Pedagogy</span>
+              </div>
+
+              <!-- Node 2: Delhi (Capital Systems) -->
+              <div class="journey-node journey-node--delhi" style="--node-color: #FF6F59; --node-tint: rgba(255, 111, 89, 0.08); --node-border: rgba(255, 111, 89, 0.28); --node-shadow: rgba(255, 111, 89, 0.18);">
+                <!-- Genuine Delhi State Map Silhouette (Main Focus) -->
+                <div class="journey-node__map-wrap" title="Geographic boundary of Delhi">
+                  <div class="journey-node__map-inner">
+                    <svg viewBox="180 203 13 15" class="journey-node__map-svg" aria-hidden="true">
+                      <path d="m 188.413,205.10421 0.637,0.75563 -0.427,0.95813 0.581,0.18336 1.261,1.79838 0.807,-0.0816 -0.257,1.70468 0.523,0.85436 -0.887,1.00649 0.919,1.37926 0,0 -1.99,0.58233 -0.354,0.49166 0.312,0.83824 -1.567,0.48662 -0.994,-0.81003 -0.222,-1.22814 -0.737,-0.63069 -0.496,0.1209 -0.894,-0.65789 -0.011,0.67703 -0.776,-0.31333 -1.865,0.44129 -0.874,-1.14452 -0.055,-0.82212 0.415,-0.0222 0.484,-1.08206 1.171,-0.001 -0.343,-0.46849 0.776,-1.15056 -0.257,-2.76054 1.868,-0.38487 0.927,-1.14451 1.104,0.45841 0.223,0.56823 z" />
+                    </svg>
+                    <span class="journey-node__beacon" style="top: 50%; left: 50%;"></span>
+                  </div>
+                  <span class="journey-node__badge">Urban Systems</span>
+                </div>
+                <!-- State Name & Grounded Metrics (Below the Map) -->
+                <div class="journey-node__info">
+                  <h4 class="journey-node__name">Delhi</h4>
+                  <div class="journey-node__stat">16 Schools · MCD Clusters</div>
+                  <div class="journey-node__tag">Teacher Well-being & Parent Governance</div>
+                </div>
+              </div>
+
+              <!-- Connecting Corridor Route: Delhi ➔ Bihar -->
+              <div class="journey-line">
+                <div class="journey-line__track">
+                  <svg viewBox="0 0 120 28" fill="none" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="corridorGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#FF6F59" />
+                        <stop offset="100%" stop-color="#1CA6A0" />
+                      </linearGradient>
+                    </defs>
+                    <line x1="6" y1="14" x2="114" y2="14" stroke="url(#corridorGrad2)" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round" class="journey-line__path" />
+                    <polygon points="65,14 56,9 58,14 56,19" fill="#1CA6A0" />
+                  </svg>
+                </div>
+                <span class="journey-line__label">Community Scaling</span>
+              </div>
+
+              <!-- Node 3: Bihar (Eastern Rural Corridors) -->
+              <div class="journey-node journey-node--bihar" style="--node-color: #1CA6A0; --node-tint: rgba(28, 166, 160, 0.08); --node-border: rgba(28, 166, 160, 0.28); --node-shadow: rgba(28, 166, 160, 0.18);">
+                <!-- Genuine Bihar State Map Silhouette (Main Focus) -->
+                <div class="journey-node__map-wrap" title="Geographic boundary of Bihar">
+                  <div class="journey-node__map-inner">
+                    <svg viewBox="314 235 110 82" class="journey-node__map-svg" aria-hidden="true">
+                      <path d="m 416.975,260.26064 0.017,0.0796 0,0 -0.017,-0.0796 z m -83.434,-22.94171 0.695,-0.0735 -0.041,0.73144 1.192,0.38487 0.057,0.63976 0.955,-0.22568 0.83,1.60091 6.826,1.08608 1.487,2.91268 -0.348,2.81293 -0.661,1.13545 2.388,1.05082 0.332,-0.35061 0.438,0.51785 0.757,-0.55916 1.293,1.17071 1.482,0.21964 0.336,0.47654 -0.225,0.56521 1.939,0.68913 -0.796,0.73547 3.627,-0.26296 -0.389,1.28557 0.694,1.2503 2.597,0.40602 1.534,-1.16869 0.964,0.21661 3.789,-2.11574 2.095,1.79334 -0.044,3.3187 1.783,1.21504 0.701,-0.16423 -0.025,0.96418 2.057,-1.05082 0.256,-0.88761 1.427,-0.36068 2.304,0.88559 -0.049,0.52692 1.174,-0.19243 0.525,0.6176 0.731,-0.67301 1.564,-0.0584 4.5,1.90417 0.598,0.96619 3.364,1.75405 0.716,-0.85335 1.425,0.46244 1.27,-0.53901 -0.049,-0.56419 0.799,-0.0826 0.06,-0.63774 1.729,-0.35867 0.619,-1.29363 0.564,0.0353 0.411,3.17563 1.489,1.08205 1.961,-0.16522 0.202,0.87249 0.975,0.0584 0.597,0.55211 0.584,-1.41049 2.046,-0.75664 2.918,1.39237 0.961,-0.2952 0.542,-0.9813 1.171,0.64681 0.685,-0.1078 0.488,-1.33091 1.234,0.76671 0.826,-1.17676 0.81,1.60394 1.357,0.60248 0.13,0.64379 0.674,0.002 0.097,-0.63473 1.261,-1.07097 0.183,-2.30011 0,0 0.822,0.57729 0.479,-0.6186 1.318,-0.34255 0.045,0.46043 -1.138,0.97929 0.309,0.43523 0.68,-0.0997 0.058,0.68208 0.814,0.59442 -0.784,0.65084 0.15,0.43524 0.627,-0.13601 0.509,0.63775 -1.625,1.69058 -1.461,0.67502 -1.563,1.80241 -0.678,-0.0463 -0.51,0.8604 -1.026,-0.25994 0.085,1.65028 -0.633,-0.0725 -0.142,0.3617 -0.381,-0.51483 -1.482,1.08608 -0.255,2.54393 -0.548,0.54405 0.399,0.94805 1.843,0.45942 -0.576,0.54002 0.568,0.32139 -0.252,1.04981 0.71,-0.0363 0.599,1.08709 1.834,0.79391 -0.272,1.25131 0.392,0.0927 -0.696,1.06794 0.308,1.16769 0.776,0.76268 -0.051,0.54405 -0.896,-0.13098 -0.42,-0.56319 -0.068,0.37983 -0.368,-0.19949 -0.013,-0.51583 -1.256,-0.26498 -0.566,0.74152 -0.414,-0.27202 -0.33,1.17575 -0.62,0.0191 -0.526,0.70625 -0.572,-0.2428 -0.466,0.91984 0.139,0.62868 0.484,0.13299 -0.102,0.92387 1.518,1.26844 -0.705,1.0075 0.29,0.81305 -1.027,-0.49267 0,0 -0.09,-0.59543 -1.581,-0.23676 -0.495,-1.24627 -1.616,-0.0292 -0.562,-0.85839 -0.684,0.40502 -0.161,1.14451 -1.219,-0.31434 0.297,0.75865 -0.482,0.50073 -0.011,1.07096 -1.682,-0.76166 -0.459,0.52087 -0.972,-0.41811 -0.678,3.10108 -0.849,-0.38386 -0.82,0.3768 -1.352,1.51125 0.237,3.20787 -0.149,0.62868 -0.765,0.0665 -0.752,0.76973 0.379,0.48058 -0.967,4.49545 -2.52,-0.83219 -0.67,1.29866 0.273,1.10422 -0.728,-0.65991 -0.456,0.38889 -0.368,-0.41005 -0.769,0.0846 0.115,-0.69014 -0.601,-0.58334 -0.55,0.0413 -0.403,0.97324 -1.323,0.35061 -1.37,-1.02563 -1.177,1.61602 -0.858,0.39897 -0.358,2.1369 -0.477,0.0715 -0.285,1.22612 -0.767,-0.24281 -1.357,-1.48606 -1.499,-0.42214 0.697,-1.07097 -0.176,-1.14754 0.394,-0.59543 -1.229,0.18941 -0.979,-0.82816 -0.469,0.61357 -1.291,-0.42416 -0.186,-2.34545 -0.793,-0.94906 -0.994,0.11485 0.241,-0.88357 -2.099,1.09615 -1.519,-1.57472 -2.104,0.0312 -0.848,-0.54808 -0.84,2.52277 -0.986,0.60853 0.317,2.42605 -1.845,-0.48662 -0.173,0.87249 -0.659,-10e-4 -0.388,0.93898 -0.666,-0.6045 -4.27,0.55413 -0.012,0.67905 -2.748,0.79189 0.392,0.76973 -1.674,1.15761 -0.502,-0.17429 0.224,-1.22411 -0.479,0.57024 -1.316,0.0665 -0.458,0.83521 -1.476,0.0887 -0.374,-2.08955 -0.958,0.23677 -0.037,-1.35912 -0.781,-0.41408 -2.437,1.68554 -0.433,1.44274 -1.796,-0.4292 -0.141,0.65387 -0.925,0.17732 0.083,0.8473 -0.669,1.20598 -0.817,-1.18784 -0.776,0.16724 0.106,-0.63976 -0.844,-0.70323 -0.97,-0.14105 -0.436,-0.63674 0.321,-0.17832 -0.779,-0.45237 0.021,-0.69014 0.674,-0.50677 -0.699,-1.45784 -0.497,0.0403 0.228,0.28411 -0.48,0.48763 -0.464,-0.51685 -0.366,0.41509 -0.611,-0.46546 -0.323,0.18941 0.134,0.84629 -0.695,-0.68912 -0.126,0.81808 -0.633,0.54002 -1.319,-3.01745 -1.142,-0.59442 -1.334,2.07846 -1.266,0.34658 -3.168,0.64379 -4.574,-0.50878 0,0 0.904,-2.28702 -0.918,-0.58838 0.339,-0.68107 -0.69,-0.56722 -0.019,-0.7395 -0.56,0.10478 -1.389,-1.17575 0.075,-1.12941 -0.762,-0.86745 -0.212,-3.23507 -0.538,-0.15818 0.82,-2.47542 -0.461,-1.32486 0.299,-0.40703 0.809,-0.18739 0.44,-0.9803 1.068,-0.0625 1.657,-1.52334 0.517,0.22064 1.219,-0.49568 0.583,-0.89265 0.812,-0.0776 -0.288,-0.16523 0.405,-0.41106 0.197,0.23072 0.596,-0.56723 0.616,0.52693 0.784,-0.53599 -0.104,-0.47957 0.921,-0.12292 -0.589,-0.67401 0.856,-0.18135 1.38,-1.97066 3.338,-1.83869 -0.144,-1.35105 0.519,-0.5773 1.126,-0.24683 0.965,0.64177 0.18,0.78585 1.731,0.18941 -0.042,-0.36371 0.732,0.1209 0.267,-1.69058 1.019,-0.0957 0.458,1.14552 0.982,-0.3496 0.829,0.85235 0.758,-0.15113 0.236,-0.9813 -0.094,0.78383 0.438,0.20452 0.069,-1.21907 1.569,0.1884 -0.629,-0.7526 0.412,-0.77879 -1.334,-1.01153 -0.618,0.0746 0.035,-1.01153 -2.205,-0.34255 -0.314,-0.90775 -1.191,-0.65286 -1.152,0.28814 -1.979,-1.2503 -0.745,0.21157 0.021,-0.7929 -1.595,-1.65934 -0.879,-0.0736 -0.647,-1.0619 -0.139,-2.23362 1.42,0.45538 0.704,-0.95208 0.97,0.37479 0.469,-1.66439 -0.217,-1.33291 -2.079,-0.24583 -1.278,-1.49916 -0.607,0.32441 -1.667,-0.36672 -0.002,-1.58983 1.263,0.22265 0.243,-0.54707 1.541,-0.27102 0.728,-1.31679 -0.016,-1.01455 3.986,1.02059 2.977,-0.65185 -0.255,-1.03369 -1.603,-0.30628 -0.578,-1.62006 -1.061,0.5632 -0.28,-0.2408 -0.196,-0.41307 0.579,-1.21303 -0.234,-1.2634 -0.667,-0.2015 -0.844,0.85738 -0.78,-0.4977 0.192,-0.75059 -0.842,-0.31131 -0.222,0.55714 -0.796,-0.34255 -0.091,-0.94402 -0.477,-0.2559 0.455,-0.45237 -0.122,-1.9485 -1.048,-0.56319 0.627,-0.63271 -1.702,0.0584 0.824,-2.53285 -0.509,-0.81708 -1.183,-0.57528 0.58,-1.05586 -0.188,-0.49972 -1.299,0.33348 -0.538,-0.27303 0.619,-0.66595 0,0 1.045,-0.78686 -0.694,-0.18034 -0.104,-0.86443 1.318,-0.49368 2.013,0.37278 1.427,-1.31982 0.048,-0.64682 0.423,0.0826 z" />
+                    </svg>
+                    <span class="journey-node__beacon" style="top: 52%; left: 56%;"></span>
+                  </div>
+                  <span class="journey-node__badge">East Belt</span>
+                </div>
+                <!-- State Name & Grounded Metrics (Below the Map) -->
+                <div class="journey-node__info">
+                  <h4 class="journey-node__name">Bihar</h4>
+                  <div class="journey-node__stat">70 Schools · 2 Districts</div>
+                  <div class="journey-node__tag">Learning Festivals & Creative Melas</div>
                 </div>
               </div>
             </div>
 
-            <!-- BIHAR -->
-            <div class="state-card reveal" style="--card-color: #1CA6A0; --card-bg: #E8F8F7;">
-              <div class="state-icon-wrapper">
-                <svg viewBox="0 0 24 24" class="icon-map"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <!-- Milestone Ribbon -->
+            <div class="impact-journey__ribbon">
+              <div class="journey-stat-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                <span><strong>146+</strong> Govt Schools</span>
               </div>
-              <h3 class="state-title">Bihar</h3>
-              <div class="state-stat-grid">
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
-                    <span class="state-stat-val">70</span>
-                  </div>
-                  <span class="state-stat-label">Schools</span>
-                </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                    <span class="state-stat-val">7,418</span>
-                  </div>
-                  <span class="state-stat-label">Direct Children</span>
-                </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-                    <span class="state-stat-val">210+</span>
-                  </div>
-                  <span class="state-stat-label">Teachers</span>
-                </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-star"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                    <span class="state-stat-val">175+</span>
-                  </div>
-                  <span class="state-stat-label">Volunteers</span>
-                </div>
+              <div class="journey-stat-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                <span><strong>13,115+</strong> Direct Children & Students</span>
+              </div>
+              <div class="journey-stat-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                <span><strong>1,482+</strong> Educators & Fellows</span>
+              </div>
+              <div class="journey-stat-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span><strong>100%</strong> Community Ownership</span>
               </div>
             </div>
-
-            <!-- DELHI -->
-            <div class="state-card reveal" style="--card-color: #FF6F59; --card-bg: #FFF0EE;">
-              <div class="state-icon-wrapper">
-                <svg viewBox="0 0 24 24" class="icon-map"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              </div>
-              <h3 class="state-title">Delhi</h3>
-              <div class="state-stat-grid">
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
-                    <span class="state-stat-val">16</span>
-                  </div>
-                  <span class="state-stat-label">Schools</span>
-                </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-                    <span class="state-stat-val">1,272</span>
-                  </div>
-                  <span class="state-stat-label">Champion Teachers</span>
-                </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                    <span class="state-stat-val">4,053</span>
-                  </div>
-                  <span class="state-stat-label">Direct Students</span>
-                </div>
-                <div class="state-stat">
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <svg viewBox="0 0 24 24" class="icon-star"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                    <span class="state-stat-val">234</span>
-                  </div>
-                  <span class="state-stat-label">Star Parents</span>
-                </div>
-              </div>
-            </div>
-
           </div>
         </div>
 
-        <!-- PANEL: BY PROGRAM -->
-        <div id="panelProgram" class="achieve-panel">
-          <div class="bento-grid">
-            
-            <!-- 1. iDiscover Raj -->
-            <div class="bento-item bento-col-6 reveal" style="--bento-color: #08B9DB; --bento-bg: #E6F8FC;">
-              <div class="bento-header">
-                <h4 class="bento-title">iDiscover</h4>
-                <span class="bento-badge">Rajasthan</span>
-              </div>
-              <p class="bento-desc">Establishing Centres of Excellence in schools demonstrating the Whole School Transformation model, with active support of local community leadership.</p>
-              <div class="bento-stats">
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> 50 Schools</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg> 25 Fellows</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> 1,402 Children</div>
-              </div>
-            </div>
+        <!-- ═══ TAB PANEL 2: PROGRAMS IN 2025–26 ═══ -->
+        <div id="panelProgram" class="achieve-panel" role="tabpanel" aria-labelledby="tabProgram">
+          <div class="achieve-programs-grid">
 
-            <!-- 3. iDiscover Bihar -->
-            <div class="bento-item bento-col-6 reveal" style="--bento-color: #1CA6A0; --bento-bg: #E8F8F7;">
-              <div class="bento-header">
-                <h4 class="bento-title">iDiscover</h4>
-                <span class="bento-badge">Bihar</span>
+            <!-- PROG 1: iDiscover Whole School Transformation (Rajasthan) -->
+            <article class="achieve-prog-card reveal" style="--prog-accent: #08B9DB;">
+              <div class="achieve-prog-card__img">
+                <img src="/assets/programs/joyful-learning.jpg" alt="iDiscover Whole School Transformation in Rajasthan" loading="lazy" />
+                <span class="achieve-prog-card__badge" style="background:#08B9DB;">Rajasthan</span>
               </div>
-              <p class="bento-desc">Establishing Centres of Excellence in schools demonstrating the Whole School Transformation model, with active support of local community leadership.</p>
-              <div class="bento-stats">
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> 30 Schools</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> 1,050+ Children</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg> 90+ Teachers</div>
+              <div class="achieve-prog-card__body">
+                <span class="achieve-prog-card__state">Demonstration · Rajasthan</span>
+                <h4 class="achieve-prog-card__title">iDiscover Whole School</h4>
+                <p class="achieve-prog-card__desc">
+                  Establishing Centres of Excellence in government schools demonstrating whole-school pedagogical transformation with local community leadership.
+                </p>
+                <div class="achieve-prog-card__metrics">
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    50 Schools
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/></svg>
+                    25 Fellows
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg>
+                    1,402 Children
+                  </span>
+                </div>
               </div>
-            </div>
+            </article>
 
-            <!-- 5. Teacher Support Program - Delhi -->
-            <div class="bento-item bento-col-8 reveal" style="--bento-color: #FF6F59; --bento-bg: #FFF0EE;">
-              <div class="bento-header">
-                <h4 class="bento-title">Teacher Support Program</h4>
-                <span class="bento-badge">Delhi</span>
+            <!-- PROG 2: iDiscover Whole School Transformation (Bihar) -->
+            <article class="achieve-prog-card reveal" style="--prog-accent: #1CA6A0;">
+              <div class="achieve-prog-card__img">
+                <img src="/assets/programs/classroom-facilitation.jpg" alt="iDiscover Whole School Transformation in Bihar" loading="lazy" />
+                <span class="achieve-prog-card__badge" style="background:#1CA6A0;">Bihar</span>
               </div>
-              <p class="bento-desc">Building a cohort of compassionate and pedagogically strong teachers who create high-impact classrooms for 4000+ children across 15 government schools.</p>
-              <div class="bento-stats">
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> 15 Schools</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg> 100 Champion Teachers</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> 4,053 Direct Students</div>
+              <div class="achieve-prog-card__body">
+                <span class="achieve-prog-card__state">Demonstration · Bihar</span>
+                <h4 class="achieve-prog-card__title">iDiscover Whole School</h4>
+                <p class="achieve-prog-card__desc">
+                  Demonstrating cluster excellence and joyful learning toolkits in public schools, supported by dedicated mentor teachers and school facilitators.
+                </p>
+                <div class="achieve-prog-card__metrics">
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    30 Schools
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg>
+                    1,050+ Children
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+                    90+ Teachers
+                  </span>
+                </div>
               </div>
-            </div>
-            
-            <!-- 2. Fale Fale Shiksha Muhim - Raj -->
-            <div class="bento-item bento-col-4 reveal" style="--bento-color: #9B51E0; --bento-bg: #F5EEFC;">
-              <div class="bento-header">
-                <h4 class="bento-title">Fale Fale Shiksha</h4>
-                <span class="bento-badge">Rajasthan</span>
-              </div>
-              <p class="bento-desc">Supporting early childhood through Secondary children with Foundational Literacy and Numeracy.</p>
-              <div class="bento-stats">
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> 10 Schools</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg> 10 Fellows</div>
-              </div>
-            </div>
+            </article>
 
-            <!-- 4. Learning Festival Community Leadership -->
-            <div class="bento-item bento-col-4 reveal" style="--bento-color: #4FB6E8; --bento-bg: #E6F8FC;">
-              <div class="bento-header">
-                <h4 class="bento-title">Learning Festival</h4>
-                <span class="bento-badge">Bihar</span>
+            <!-- PROG 3: Teacher Support Program (Delhi) -->
+            <article class="achieve-prog-card reveal" style="--prog-accent: #FF6F59;">
+              <div class="achieve-prog-card__img">
+                <img src="/assets/programs/teachers-workshop.jpg" alt="Teacher Support Program in Delhi MCD Schools" loading="lazy" />
+                <span class="achieve-prog-card__badge" style="background:#FF6F59;">Delhi</span>
               </div>
-              <p class="bento-desc">Bringing out innovation, creativity, and community participation with the spirit of learning.</p>
-              <div class="bento-stats">
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> 6,368+ Children</div>
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-school"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> 40 Schools</div>
+              <div class="achieve-prog-card__body">
+                <span class="achieve-prog-card__state">Demonstration · Delhi</span>
+                <h4 class="achieve-prog-card__title">Teacher Support Program</h4>
+                <p class="achieve-prog-card__desc">
+                  Building a cohort of compassionate and pedagogically skilled public school educators who create high-impact, trauma-informed classrooms.
+                </p>
+                <div class="achieve-prog-card__metrics">
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    15 Schools
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+                    100 Champion Teachers
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg>
+                    4,053 Students
+                  </span>
+                </div>
               </div>
-            </div>
+            </article>
 
-            <!-- 6. Star Parent Program - Delhi -->
-            <div class="bento-item bento-col-4 reveal" style="--bento-color: #38B6FF; --bento-bg: #EBF8FF;">
-              <div class="bento-header">
-                <h4 class="bento-title">Star Parent</h4>
-                <span class="bento-badge">Delhi</span>
+            <!-- PROG 4: Fale Fale Shiksha Muhim (Rajasthan) -->
+            <article class="achieve-prog-card reveal" style="--prog-accent: #9B51E0;">
+              <div class="achieve-prog-card__img">
+                <img src="/assets/programs/fale-fale.jpg" alt="Fale Fale Shiksha Muhim doorstep learning in Rajasthan" loading="lazy" />
+                <span class="achieve-prog-card__badge" style="background:#9B51E0;">Rajasthan</span>
               </div>
-              <p class="bento-desc">Building active parents who bridge the gap of School and Community for stronger outcomes.</p>
-              <div class="bento-stats">
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-star"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg> 234 Star Parents</div>
+              <div class="achieve-prog-card__body">
+                <span class="achieve-prog-card__state">Community Leadership · Rajasthan</span>
+                <h4 class="achieve-prog-card__title">Fale Fale Shiksha Muhim</h4>
+                <p class="achieve-prog-card__desc">
+                  Doorstep learning pods deployed directly inside remote tribal hamlets, accelerating foundational literacy and numeracy for out-of-school children.
+                </p>
+                <div class="achieve-prog-card__metrics">
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    10 Schools
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/></svg>
+                    10 Fellows
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/></svg>
+                    Tribal Hamlets
+                  </span>
+                </div>
               </div>
-            </div>
+            </article>
 
-            <!-- 7. Hausla - Delhi -->
-            <div class="bento-item bento-col-4 reveal" style="--bento-color: #C06C84; --bento-bg: #FCF0F3;">
-              <div class="bento-header">
-                <h4 class="bento-title">Hausla</h4>
-                <span class="bento-badge">Delhi</span>
+            <!-- PROG 5: Learning Festival (Bihar) -->
+            <article class="achieve-prog-card reveal" style="--prog-accent: #4FB6E8;">
+              <div class="achieve-prog-card__img">
+                <img src="/assets/programs/learning-festival.jpg" alt="Learning Festivals celebration in Bihar" loading="lazy" />
+                <span class="achieve-prog-card__badge" style="background:#4FB6E8;">Bihar</span>
               </div>
-              <p class="bento-desc">Focusing on teachers' well-being that supports creating compassionate classrooms.</p>
-              <div class="bento-stats">
-                <div class="bento-stat"><svg viewBox="0 0 24 24" class="icon-users"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg> 1,172 Teachers</div>
+              <div class="achieve-prog-card__body">
+                <span class="achieve-prog-card__state">Community Leadership · Bihar</span>
+                <h4 class="achieve-prog-card__title">Learning Festivals</h4>
+                <p class="achieve-prog-card__desc">
+                  Intensive project-based creative studios and village melas where outside university interns and grassroots youth ignite children's reasoning and expression.
+                </p>
+                <div class="achieve-prog-card__metrics">
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    40 Schools
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg>
+                    6,368+ Children
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    Creative Melas
+                  </span>
+                </div>
               </div>
-            </div>
+            </article>
 
-          </div>
-        </div>
+            <!-- PROG 6: STAR Parents & Hausla Well-being (Delhi) -->
+            <article class="achieve-prog-card reveal" style="--prog-accent: #0C4957;">
+              <div class="achieve-prog-card__img">
+                <img src="/assets/programs/star-parents.jpg" alt="STAR Parents Program and Hausla Well-being in Delhi" loading="lazy" />
+                <span class="achieve-prog-card__badge" style="background:#0C4957;">Delhi</span>
+              </div>
+              <div class="achieve-prog-card__body">
+                <span class="achieve-prog-card__state">Systems Excellence · Delhi</span>
+                <h4 class="achieve-prog-card__title">STAR Parents & Hausla</h4>
+                <p class="achieve-prog-card__desc">
+                  Building active parent governance across School Management Committees (SMCs) alongside emotional well-being circles for public school educators.
+                </p>
+                <div class="achieve-prog-card__metrics">
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    234 STAR Parents
+                  </span>
+                  <span class="achieve-prog-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+                    1,172 Well-being Teachers
+                  </span>
+                </div>
+              </div>
+            </article>
 
-      </div>
+          </div><!-- /achieve-programs-grid -->
+        </div><!-- /panelProgram -->
 
-      
-      <script>
-        function switchAchieveTab(panelId, btn) {
-          document.querySelectorAll('.achieve-panel').forEach(p => p.classList.remove('active'));
-          document.querySelectorAll('.achieve-toggle-btn').forEach(b => b.classList.remove('active'));
-          
-          document.getElementById(panelId).classList.add('active');
-          btn.classList.add('active');
-          
-          const pill = document.getElementById('achievePill');
-          pill.style.left = btn.offsetLeft + 'px';
-          pill.style.width = btn.offsetWidth + 'px';
-          
-          // Re-trigger reveal animations in the active panel
-          const newReveals = document.getElementById(panelId).querySelectorAll('.reveal');
-          newReveals.forEach(r => {
-             r.classList.remove('active');
-             setTimeout(() => r.classList.add('active'), 50);
-          });
-        }
-        
-        // Setup initial pill width
-        document.addEventListener('DOMContentLoaded', () => {
-           const btn = document.querySelector('.achieve-toggle-btn.active');
-           if(btn) {
-              const pill = document.getElementById('achievePill');
-              if(pill) {
-                 pill.style.left = btn.offsetLeft + 'px';
-                 pill.style.width = btn.offsetWidth + 'px';
-              }
-           }
-        });
-      </script>
-
+      </div><!-- /container -->
     </section>
 
 
@@ -4961,13 +5370,14 @@
             children's potential across India.
           </p>
         </div>
-        <form class="newsletter__form reveal" action="#" method="POST" aria-label="Newsletter signup form" style="background: rgba(255, 255, 255, 0.18); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); padding: 8px; border-radius: 60px; border: 1px solid rgba(255, 255, 255, 0.35); box-shadow: 0 20px 40px rgba(0,0,0,0.3); max-width: 540px; margin: var(--space-lg) auto 0; display: flex; gap: 8px;">
-          <input type="email" class="newsletter__input" placeholder="Your email address" required aria-label="Email address" id="newsletter-email" style="background: transparent; border: none; color: #ffffff; padding: 0.9rem 1.5rem; font-size: 1.05rem; outline: none; width: 100%; flex: 1;" />
+        <form class="newsletter__form reveal" data-newsletter-form action="#" method="POST" aria-label="Newsletter signup form" style="background: rgba(255, 255, 255, 0.18); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); padding: 8px; border-radius: 60px; border: 1px solid rgba(255, 255, 255, 0.35); box-shadow: 0 20px 40px rgba(0,0,0,0.3); max-width: 540px; margin: var(--space-lg) auto 0; display: flex; gap: 8px;">
+          <input type="email" name="email" autocomplete="email" class="newsletter__input" placeholder="Your email address" required aria-label="Email address" id="newsletter-email" style="background: transparent; border: none; color: #ffffff; padding: 0.9rem 1.5rem; font-size: 1.05rem; outline: none; width: 100%; flex: 1;" />
           <style>#newsletter-email::placeholder { color: rgba(255, 255, 255, 0.8); }</style>
           <button type="submit" class="btn btn--primary" style="background: var(--color-teal); color: #ffffff; border-radius: 50px; font-weight: 800; padding: 0.9rem 2rem; border: none; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(8, 185, 219, 0.4);">
             Subscribe
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 8H14M14 8L10 4M14 8L10 12"/></svg>
           </button>
+          <span class="sr-only" data-newsletter-status aria-live="polite"></span>
         </form>
         <div class="reveal" style="margin-top: var(--space-2xl); display: flex; justify-content: center; gap: var(--space-lg); flex-wrap: wrap;">
           <a href="/donate.html" class="btn btn--primary btn--lg" style="background: var(--color-teal); color: #ffffff; font-weight: 800; border-radius: 50px; box-shadow: 0 8px 25px rgba(8, 185, 219, 0.4); transform: scale(1.02); transition: all 0.3s ease;">

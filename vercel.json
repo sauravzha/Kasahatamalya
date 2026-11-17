@@ -1,6 +1,54 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
+      ]
+    },
+    {
+      "source": "/policies/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/certificates/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" },
+        { "key": "Content-Disposition", "value": "inline" }
+      ]
+    },
+    {
+      "source": "/certifiactes/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" },
+        { "key": "Content-Disposition", "value": "inline" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/programs/cell.html", "destination": "/programs#school-excellence", "permanent": false },
+    { "source": "/programs/learning-festivals.html", "destination": "/programs#learning-festivals", "permanent": false },
+    { "source": "/programs/fale-fale.html", "destination": "/programs#fale-fale", "permanent": false },
+    { "source": "/programs/wst.html", "destination": "/programs#school-excellence", "permanent": false },
+    { "source": "/programs/diganth.html", "destination": "/programs", "permanent": false },
+    { "source": "/programs/hausla.html", "destination": "/programs", "permanent": false },
+    { "source": "/programs/khushishala.html", "destination": "/programs", "permanent": false },
+    { "source": "/programs/idiscover.html", "destination": "/programs", "permanent": false },
+    { "source": "/resources.html", "destination": "/press", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/story", "destination": "/story.html" },
     { "source": "/programs", "destination": "/programs.html" },

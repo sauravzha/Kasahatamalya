@@ -1,9 +1,16 @@
+import { initProgramsShowcase } from './programs-showcase.js';
+import { initAnnualImpact } from './annual-impact.js';
+import { initApproachSection } from './approach-section.js';
+
 document.addEventListener('DOMContentLoaded', () => {
   // Check for reduced motion preference
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ── NAVBAR ──
   initNavbar();
+
+  // ── NEWSLETTER SIGNUP ──
+  initNewsletterForms();
 
   // ── SCROLL REVEALS ──
   if (!prefersReducedMotion) {
@@ -60,6 +67,15 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!prefersReducedMotion && window.matchMedia('(hover: hover)').matches) {
     initHoverReveal();
   }
+
+  // ── THREE-PRONGED APPROACH SECTION ──
+  initApproachSection();
+
+  // ── PROGRAMS SHOWCASE & GALLERY ──
+  initProgramsShowcase();
+
+  // ── ANNUAL IMPACT REPORT 2025–26 ──
+  initAnnualImpact();
 });
 
 
@@ -108,6 +124,60 @@ function initNavbar() {
       mobileMenu.classList.remove('active');
       document.body.style.overflow = '';
     }
+  });
+}
+
+
+/* ── Newsletter Signup ── */
+function initNewsletterForms() {
+  document.querySelectorAll('[data-newsletter-form]').forEach(form => {
+    const input = form.querySelector('input[type="email"]');
+    const button = form.querySelector('button[type="submit"]');
+    const status = form.querySelector('[data-newsletter-status]');
+
+    if (!input || !button) return;
+
+    const defaultLabel = button.innerHTML;
+
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+
+      if (!input.checkValidity()) {
+        input.reportValidity();
+        return;
+      }
+
+      button.disabled = true;
+      button.setAttribute('aria-busy', 'true');
+      button.textContent = 'Joining…';
+      if (status) status.textContent = 'Submitting your email address.';
+
+      try {
+        const response = await fetch('/api/newsletter', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: input.value.trim() }),
+        });
+        const data = await response.json();
+
+        if (!response.ok || !data.success) {
+          throw new Error(data.error || 'Unable to subscribe right now.');
+        }
+
+        form.reset();
+        button.textContent = 'Joined ✓';
+        if (status) status.textContent = 'Thank you. You have been subscribed.';
+      } catch (error) {
+        button.textContent = 'Try again';
+        if (status) status.textContent = error.message || 'Unable to subscribe right now.';
+      } finally {
+        window.setTimeout(() => {
+          button.disabled = false;
+          button.removeAttribute('aria-busy');
+          button.innerHTML = defaultLabel;
+        }, 3000);
+      }
+    });
   });
 }
 
