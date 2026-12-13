@@ -1176,11 +1176,11 @@
                 
                 <!-- Pins -->
                 <!-- Rajasthan -->
-                <div class="map-dot" style="top: 36%; left: 22%; --state-color: #1CA6A0;" title="Rajasthan" onclick="switchStateDeck('rj')"></div>
+                <div class="map-dot" style="top: 36%; left: 22%; --state-color: #1CA6A0;" title="Rajasthan" data-state-deck="rj"></div>
                 <!-- Delhi -->
-                <div class="map-dot" style="top: 26%; left: 30%; --state-color: #38B6FF;" title="Delhi" onclick="switchStateDeck('dl')"></div>
+                <div class="map-dot" style="top: 26%; left: 30%; --state-color: #38B6FF;" title="Delhi" data-state-deck="dl"></div>
                 <!-- Bihar -->
-                <div class="map-dot" style="top: 36%; left: 56%; --state-color: #FFC72C;" title="Bihar" onclick="switchStateDeck('br')"></div>
+                <div class="map-dot" style="top: 36%; left: 56%; --state-color: #FFC72C;" title="Bihar" data-state-deck="br"></div>
               </div>
             </div>
           </div>
@@ -1189,16 +1189,16 @@
           <div class="impact-data-col reveal">
             <!-- Deck Tabs -->
             <div class="deck-tabs" style="display: flex; gap: 0.35rem; background: rgba(255,255,255,0.18); padding: 4px; border-radius: 100px; backdrop-filter: blur(10px); width: fit-content; margin-bottom: 0.25rem; border: 1px solid rgba(255,255,255,0.3);">
-              <button class="deck-tab active" onclick="switchStateDeck('rj')" id="tab-rj" style="padding: 6px 16px; border-radius: 100px; font-family: var(--font-heading); font-weight: 800; font-size: 0.85rem; border: none; cursor: pointer; transition: all 0.3s ease; background: #1CA6A0; color: white; box-shadow: 0 4px 12px rgba(28,166,160,0.4);">Rajasthan</button>
-              <button class="deck-tab" onclick="switchStateDeck('dl')" id="tab-dl" style="padding: 6px 16px; border-radius: 100px; font-family: var(--font-heading); font-weight: 800; font-size: 0.85rem; border: none; cursor: pointer; transition: all 0.3s ease; background: transparent; color: white;">Delhi</button>
-              <button class="deck-tab" onclick="switchStateDeck('br')" id="tab-br" style="padding: 6px 16px; border-radius: 100px; font-family: var(--font-heading); font-weight: 800; font-size: 0.85rem; border: none; cursor: pointer; transition: all 0.3s ease; background: transparent; color: white;">Bihar</button>
+              <button class="deck-tab active" data-state-deck="rj" id="tab-rj" style="padding: 6px 16px; border-radius: 100px; font-family: var(--font-heading); font-weight: 800; font-size: 0.85rem; border: none; cursor: pointer; transition: all 0.3s ease; background: #1CA6A0; color: white; box-shadow: 0 4px 12px rgba(28,166,160,0.4);">Rajasthan</button>
+              <button class="deck-tab" data-state-deck="dl" id="tab-dl" style="padding: 6px 16px; border-radius: 100px; font-family: var(--font-heading); font-weight: 800; font-size: 0.85rem; border: none; cursor: pointer; transition: all 0.3s ease; background: transparent; color: white;">Delhi</button>
+              <button class="deck-tab" data-state-deck="br" id="tab-br" style="padding: 6px 16px; border-radius: 100px; font-family: var(--font-heading); font-weight: 800; font-size: 0.85rem; border: none; cursor: pointer; transition: all 0.3s ease; background: transparent; color: white;">Bihar</button>
             </div>
 
             <!-- Stacked Cards Container -->
             <div class="deck-container" style="position: relative; width: 100%; min-height: 310px;">
               
               <!-- Card 1: Rajasthan -->
-              <div class="deck-card active-card" id="deck-card-rj" onclick="switchStateDeck('rj')" style="position: absolute; top: 0; left: 0; width: 100%; background: #ffffff; border-radius: 20px; padding: 1.5rem; box-shadow: 0 16px 40px rgba(0,0,0,0.15); border-top: 5px solid #1CA6A0; transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); z-index: 3; opacity: 1; transform: translateY(0) scale(1); cursor: pointer;">
+              <div class="deck-card active-card" id="deck-card-rj" data-state-deck="rj" style="position: absolute; top: 0; left: 0; width: 100%; background: #ffffff; border-radius: 20px; padding: 1.5rem; box-shadow: 0 16px 40px rgba(0,0,0,0.15); border-top: 5px solid #1CA6A0; transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); z-index: 3; opacity: 1; transform: translateY(0) scale(1); cursor: pointer;">
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
                   <div>
                     <span style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #1CA6A0; display: block; margin-bottom: 0.15rem;">ESTABLISHED 2016</span>
@@ -1226,7 +1226,7 @@
               </div>
 
               <!-- Card 2: Delhi -->
-              <div class="deck-card" id="deck-card-dl" onclick="switchStateDeck('dl')" style="position: absolute; top: 0; left: 0; width: 100%; background: #ffffff; border-radius: 20px; padding: 1.5rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-top: 5px solid #38B6FF; transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); z-index: 2; opacity: 0.75; transform: translateY(12px) scale(0.96); cursor: pointer;">
+              <div class="deck-card" id="deck-card-dl" data-state-deck="dl" style="position: absolute; top: 0; left: 0; width: 100%; background: #ffffff; border-radius: 20px; padding: 1.5rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-top: 5px solid #38B6FF; transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); z-index: 2; opacity: 0.75; transform: translateY(12px) scale(0.96); cursor: pointer;">
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
                   <div>
                     <span style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #38B6FF; display: block; margin-bottom: 0.15rem;">ESTABLISHED 2018</span>
@@ -1250,7 +1250,7 @@
               </div>
 
               <!-- Card 3: Bihar -->
-              <div class="deck-card" id="deck-card-br" onclick="switchStateDeck('br')" style="position: absolute; top: 0; left: 0; width: 100%; background: #ffffff; border-radius: 20px; padding: 1.5rem; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border-top: 5px solid #FFC72C; transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); z-index: 1; opacity: 0.45; transform: translateY(24px) scale(0.92); cursor: pointer;">
+              <div class="deck-card" id="deck-card-br" data-state-deck="br" style="position: absolute; top: 0; left: 0; width: 100%; background: #ffffff; border-radius: 20px; padding: 1.5rem; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border-top: 5px solid #FFC72C; transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); z-index: 1; opacity: 0.45; transform: translateY(24px) scale(0.92); cursor: pointer;">
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
                   <div>
                     <span style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #D4A017; display: block; margin-bottom: 0.15rem;">ESTABLISHED 2022</span>
@@ -1279,47 +1279,6 @@
 
             </div>
           </div>
-
-          <script>
-            function switchStateDeck(key) {
-              const states = ['rj', 'dl', 'br'];
-              const colors = { rj: '#1CA6A0', dl: '#38B6FF', br: '#FFC72C' };
-              
-              states.forEach(s => {
-                const tab = document.getElementById('tab-' + s);
-                const card = document.getElementById('deck-card-' + s);
-                if (tab && card) {
-                  if (s === key) {
-                    tab.style.background = colors[s];
-                    tab.style.color = 'white';
-                    tab.style.boxShadow = '0 4px 14px ' + colors[s] + '66';
-                    
-                    card.style.zIndex = '3';
-                    card.style.opacity = '1';
-                    card.style.transform = 'translateY(0) scale(1)';
-                    card.style.boxShadow = '0 16px 40px rgba(0,0,0,0.15)';
-                  } else {
-                    tab.style.background = 'transparent';
-                    tab.style.color = 'white';
-                    tab.style.boxShadow = 'none';
-                    
-                    const offsetIndex = (states.indexOf(s) - states.indexOf(key) + 3) % 3;
-                    if (offsetIndex === 1) {
-                      card.style.zIndex = '2';
-                      card.style.opacity = '0.75';
-                      card.style.transform = 'translateY(12px) scale(0.96)';
-                      card.style.boxShadow = '0 10px 30px rgba(0,0,0,0.08)';
-                    } else {
-                      card.style.zIndex = '1';
-                      card.style.opacity = '0.45';
-                      card.style.transform = 'translateY(24px) scale(0.92)';
-                      card.style.boxShadow = '0 6px 20px rgba(0,0,0,0.06)';
-                    }
-                  }
-                }
-              });
-            }
-          </script>
         </div>
       </div>
     </section>
@@ -2715,10 +2674,10 @@
           
           <!-- Filter Tabs -->
           <div class="leader-filters" style="display: inline-flex; gap: 0.75rem; background: rgba(0,0,0,0.04); padding: 6px; border-radius: 50px; margin-bottom: 1rem;">
-            <button class="filter-btn active" onclick="filterLeaders('all', this)">All Leaders (20)</button>
-            <button class="filter-btn" onclick="filterLeaders('rajasthan', this)">Rajasthan Team</button>
-            <button class="filter-btn" onclick="filterLeaders('bihar', this)">Bihar Team</button>
-            <button class="filter-btn" onclick="filterLeaders('delhi', this)">Delhi Team</button>
+            <button class="filter-btn active" data-leader-filter="all">All Leaders (20)</button>
+            <button class="filter-btn" data-leader-filter="rajasthan">Rajasthan Team</button>
+            <button class="filter-btn" data-leader-filter="bihar">Bihar Team</button>
+            <button class="filter-btn" data-leader-filter="delhi">Delhi Team</button>
           </div>
         </div>
 
@@ -3035,7 +2994,7 @@
             <div class="leader-track" id="leaderTrack">
           
           <div class="leader-card-item" data-category="rajasthan">
-            <div class="leader-flip-container" style="transform: rotate(1.5deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(1.5deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #9B51E0;">
@@ -3048,7 +3007,7 @@
                   <div class="leader-location">Rajasthan Team</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/anjali-gupte-01519b92/" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/anjali-gupte-01519b92/" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3066,7 +3025,7 @@
                   
                   <p class="leader-back-bio">"Dedicated to empowering youth and strengthening educational systems across Rajasthan."</p>
                   
-                  <a href="https://www.linkedin.com/in/anjali-gupte-01519b92/" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/anjali-gupte-01519b92/" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3076,7 +3035,7 @@
           </div>
 
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(-2.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-2.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #01BADE;">
@@ -3089,7 +3048,7 @@
                   <div class="leader-location">Samastipur, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/mohd-asif-ameen-23b041175" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/mohd-asif-ameen-23b041175" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3107,7 +3066,7 @@
                   
                   <p class="leader-back-bio">"Pioneering community-led learning models and nurturing young minds in Samastipur."</p>
                   
-                  <a href="https://www.linkedin.com/in/mohd-asif-ameen-23b041175" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/mohd-asif-ameen-23b041175" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3116,7 +3075,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="delhi">
-            <div class="leader-flip-container" style="transform: rotate(-1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #FF6F59;">
@@ -3129,7 +3088,7 @@
                   <div class="leader-location">Delhi NCR</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/tina-aggarwal-75b41a154" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/tina-aggarwal-75b41a154" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3147,7 +3106,7 @@
                   
                   <p class="leader-back-bio">"Leading urban education initiatives and systemic support in Delhi MCD schools."</p>
                   
-                  <a href="https://www.linkedin.com/in/tina-aggarwal-75b41a154" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/tina-aggarwal-75b41a154" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3156,7 +3115,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(0.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(0.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #F2994A;">
@@ -3169,7 +3128,7 @@
                   <div class="leader-location">Patna, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/abhishek-tiwari-54b947156" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/abhishek-tiwari-54b947156" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3187,7 +3146,7 @@
                   
                   <p class="leader-back-bio">"Driving state-level educational partnerships and teacher capacity building across Bihar."</p>
                   
-                  <a href="https://www.linkedin.com/in/abhishek-tiwari-54b947156" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/abhishek-tiwari-54b947156" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3196,7 +3155,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #6DBE45;">
@@ -3209,7 +3168,7 @@
                   <div class="leader-location">Samastipur, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/sneha-kshamtalaya-2678863a6" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/sneha-kshamtalaya-2678863a6" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3227,7 +3186,7 @@
                   
                   <p class="leader-back-bio">"Empowering girls and expanding Fale Fale Shiksha Muhim across rural clusters."</p>
                   
-                  <a href="https://www.linkedin.com/in/sneha-kshamtalaya-2678863a6" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/sneha-kshamtalaya-2678863a6" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3236,7 +3195,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="delhi">
-            <div class="leader-flip-container" style="transform: rotate(2.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(2.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #9B51E0;">
@@ -3249,7 +3208,7 @@
                   <div class="leader-location">Delhi NCR</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/tamanna-638a80359" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/tamanna-638a80359" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3267,7 +3226,7 @@
                   
                   <p class="leader-back-bio">"Designing socio-emotional learning frameworks and creative classroom workshops."</p>
                   
-                  <a href="https://www.linkedin.com/in/tamanna-638a80359" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/tamanna-638a80359" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3276,7 +3235,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(-2.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-2.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #01BADE;">
@@ -3289,7 +3248,7 @@
                   <div class="leader-location">Samastipur, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/aman-gautam-8b365a253" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/aman-gautam-8b365a253" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3307,7 +3266,7 @@
                   
                   <p class="leader-back-bio">"Fostering grassroots leadership and student-centric pedagogy in rural government schools."</p>
                   
-                  <a href="https://www.linkedin.com/in/aman-gautam-8b365a253" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/aman-gautam-8b365a253" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3316,7 +3275,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(-1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #FF6F59;">
@@ -3329,7 +3288,7 @@
                   <div class="leader-location">Patna, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/subham-bhakat" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/subham-bhakat" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3347,7 +3306,7 @@
                   
                   <p class="leader-back-bio">"Strengthening curriculum alignment and institutional research at the state level."</p>
                   
-                  <a href="https://www.linkedin.com/in/subham-bhakat" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/subham-bhakat" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3356,7 +3315,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(0.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(0.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #F2994A;">
@@ -3369,7 +3328,7 @@
                   <div class="leader-location">Samastipur, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/deepak-sirsam-b645a8256" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/deepak-sirsam-b645a8256" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3387,7 +3346,7 @@
                   
                   <p class="leader-back-bio">"Championing experiential learning and community sports for development."</p>
                   
-                  <a href="https://www.linkedin.com/in/deepak-sirsam-b645a8256" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/deepak-sirsam-b645a8256" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3396,7 +3355,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="delhi">
-            <div class="leader-flip-container" style="transform: rotate(1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #6DBE45;">
@@ -3409,7 +3368,7 @@
                   <div class="leader-location">Delhi NCR</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/priya-bisht-2319591a3" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/priya-bisht-2319591a3" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3427,7 +3386,7 @@
                   
                   <p class="leader-back-bio">"Mentoring fellow educators and facilitating STAR Parent engagement circles."</p>
                   
-                  <a href="https://www.linkedin.com/in/priya-bisht-2319591a3" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/priya-bisht-2319591a3" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3436,7 +3395,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(2.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(2.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #9B51E0;">
@@ -3449,7 +3408,7 @@
                   <div class="leader-location">Samastipur, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/aman-kumar-b1a760197" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/aman-kumar-b1a760197" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3467,7 +3426,7 @@
                   
                   <p class="leader-back-bio">"Building foundation literacy models and joyful learning festivals."</p>
                   
-                  <a href="https://www.linkedin.com/in/aman-kumar-b1a760197" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/aman-kumar-b1a760197" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3476,7 +3435,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="delhi">
-            <div class="leader-flip-container" style="transform: rotate(-2.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-2.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #01BADE;">
@@ -3489,7 +3448,7 @@
                   <div class="leader-location">Delhi NCR</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/reena-gautam-5bb471245" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/reena-gautam-5bb471245" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3507,7 +3466,7 @@
                   
                   <p class="leader-back-bio">"Nurturing holistic development and mindfulness practices for young learners."</p>
                   
-                  <a href="https://www.linkedin.com/in/reena-gautam-5bb471245" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/reena-gautam-5bb471245" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3516,7 +3475,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(-1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #FF6F59;">
@@ -3529,7 +3488,7 @@
                   <div class="leader-location">Samastipur, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/sameep-sonkar-4148421b8" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/sameep-sonkar-4148421b8" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3547,7 +3506,7 @@
                   
                   <p class="leader-back-bio">"Managing field operations, data analytics, and impact measurement frameworks."</p>
                   
-                  <a href="https://www.linkedin.com/in/sameep-sonkar-4148421b8" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/sameep-sonkar-4148421b8" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3556,7 +3515,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(0.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(0.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #F2994A;">
@@ -3569,7 +3528,7 @@
                   <div class="leader-location">Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/ishu01" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/ishu01" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3587,7 +3546,7 @@
                   
                   <p class="leader-back-bio">"Curating volunteer engagement and community learning hubs."</p>
                   
-                  <a href="https://www.linkedin.com/in/ishu01" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/ishu01" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3596,7 +3555,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="delhi">
-            <div class="leader-flip-container" style="transform: rotate(1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #6DBE45;">
@@ -3609,7 +3568,7 @@
                   <div class="leader-location">Delhi NCR</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/tabassum-mansori-007b87360" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/tabassum-mansori-007b87360" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3627,7 +3586,7 @@
                   
                   <p class="leader-back-bio">"Strengthening parent-school bonds and community advocacy for education."</p>
                   
-                  <a href="https://www.linkedin.com/in/tabassum-mansori-007b87360" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/tabassum-mansori-007b87360" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3636,7 +3595,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="delhi">
-            <div class="leader-flip-container" style="transform: rotate(2.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(2.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #9B51E0;">
@@ -3649,7 +3608,7 @@
                   <div class="leader-location">Delhi NCR</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/anjali-kumari-01" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/anjali-kumari-01" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3667,7 +3626,7 @@
                   
                   <p class="leader-back-bio">"Facilitating expressive arts, drama, and creative writing workshops."</p>
                   
-                  <a href="https://www.linkedin.com/in/anjali-kumari-01" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/anjali-kumari-01" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #9B51E0;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3676,7 +3635,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="delhi">
-            <div class="leader-flip-container" style="transform: rotate(-2.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-2.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #01BADE;">
@@ -3689,7 +3648,7 @@
                   <div class="leader-location">Delhi NCR</div>
                   
                   <div class="leader-front-actions">
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3707,7 +3666,7 @@
                   
                   <p class="leader-back-bio">"Supporting students to develop creative confidence and enhance their 21st-century life skills."</p>
                   
-                  <a href="#" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;" onclick="event.stopPropagation();">
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #01BADE;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3716,7 +3675,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="rajasthan">
-            <div class="leader-flip-container" style="transform: rotate(-1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(-1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #FF6F59;">
@@ -3729,7 +3688,7 @@
                   <div class="leader-location">Rajasthan</div>
                   
                   <div class="leader-front-actions">
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3747,7 +3706,7 @@
                   
                   <p class="leader-back-bio">"Leading foundational learning and community programs across Rajasthan."</p>
                   
-                  <a href="#" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;" onclick="event.stopPropagation();">
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #FF6F59;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3756,7 +3715,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="bihar">
-            <div class="leader-flip-container" style="transform: rotate(0.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(0.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #F2994A;">
@@ -3769,7 +3728,7 @@
                   <div class="leader-location">Samastipur, Bihar</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/nikhilllkr" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/nikhilllkr" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3787,7 +3746,7 @@
                   
                   <p class="leader-back-bio">"Working closely with local stakeholders to improve school ecosystems."</p>
                   
-                  <a href="https://www.linkedin.com/in/nikhilllkr" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/nikhilllkr" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #F2994A;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3796,7 +3755,7 @@
             </div>
           </div>
           <div class="leader-card-item" data-category="rajasthan">
-            <div class="leader-flip-container" style="transform: rotate(1.0deg);" onclick="this.classList.toggle('flipped')">
+            <div class="leader-flip-container" style="transform: rotate(1.0deg);">
               <div class="leader-flip-card">
                 <!-- FRONT FACE -->
                 <div class="leader-card-front" style="border-top: 5px solid #6DBE45;">
@@ -3809,7 +3768,7 @@
                   <div class="leader-location">Rajasthan</div>
                   
                   <div class="leader-front-actions">
-                    <a href="https://www.linkedin.com/in/priyankarambol" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" onclick="event.stopPropagation();" title="View LinkedIn Profile">
+                    <a href="https://www.linkedin.com/in/priyankarambol" target="_blank" rel="noopener noreferrer" class="leader-linkedin-btn" title="View LinkedIn Profile">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                       <span>LinkedIn</span>
                     </a>
@@ -3827,7 +3786,7 @@
                   
                   <p class="leader-back-bio">"Coaching educators to adopt holistic learning practices and empathy."</p>
                   
-                  <a href="https://www.linkedin.com/in/priyankarambol" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;" onclick="event.stopPropagation();">
+                  <a href="https://www.linkedin.com/in/priyankarambol" target="_blank" rel="noopener noreferrer" class="leader-back-linkedin" style="background: #6DBE45;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
                     <span>Connect on LinkedIn</span>
                   </a>
@@ -3840,19 +3799,19 @@
 
           <!-- Bottom Navigation Controls -->
           <div class="leader-controls">
-            <button class="leader-nav-btn" onclick="scrollLeaderTrack(-1)" aria-label="Previous Leaders">
+            <button class="leader-nav-btn" data-leader-scroll="-1" aria-label="Previous Leaders">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
             </button>
 
             <div class="leader-dots" id="leaderDots">
-              <div class="leader-dot active" onclick="jumpLeaderSlide(0)"></div>
-              <div class="leader-dot" onclick="jumpLeaderSlide(1)"></div>
-              <div class="leader-dot" onclick="jumpLeaderSlide(2)"></div>
-              <div class="leader-dot" onclick="jumpLeaderSlide(3)"></div>
-              <div class="leader-dot" onclick="jumpLeaderSlide(4)"></div>
+              <div class="leader-dot active" data-leader-slide="0"></div>
+              <div class="leader-dot" data-leader-slide="1"></div>
+              <div class="leader-dot" data-leader-slide="2"></div>
+              <div class="leader-dot" data-leader-slide="3"></div>
+              <div class="leader-dot" data-leader-slide="4"></div>
             </div>
 
-            <button class="leader-nav-btn" onclick="scrollLeaderTrack(1)" aria-label="Next Leaders">
+            <button class="leader-nav-btn" data-leader-scroll="1" aria-label="Next Leaders">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
             </button>
           </div>
@@ -3860,65 +3819,7 @@
       </div>
     </section>
 
-    <!-- Script for Leader Carousel Controls & Filtering -->
-    <script>
-      function scrollLeaderTrack(direction) {
-        const track = document.getElementById('leaderTrack');
-        if (!track) return;
-        // Scroll width for 3 cards
-        const cardWidth = track.querySelector('.leader-card-item')?.offsetWidth || 340;
-        const scrollAmount = (cardWidth + 32) * 3 * direction;
-        track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-      }
-
-      function jumpLeaderSlide(index) {
-        const track = document.getElementById('leaderTrack');
-        if (!track) return;
-        const cardWidth = track.querySelector('.leader-card-item')?.offsetWidth || 340;
-        const scrollTarget = (cardWidth + 32) * 3 * index;
-        track.scrollTo({ left: scrollTarget, behavior: 'smooth' });
-        updateDots(index);
-      }
-
-      function updateDots(activeIndex) {
-        const dots = document.querySelectorAll('#leaderDots .leader-dot');
-        dots.forEach((dot, idx) => {
-          if (idx === activeIndex) dot.classList.add('active');
-          else dot.classList.remove('active');
-        });
-      }
-
-      // Sync dots on user scroll
-      document.addEventListener('DOMContentLoaded', () => {
-        const track = document.getElementById('leaderTrack');
-        if (track) {
-          track.addEventListener('scroll', () => {
-            const cardWidth = track.querySelector('.leader-card-item')?.offsetWidth || 340;
-            const step = (cardWidth + 32) * 3;
-            const currentIndex = Math.round(track.scrollLeft / step);
-            updateDots(Math.min(currentIndex, 4));
-          });
-        }
-      });
-
-      function filterLeaders(category, btnEl) {
-        const buttons = document.querySelectorAll('.leader-filters .filter-btn');
-        buttons.forEach(b => b.classList.remove('active'));
-        if (btnEl) btnEl.classList.add('active');
-
-        const items = document.querySelectorAll('#leaderTrack .leader-card-item');
-        items.forEach(item => {
-          if (category === 'all' || item.getAttribute('data-category') === category) {
-            item.style.display = 'block';
-          } else {
-            item.style.display = 'none';
-          }
-        });
-        
-        const track = document.getElementById('leaderTrack');
-        if (track) track.scrollTo({ left: 0, behavior: 'smooth' });
-      }
-    </script><!-- ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ -->
+<!-- ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ -->
     
     <!-- OUR ADVISORY BOARD -->
     <!-- ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ -->
@@ -4703,7 +4604,7 @@
         <!-- Bookshelf -->
         <div class="ar-shelf reveal">
 
-              <div class="ar-book" style="--book-color: #38B6FF; animation-delay: 0.00s;" onclick="openReportModal(0)">
+              <div class="ar-book" style="--book-color: #38B6FF; animation-delay: 0.00s;" data-report-index="0">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2016-17</span>
                 </div>
@@ -4714,7 +4615,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #1CA6A0; animation-delay: 0.08s;" onclick="openReportModal(1)">
+              <div class="ar-book" style="--book-color: #1CA6A0; animation-delay: 0.08s;" data-report-index="1">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2017-18</span>
                 </div>
@@ -4725,7 +4626,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #6DBE45; animation-delay: 0.16s;" onclick="openReportModal(2)">
+              <div class="ar-book" style="--book-color: #6DBE45; animation-delay: 0.16s;" data-report-index="2">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2018-19</span>
                 </div>
@@ -4736,7 +4637,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #F2994A; animation-delay: 0.24s;" onclick="openReportModal(3)">
+              <div class="ar-book" style="--book-color: #F2994A; animation-delay: 0.24s;" data-report-index="3">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2019-20</span>
                 </div>
@@ -4747,7 +4648,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #FF6F59; animation-delay: 0.32s;" onclick="openReportModal(4)">
+              <div class="ar-book" style="--book-color: #FF6F59; animation-delay: 0.32s;" data-report-index="4">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2020-21</span>
                 </div>
@@ -4758,7 +4659,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #9B51E0; animation-delay: 0.40s;" onclick="openReportModal(5)">
+              <div class="ar-book" style="--book-color: #9B51E0; animation-delay: 0.40s;" data-report-index="5">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2021-22</span>
                 </div>
@@ -4769,7 +4670,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #01BADE; animation-delay: 0.48s;" onclick="openReportModal(6)">
+              <div class="ar-book" style="--book-color: #01BADE; animation-delay: 0.48s;" data-report-index="6">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2022-23</span>
                 </div>
@@ -4780,7 +4681,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #E94E77; animation-delay: 0.56s;" onclick="openReportModal(7)">
+              <div class="ar-book" style="--book-color: #E94E77; animation-delay: 0.56s;" data-report-index="7">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2023-24</span>
                 </div>
@@ -4791,7 +4692,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #FFC72C; animation-delay: 0.64s;" onclick="openReportModal(8)">
+              <div class="ar-book" style="--book-color: #FFC72C; animation-delay: 0.64s;" data-report-index="8">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2024-25</span>
                 </div>
@@ -4802,7 +4703,7 @@
                   <div class="ar-book-label">Annual Report</div>
                 </div>
               </div>
-              <div class="ar-book" style="--book-color: #38B6FF; animation-delay: 0.72s;" onclick="openReportModal(9)">
+              <div class="ar-book" style="--book-color: #38B6FF; animation-delay: 0.72s;" data-report-index="9">
                 <div class="ar-book-spine">
                   <span class="ar-book-spine-year">2025-26</span>
                 </div>
@@ -4861,9 +4762,9 @@
       </div>
 
       <!-- Modal -->
-      <div class="ar-modal-overlay" id="arModal" onclick="if(event.target===this) closeReportModal()">
+      <div class="ar-modal-overlay" id="arModal">
         <div class="ar-modal-card">
-          <button class="ar-modal-close" onclick="closeReportModal()" aria-label="Close">&times;</button>
+          <button type="button" class="ar-modal-close" data-report-close aria-label="Close">&times;</button>
           <div class="ar-modal-icon" id="arModalIcon"></div>
           <div class="ar-modal-year" id="arModalYear"></div>
           <div class="ar-modal-tag" id="arModalTag"></div>
@@ -4875,48 +4776,6 @@
           <p class="ar-modal-size" id="arModalSize"></p>
         </div>
       </div>
-
-      <script>
-        const arReportsData = [
-  { year: "2016-17", highlight: "Foundation Year", color: "#38B6FF", desc: "The founding year \u2014 laying the groundwork for community-led education in rural India.", pdf: "/assets/reports/annual-report-2016-17.pdf" },
-  { year: "2017-18", highlight: "Early Growth", color: "#1CA6A0", desc: "Expanding into new communities and building the first cadre of local education leaders.", pdf: "/assets/reports/annual-report-2017-18.pdf" },
-  { year: "2018-19", highlight: "Deepening Roots", color: "#6DBE45", desc: "Strengthening program models and deepening partnerships with government schools.", pdf: "/assets/reports/annual-report-2018-19.pdf" },
-  { year: "2019-20", highlight: "Resilience & Reach", color: "#F2994A", desc: "Navigating challenges and innovating new approaches for underserved students.", pdf: "/assets/reports/annual-report-2019-20.pdf" },
-  { year: "2020-21", highlight: "Pandemic Response", color: "#FF6F59", desc: "Pivoting during COVID-19 with community learning hubs and digital outreach.", pdf: "/assets/reports/annual-report-2020-21.pdf" },
-  { year: "2021-22", highlight: "Multi-State Impact", color: "#9B51E0", desc: "Expanding across Rajasthan, Bihar and Delhi with comprehensive program delivery.", pdf: "/assets/reports/annual-report-2021-22.pdf" },
-  { year: "2022-23", highlight: "System Strengthening", color: "#01BADE", desc: "Building systemic excellence through curriculum reform and teacher leadership.", pdf: "/assets/reports/annual-report-2022-23.pdf" },
-  { year: "2023-24", highlight: "Scaling Excellence", color: "#E94E77", desc: "Scaling Schools of Excellence and deepening well-being curriculum integration.", pdf: "/assets/reports/annual-report-2023-24.pdf" },
-  { year: "2024-25", highlight: "Strategic Scale", color: "#FFC72C", desc: "Continuing our impact across 100 Schools of Excellence.", pdf: "/assets/reports/annual-report-2024-25.pdf" },
-  { year: "2025-26", highlight: "Latest Impact", color: "#38B6FF", desc: "Our most recent year — navigating a decade of impact and growing national partnerships.", pdf: "/assets/reports/annual-report-2025-26.pdf" }
-];
-
-        const arFileSizes = {"annual-report-2016-17.pdf": "2.9 MB", "annual-report-2017-18.pdf": "2.9 MB", "annual-report-2018-19.pdf": "5.9 MB", "annual-report-2019-20.pdf": "7.4 MB", "annual-report-2020-21.pdf": "34.7 MB", "annual-report-2021-22.pdf": "19.4 MB", "annual-report-2022-23.pdf": "15.8 MB", "annual-report-2023-24.pdf": "24.6 MB", "annual-report-2024-25.pdf": "8.3 MB", "annual-report-2025-26.pdf": "50.8 MB"};
-
-        function openReportModal(idx) {
-          const r = arReportsData[idx];
-          document.getElementById('arModalIcon').style.display = 'none';
-          document.getElementById('arModalYear').textContent = 'Annual Report ' + r.year;
-          const tag = document.getElementById('arModalTag');
-          tag.textContent = r.highlight;
-          tag.style.background = r.color + '20';
-          tag.style.color = r.color;
-          document.getElementById('arModalDesc').textContent = r.desc;
-          const dl = document.getElementById('arModalDownload');
-          dl.href = r.pdf;
-          dl.style.background = r.color;
-          const slug = r.pdf.split('/').pop();
-          document.getElementById('arModalSize').textContent = arFileSizes[slug] || '';
-          document.getElementById('arModal').classList.add('active');
-          document.body.style.overflow = 'hidden';
-        }
-        function closeReportModal() {
-          document.getElementById('arModal').classList.remove('active');
-          document.body.style.overflow = '';
-        }
-        document.addEventListener('keydown', function(e) {
-          if (e.key === 'Escape') closeReportModal();
-        });
-      </script>
     </section>
 
 
@@ -5144,218 +5003,6 @@
           </div>
         </div>
       </div>
-
-      <script>
-      (function() {
-        const canvas = document.getElementById('chalkCanvas');
-        const ctx = canvas.getContext('2d');
-        const ghostCanvas = document.getElementById('ghostCanvas');
-        const ghostCtx = ghostCanvas.getContext('2d');
-        const frame = document.getElementById('chalkFrame');
-
-        let drawing = false;
-        let lastX = 0, lastY = 0;
-        let chalkColor = '#FFFFFF';
-        let chalkSize = 4;
-        let hasDrawn = false;
-
-        function resizeCanvas() {
-          const rect = frame.getBoundingClientRect();
-          const w = rect.width - 24; // account for border
-          const h = Math.max(280, w * 0.5);
-          canvas.width = w;
-          canvas.height = h;
-          canvas.style.height = h + 'px';
-          ghostCanvas.width = w;
-          ghostCanvas.height = h;
-          ghostCanvas.style.height = h + 'px';
-          drawGhostArt();
-        }
-
-        // Draw simulated "past visitor" ghost drawings
-        function drawGhostArt() {
-          ghostCtx.clearRect(0, 0, ghostCanvas.width, ghostCanvas.height);
-          ghostCtx.strokeStyle = 'rgba(255,255,255,0.8)';
-          ghostCtx.lineWidth = 3;
-          ghostCtx.lineCap = 'round';
-
-          // Ghost drawing 1: a star
-          const cx1 = ghostCanvas.width * 0.2, cy1 = ghostCanvas.height * 0.4;
-          ghostCtx.beginPath();
-          for (let i = 0; i < 5; i++) {
-            const angle = (i * 144 - 90) * Math.PI / 180;
-            const x = cx1 + Math.cos(angle) * 30;
-            const y = cy1 + Math.sin(angle) * 30;
-            i === 0 ? ghostCtx.moveTo(x, y) : ghostCtx.lineTo(x, y);
-          }
-          ghostCtx.closePath();
-          ghostCtx.stroke();
-
-          // Ghost drawing 2: a smiley
-          const cx2 = ghostCanvas.width * 0.7, cy2 = ghostCanvas.height * 0.35;
-          ghostCtx.beginPath();
-          ghostCtx.arc(cx2, cy2, 25, 0, Math.PI * 2);
-          ghostCtx.stroke();
-          ghostCtx.beginPath();
-          ghostCtx.arc(cx2 - 8, cy2 - 5, 3, 0, Math.PI * 2);
-          ghostCtx.stroke();
-          ghostCtx.beginPath();
-          ghostCtx.arc(cx2 + 8, cy2 - 5, 3, 0, Math.PI * 2);
-          ghostCtx.stroke();
-          ghostCtx.beginPath();
-          ghostCtx.arc(cx2, cy2 + 3, 12, 0.1 * Math.PI, 0.9 * Math.PI);
-          ghostCtx.stroke();
-
-          // Ghost drawing 3: "Hope" text
-          ghostCtx.font = '22px "Baloo 2", cursive';
-          ghostCtx.fillStyle = 'rgba(255,255,255,0.8)';
-          ghostCtx.fillText('Hope ♡', ghostCanvas.width * 0.42, ghostCanvas.height * 0.75);
-        }
-
-        function getPos(e) {
-          const rect = canvas.getBoundingClientRect();
-          const scaleX = canvas.width / rect.width;
-          const scaleY = canvas.height / rect.height;
-          if (e.touches) {
-            return {
-              x: (e.touches[0].clientX - rect.left) * scaleX,
-              y: (e.touches[0].clientY - rect.top) * scaleY
-            };
-          }
-          return {
-            x: (e.clientX - rect.left) * scaleX,
-            y: (e.clientY - rect.top) * scaleY
-          };
-        }
-
-        function drawChalk(x1, y1, x2, y2) {
-          ctx.strokeStyle = chalkColor;
-          ctx.lineWidth = chalkSize;
-          ctx.lineCap = 'round';
-          ctx.lineJoin = 'round';
-          ctx.globalAlpha = 0.85;
-          ctx.shadowBlur = 2;
-          ctx.shadowColor = chalkColor;
-
-          ctx.beginPath();
-          ctx.moveTo(x1, y1);
-          ctx.lineTo(x2, y2);
-          ctx.stroke();
-
-          // Chalk texture: random tiny dots along the stroke
-          const dist = Math.sqrt((x2-x1)**2 + (y2-y1)**2);
-          const dots = Math.floor(dist / 3);
-          for (let i = 0; i < dots; i++) {
-            const t = Math.random();
-            const dx = x1 + (x2-x1) * t + (Math.random()-0.5) * chalkSize * 2;
-            const dy = y1 + (y2-y1) * t + (Math.random()-0.5) * chalkSize * 2;
-            ctx.globalAlpha = Math.random() * 0.15 + 0.02;
-            ctx.fillStyle = chalkColor;
-            ctx.fillRect(dx, dy, Math.random() * 2, Math.random() * 2);
-          }
-          ctx.globalAlpha = 1;
-          ctx.shadowBlur = 0;
-        }
-
-        // Mouse events
-        canvas.addEventListener('mousedown', (e) => {
-          drawing = true;
-          hasDrawn = true;
-          const pos = getPos(e);
-          lastX = pos.x; lastY = pos.y;
-        });
-        canvas.addEventListener('mousemove', (e) => {
-          if (!drawing) return;
-          const pos = getPos(e);
-          drawChalk(lastX, lastY, pos.x, pos.y);
-          lastX = pos.x; lastY = pos.y;
-        });
-        canvas.addEventListener('mouseup', () => drawing = false);
-        canvas.addEventListener('mouseleave', () => drawing = false);
-
-        // Touch events
-        canvas.addEventListener('touchstart', (e) => {
-          e.preventDefault();
-          drawing = true;
-          hasDrawn = true;
-          const pos = getPos(e);
-          lastX = pos.x; lastY = pos.y;
-        }, { passive: false });
-        canvas.addEventListener('touchmove', (e) => {
-          e.preventDefault();
-          if (!drawing) return;
-          const pos = getPos(e);
-          drawChalk(lastX, lastY, pos.x, pos.y);
-          lastX = pos.x; lastY = pos.y;
-        }, { passive: false });
-        canvas.addEventListener('touchend', () => drawing = false);
-
-        // Color buttons
-        document.querySelectorAll('.chalk-color-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            document.querySelectorAll('.chalk-color-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            chalkColor = btn.dataset.color;
-          });
-        });
-
-        // Size buttons
-        document.querySelectorAll('.chalk-size-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            document.querySelectorAll('.chalk-size-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            chalkSize = parseInt(btn.dataset.size);
-          });
-        });
-
-        // Clear
-        document.getElementById('chalkClear').addEventListener('click', () => {
-          ctx.clearRect(0, 0, canvas.width, canvas.height);
-          hasDrawn = false;
-        });
-
-        // Send (paper airplane)
-        document.getElementById('chalkSend').addEventListener('click', () => {
-          if (!hasDrawn) return;
-
-          // Create a small image from the canvas
-          const imgData = canvas.toDataURL('image/png');
-          const plane = document.createElement('div');
-          plane.className = 'paper-plane';
-          const canvasRect = canvas.getBoundingClientRect();
-          plane.style.left = (canvasRect.left + canvasRect.width / 2 - 60) + 'px';
-          plane.style.top = (canvasRect.top + canvasRect.height / 2 - 40) + 'px';
-          plane.style.width = '120px';
-          plane.style.height = '80px';
-          plane.innerHTML = '<img src="' + imgData + '" style="width:100%;height:100%;object-fit:contain;border-radius:4px;box-shadow:0 4px 15px rgba(0,0,0,0.3);" />';
-          document.body.appendChild(plane);
-
-          // Trigger animation
-          requestAnimationFrame(() => {
-            plane.classList.add('flying');
-          });
-
-          // Clear canvas & show message
-          setTimeout(() => {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            document.getElementById('chalkSentMsg').classList.add('show');
-          }, 400);
-
-          // Remove plane & reset
-          setTimeout(() => {
-            plane.remove();
-          }, 2200);
-          setTimeout(() => {
-            document.getElementById('chalkSentMsg').classList.remove('show');
-            hasDrawn = false;
-          }, 3500);
-        });
-
-        // Resize
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
-      })();
-      </script>
     </section>
 
     <!-- ════════════════════════════════════════ -->
@@ -5441,11 +5088,11 @@
   {{> footer }}
 
   <!-- Quick Scroll Controls -->
-  <div class="scroll-controls" style="position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: row; background: #FFFFFF; border-radius: 50px; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(0,0,0,0.05); z-index: 9999; overflow: hidden; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; box-shadow='0 8px 25px rgba(0,0,0,0.15)';" onmouseout="this.style.transform='translateY(0)'; box-shadow='0 4px 20px rgba(0,0,0,0.12)';">
-    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Scroll to top" style="width: 48px; height: 44px; background: transparent; color: #555; border: none; border-right: 1px solid rgba(0,0,0,0.05); cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center;" onmouseover="this.style.background='var(--color-teal)'; this.style.color='white';" onmouseout="this.style.background='transparent'; this.style.color='#555';">
+  <div class="scroll-controls" style="position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: row; background: #FFFFFF; border-radius: 50px; box-shadow: 0 4px 20px rgba(0,0,0,0.12); border: 1px solid rgba(0,0,0,0.05); z-index: 9999; overflow: hidden; transition: transform 0.3s ease;">
+    <button type="button" data-scroll-to="top" aria-label="Scroll to top" style="width: 48px; height: 44px; background: transparent; color: #555; border: none; border-right: 1px solid rgba(0,0,0,0.05); cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center;">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
     </button>
-    <button onclick="window.scrollTo({top: document.body.scrollHeight, behavior: 'smooth'})" aria-label="Scroll to bottom" style="width: 48px; height: 44px; background: transparent; color: #555; border: none; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center;" onmouseover="this.style.background='var(--color-teal)'; this.style.color='white';" onmouseout="this.style.background='transparent'; this.style.color='#555';">
+    <button type="button" data-scroll-to="bottom" aria-label="Scroll to bottom" style="width: 48px; height: 44px; background: transparent; color: #555; border: none; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center;">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
     </button>
   </div>

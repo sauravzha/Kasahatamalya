@@ -109,8 +109,8 @@
       .contact-grid { grid-template-columns: 1fr; }
     }
   </style>
-  <script type="module" crossorigin src="/assets/main-DeD3etPZ.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/animations-CjwInDZS.css">
+  <script type="module" crossorigin src="/assets/main-iyXVKis7.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/animations-BkPPQTUV.css">
 </head>
 <body class="page-fade-in">
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -299,40 +299,6 @@
           .map-container { min-height: 350px; position: relative; top: 0; margin-top: var(--space-xl); }
         }
       </style>
-
-      <script>
-        document.addEventListener('DOMContentLoaded', () => {
-          const cards = document.querySelectorAll('.interactive-card');
-          const mapIframe = document.getElementById('interactive-map');
-          const mapLoader = document.getElementById('map-loader');
-
-          cards.forEach(card => {
-            card.addEventListener('click', () => {
-              // Remove active class from all
-              cards.forEach(c => c.classList.remove('active'));
-              // Add active class to clicked
-              card.classList.add('active');
-              
-              // Get new map URL
-              const newUrl = card.getAttribute('data-map');
-              
-              // Only update if different
-              if (mapIframe.src !== newUrl) {
-                mapLoader.style.opacity = '1';
-                
-                // Set small timeout to allow loader to show
-                setTimeout(() => {
-                  mapIframe.src = newUrl;
-                }, 300);
-              }
-            });
-          });
-
-          mapIframe.addEventListener('load', () => {
-            mapLoader.style.opacity = '0';
-          });
-        });
-      </script>
     </section>
     <!-- CTA STRIP -->
     <section class="section section--sky text-center" style="padding: var(--space-2xl) 0;">

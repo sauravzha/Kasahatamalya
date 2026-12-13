@@ -1659,3 +1659,33 @@ body.custom-cursor-active * {
   color: #111111 !important;
 }
 
+/* ── Global CSP-Safe Hover Utilities ── */
+.scroll-controls:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.scroll-controls button:hover {
+  background: var(--color-teal) !important;
+  color: #ffffff !important;
+}
+
+.state-map-card[data-state-theme="teal"]:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 16px 40px rgba(28, 166, 160, 0.15) !important;
+}
+
+.state-map-card[data-state-theme="gold"]:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 16px 40px rgba(255, 199, 44, 0.2) !important;
+}
+
+.state-map-card[data-state-theme="blue"]:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 16px 40px rgba(56, 182, 255, 0.2) !important;
+}
+
+.recent-press-zoom:hover {
+  transform: scale(1.03) !important;
+}
+

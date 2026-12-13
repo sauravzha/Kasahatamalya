@@ -1,6 +1,7 @@
 import { initProgramsShowcase } from './programs-showcase.js';
 import { initAnnualImpact } from './annual-impact.js';
 import { initApproachSection } from './approach-section.js';
+import { initPageInteractions } from './page-interactions.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   // Check for reduced motion preference
@@ -76,6 +77,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ── ANNUAL IMPACT REPORT 2025–26 ──
   initAnnualImpact();
+
+  // ── PAGE INTERACTIONS (CSP-SAFE EXTERNALIZED MODULES) ──
+  initPageInteractions();
 });
 
 
