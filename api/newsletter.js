@@ -83,14 +83,48 @@ function escapeHtml(value) {
 }
 
 async function notifyTeam(email) {
-  const host = process.env.SMTP_HOST;
-  const port = Number(process.env.SMTP_PORT) || 587;
+  const recipient = (process.env.NEWSLETTER_ADMIN_EMAIL
+    || process.env.DONATION_ADMIN_EMAIL
+    || 'mail_us@kshamtalaya.org').replace(/[\r\n\0]/g, '').trim();
+
+  const resendKey = process.env.RESEND_API_KEY;
+  if (resendKey) {
+    const safeEmail = escapeHtml(email);
+    const fromAddr = (process.env.SMTP_FROM || process.env.RESEND_FROM || `Kshamtalaya Foundation <${recipient}>`).replace(/[\r\n\0]/g, '').trim();
+    const resp = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${resendKey}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        from: fromAddr,
+        to: [recipient],
+        subject: 'New newsletter signup — Kshamtalaya Foundation',
+        html: `
+          <div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;border:1px solid #e0e0e0;border-radius:12px;overflow:hidden;">
+            <div style="background:#313234;padding:22px 28px;text-align:center;">
+              <h1 style="color:#FFC72C;margin:0;font-size:20px;">New newsletter signup</h1>
+            </div>
+            <div style="padding:24px 28px;color:#313234;line-height:1.6;">
+              <p style="margin-top:0;">A visitor asked to receive Kshamtalaya updates.</p>
+              <p><strong>Email:</strong> <a href="mailto:${safeEmail}">${safeEmail}</a></p>
+              <p style="font-size:13px;color:#666;margin-bottom:0;">Add this address only through the Foundation's approved communications platform and consent process.</p>
+            </div>
+          </div>`,
+      }),
+    });
+    if (!resp.ok) {
+      throw new Error(`Resend returned ${resp.status}`);
+    }
+    return;
+  }
+
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
-  const from = process.env.SMTP_FROM || user || 'info@kshamtalaya.org';
-  const recipient = process.env.NEWSLETTER_ADMIN_EMAIL
-    || process.env.DONATION_ADMIN_EMAIL
-    || 'info@kshamtalaya.org';
+  const host = process.env.SMTP_HOST || (user && pass ? 'smtp.gmail.com' : '');
+  const port = Number(process.env.SMTP_PORT) || 587;
+  const from = (process.env.SMTP_FROM || '').trim() || user || 'mail_us@kshamtalaya.org';
 
   if (!host || !user || !pass) {
     if (process.env.NODE_ENV === 'production' && process.env.VERCEL) {
@@ -106,6 +140,7 @@ async function notifyTeam(email) {
     host,
     port,
     secure: port === 465,
+    requireTLS: port === 587,
     auth: { user, pass },
   });
 

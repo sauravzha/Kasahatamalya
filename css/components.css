@@ -1642,3 +1642,20 @@ body.custom-cursor-active * {
   }
 }
 
+/* ── Footer & Contact CSP-Safe Hover Utilities ── */
+.kf-footer-social:hover {
+  border-color: #ffffff !important;
+}
+
+.kf-footer-link:hover {
+  color: #ffffff !important;
+}
+
+.kf-footer-newsletter-btn:hover {
+  background-color: #ffdb6b !important;
+}
+
+.kf-contact-email-link:hover {
+  color: #111111 !important;
+}
+

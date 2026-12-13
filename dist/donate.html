@@ -20,9 +20,161 @@
       padding: calc(var(--navbar-height) + 2rem) 0 4rem;
     }
     .donate-flow__container {
-      max-width: 720px;
+      max-width: 920px;
       margin: 0 auto;
       padding: 0 1.5rem;
+    }
+
+    /* -- Security Hero Header & Dual Pathways -- */
+    .donate-hero-head {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .donate-security-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #065f46;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+    .donate-hero-head h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.85rem, 4vw, 2.65rem);
+      color: var(--color-charcoal);
+      margin-bottom: 0.6rem;
+    }
+    .donate-hero-head p {
+      color: var(--color-text-secondary);
+      max-width: 660px;
+      margin: 0 auto;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .donate-pathways {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+    .pathway-card {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 1.75rem 1.65rem;
+      border: 2px solid #e2e8f0;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .pathway-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 36px rgba(12, 73, 87, 0.1);
+    }
+    .pathway-card--direct {
+      border-color: var(--color-teal);
+      background: linear-gradient(180deg, #ffffff 0%, #f4fbfd 100%);
+    }
+    .pathway-card--giveindia {
+      border-color: rgba(255, 199, 44, 0.7);
+      background: linear-gradient(180deg, #ffffff 0%, #fffcf2 100%);
+    }
+    .pathway-card__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 12px;
+      border-radius: 50px;
+      margin-bottom: 0.9rem;
+      align-self: flex-start;
+    }
+    .pathway-card--direct .pathway-card__badge {
+      background: rgba(8, 185, 219, 0.14);
+      color: #0e7490;
+    }
+    .pathway-card--giveindia .pathway-card__badge {
+      background: rgba(255, 199, 44, 0.25);
+      color: #92400e;
+    }
+    .pathway-card__title {
+      font-family: var(--font-heading);
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--color-charcoal);
+      margin-bottom: 0.45rem;
+    }
+    .pathway-card__desc {
+      font-size: 0.9rem;
+      color: var(--color-text-secondary);
+      line-height: 1.55;
+      margin-bottom: 1rem;
+    }
+    .pathway-card__points {
+      list-style: none;
+      margin: 0 0 1.25rem 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.83rem;
+      color: #334155;
+      font-weight: 600;
+    }
+    .pathway-card__points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+    }
+    .pathway-card__points li svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .pathway-cta-giveindia {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      padding: 0.95rem 1.25rem;
+      border-radius: var(--radius-pill);
+      background: #FFC72C;
+      color: #1f2937;
+      font-family: var(--font-heading);
+      font-size: 0.98rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 16px rgba(255, 199, 44, 0.35);
+    }
+    .pathway-cta-giveindia:hover {
+      background: #f5b915;
+      color: #111827;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(245, 185, 21, 0.45);
+    }
+    .pathway-cta-direct {
+      width: 100%;
+      padding: 0.95rem 1.25rem;
+    }
+
+    .direct-flow-shell {
+      max-width: 820px;
+      margin: 0 auto;
     }
 
     /* -- Step progress bar -- */
@@ -556,47 +708,731 @@
       to { transform: rotate(360deg); }
     }
 
-    /* -- GiveIndia alternate option -- */
-    .giveindia-alt {
-      margin-top: 2rem;
-      padding: 1.5rem;
-      background: linear-gradient(135deg, #FFF9EE, #FFF5E0);
-      border-radius: 16px;
-      border: 1px solid rgba(255,199,44,0.3);
-      text-align: center;
+    /* -- Official Institutional QR Terminal Showcase -- */
+    .qr-terminal-card {
+      background: #ffffff;
+      border-radius: 20px;
+      border: 1.5px solid #cbd5e1;
+      box-shadow: 0 18px 48px rgba(12, 73, 87, 0.1);
+      overflow: hidden;
+      margin-bottom: 1.5rem;
     }
-    .giveindia-alt__badge {
-      display: inline-block;
-      background: var(--color-sunshine);
-      color: var(--color-charcoal);
-      font-size: 0.75rem;
+    .qr-terminal-head {
+      background: linear-gradient(135deg, #093b47 0%, #0C4957 60%, #115e70 100%);
+      color: #ffffff;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .qr-terminal-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .qr-terminal-brand img {
+      height: 36px;
+      width: auto;
+      background: #ffffff;
+      padding: 3px 6px;
+      border-radius: 8px;
+    }
+    .qr-terminal-brand__name {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
       font-weight: 800;
-      padding: 4px 14px;
+      letter-spacing: 0.2px;
+      line-height: 1.15;
+    }
+    .qr-terminal-brand__sub {
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.8);
+      font-weight: 500;
+    }
+    .qr-integrity-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
       border-radius: 50px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .qr-integrity-badge.is-verified {
+      background: rgba(16, 185, 129, 0.2);
+      color: #D1FAE5;
+      border-color: rgba(110, 231, 183, 0.45);
+    }
+    .qr-terminal-body {
+      padding: 2rem 1.5rem 1.75rem;
+      text-align: center;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbfd 100%);
+    }
+    .qr-scan-amount-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border-radius: 50px;
+      background: #EEF8FB;
+      border: 1px solid rgba(8, 185, 219, 0.28);
+      color: #0C4957;
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+    }
+    .qr-frame-box {
+      display: inline-block;
+      padding: 16px;
+      background: #ffffff;
+      border-radius: 20px;
+      border: 2px solid #e2e8f0;
+      box-shadow: 0 12px 38px rgba(15, 23, 42, 0.1);
+      max-width: 100%;
+    }
+    .qr-frame-box img {
+      width: 460px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+      user-select: none;
+    }
+    .qr-upi-apps-strip {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 1.2rem;
+    }
+    .qr-upi-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #334155;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 4px 10px;
+    }
+    .qr-merchant-strip {
+      margin-top: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      background: #ffffff;
+      padding: 1rem 1.15rem;
+      border-radius: 14px;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+    }
+    .qr-merchant-strip .meta-lbl {
+      display: block;
+      font-size: 0.68rem;
       text-transform: uppercase;
       letter-spacing: 0.5px;
+      color: #64748b;
+      font-weight: 700;
+    }
+    .qr-merchant-strip .meta-val {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-top: 2px;
+      word-break: break-word;
+    }
+    .qr-complete-action-box {
+      background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+      border: 1.5px solid #86efac;
+      border-radius: 18px;
+      padding: 1.5rem 1.35rem;
+      text-align: center;
+      margin-top: 1.25rem;
+    }
+    .qr-complete-action-box h3 {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      color: #065f46;
+      margin-bottom: 0.35rem;
+    }
+    .qr-complete-action-box p.subtext {
+      font-size: 0.88rem;
+      color: #334155;
+      margin: 0 auto 1.15rem;
+      max-width: 540px;
+      line-height: 1.55;
+    }
+    .donate-btn--confirm {
+      background: #059669;
+      color: #ffffff;
+      box-shadow: 0 6px 24px rgba(5, 150, 105, 0.3);
+    }
+    .donate-btn--confirm:hover {
+      background: #047857;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(4, 120, 87, 0.38);
+    }
+    .donate-btn--confirm:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .optional-utr-details {
+      margin: 0 auto 1.15rem;
+      max-width: 480px;
+      text-align: left;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 0.65rem 1rem;
+    }
+    .optional-utr-details summary {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #0C4957;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .optional-utr-details summary::-webkit-details-marker {
+      display: none;
+    }
+    .optional-utr-details[open] summary {
       margin-bottom: 0.75rem;
     }
-    .giveindia-alt__text {
-      font-size: 0.9rem;
-      color: var(--color-text-secondary);
-      margin-bottom: 1rem;
-      line-height: 1.5;
+    .security-trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem 1.25rem;
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #475569;
+    }
+    .security-trust-strip span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
     }
 
     /* -- Responsive -- */
+    @media (max-width: 760px) {
+      .donate-pathways { grid-template-columns: 1fr; }
+      .qr-merchant-strip { grid-template-columns: 1fr; text-align: center; }
+    }
     @media (max-width: 640px) {
       .donate-flow { padding-top: calc(var(--navbar-height) + 1rem); }
-      .donate-card { padding: 2rem 1.25rem; border-radius: 20px; }
+      .donate-card { padding: 1.75rem 1.15rem; border-radius: 20px; }
       .amount-grid { grid-template-columns: repeat(2, 1fr); }
       .form-row--2col, .form-row--3col { grid-template-columns: 1fr; }
-      .step-dot { width: 36px; height: 36px; font-size: 0.8rem; }
-      .step-label { font-size: 0.6rem; top: 44px; }
+      .step-dot { width: 34px; height: 34px; font-size: 0.8rem; }
+      .step-label { font-size: 0.58rem; top: 42px; }
       .btn-row { flex-direction: column; }
     }
+
+    /* -- Direct QR Flip Card + GiveIndia Two-Section Portal -- */
+    .donate-flow {
+      padding: calc(var(--navbar-height) + 2rem) 1.5rem 4.5rem;
+    }
+    .donate-flow__container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+    .donate-portal-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
+      gap: 2rem;
+      align-items: start;
+      margin-top: 1.5rem;
+    }
+    .donate-side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* 3D Flip Card Architecture (CSS Grid self-sizing faces) */
+    .qr-flip-scene {
+      perspective: 1800px;
+      width: 100%;
+    }
+    .qr-flip-card {
+      width: 100%;
+    }
+    .qr-flip-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      transform-style: preserve-3d;
+      transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    .qr-flip-card.is-flipped .qr-flip-inner {
+      transform: rotateY(180deg);
+    }
+    .qr-flip-face {
+      grid-area: 1 / 1;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .qr-flip-face--front {
+      transform: rotateY(0deg);
+      z-index: 2;
+      visibility: visible;
+    }
+    .qr-flip-face--back {
+      transform: rotateY(180deg);
+      z-index: 1;
+      pointer-events: none;
+      visibility: hidden;
+    }
+    .qr-flip-card.is-flipped .qr-flip-face--front {
+      pointer-events: none;
+      z-index: 1;
+      visibility: hidden;
+    }
+    .qr-flip-card.is-flipped .qr-flip-face--back {
+      pointer-events: auto;
+      z-index: 2;
+      visibility: visible;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .qr-flip-inner {
+        transition: none;
+      }
+    }
+
+    /* Front Card Overrides for Larger Crisp QR */
+    .qr-terminal-card {
+      margin-bottom: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-radius: 24px;
+      border: 1.5px solid #cbd5e1;
+      box-shadow: 0 22px 54px rgba(12, 73, 87, 0.12);
+    }
+    .qr-terminal-head-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .qr-head-flip-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 50px;
+      font-family: var(--font-heading);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .qr-head-flip-pill:hover,
+    .qr-head-flip-pill:focus-visible {
+      background: rgba(255, 255, 255, 0.28);
+      transform: translateY(-1px);
+      outline: 2px solid rgba(255, 255, 255, 0.65);
+      outline-offset: 2px;
+    }
+    .qr-terminal-body {
+      padding: 1.75rem 1.75rem 1.85rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .qr-direct-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 50px;
+      background: #EEF8FB;
+      border: 1px solid rgba(8, 185, 219, 0.3);
+      color: #0C4957;
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 1.15rem;
+    }
+    .qr-frame-box {
+      display: inline-block;
+      padding: 14px;
+      background: #ffffff;
+      border-radius: 20px;
+      border: 2px solid #e2e8f0;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      width: 100%;
+      max-width: 472px;
+      margin: 0 auto 1.25rem;
+    }
+    #qrCodeImage {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 12px;
+      object-fit: contain;
+    }
+    .qr-merchant-strip {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 0.85rem 1rem;
+      margin-top: 1.1rem;
+      text-align: left;
+    }
+    .qr-merchant-strip .meta-lbl {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #64748b;
+      margin-bottom: 2px;
+    }
+    .qr-merchant-strip .meta-val {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #0f172a;
+      word-break: break-word;
+    }
+    .qr-flip-cta-wrap {
+      width: 100%;
+      margin-top: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .flip-trigger-btn {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0.92rem 1.35rem;
+      border-radius: 14px;
+      border: 1.5px solid #0C4957;
+      background: linear-gradient(135deg, #093b47 0%, #0C4957 100%);
+      color: #ffffff;
+      font-family: var(--font-heading);
+      font-size: 0.94rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(12, 73, 87, 0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .flip-trigger-btn:hover,
+    .flip-trigger-btn:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(12, 73, 87, 0.28);
+      background: linear-gradient(135deg, #07313b 0%, #093b47 100%);
+      outline: 2px solid #08B9DB;
+      outline-offset: 2px;
+    }
+    .flip-trigger-btn--light {
+      background: #ffffff;
+      color: #0C4957;
+      border: 1.5px solid #0C4957;
+      box-shadow: 0 4px 14px rgba(12, 73, 87, 0.08);
+    }
+    .flip-trigger-btn--light:hover,
+    .flip-trigger-btn--light:focus-visible {
+      background: #f0fdfa;
+      color: #093b47;
+    }
+    .qr-subnote {
+      font-size: 0.78rem;
+      color: #64748b;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .qr-subnote a {
+      color: #0C4957;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* Back Card (Verified Institutional & Bank Mandate Card) */
+    .bank-card {
+      background: #ffffff;
+      border-radius: 24px;
+      border: 1.5px solid #cbd5e1;
+      box-shadow: 0 22px 54px rgba(12, 73, 87, 0.12);
+      overflow: hidden;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .bank-card__head {
+      background: linear-gradient(135deg, #0f172a 0%, #0C4957 100%);
+      color: #ffffff;
+      padding: 1.1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .bank-card__body {
+      padding: 1.65rem 1.65rem 1.75rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbfd 100%);
+    }
+    .bank-card__intro {
+      font-size: 0.88rem;
+      color: #475569;
+      line-height: 1.55;
+      margin: 0;
+    }
+    .bank-details-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+    .bank-detail-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 0.8rem 0.95rem;
+    }
+    .bank-detail-item--full {
+      grid-column: 1 / -1;
+    }
+    .bank-detail-lbl {
+      display: block;
+      font-size: 0.69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.55px;
+      color: #64748b;
+      margin-bottom: 3px;
+    }
+    .bank-detail-val {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: #0f172a;
+      word-break: break-word;
+    }
+    .bank-detail-sub {
+      display: block;
+      font-size: 0.75rem;
+      color: #475569;
+      margin-top: 2px;
+    }
+    .neft-request-box {
+      background: #FFFBEB;
+      border: 1.5px solid #FDE68A;
+      border-radius: 16px;
+      padding: 1.05rem 1.15rem;
+      text-align: left;
+    }
+    .neft-request-box__title {
+      font-family: var(--font-heading);
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: #92400E;
+      margin-bottom: 0.35rem;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .neft-request-box__text {
+      font-size: 0.82rem;
+      color: #78350F;
+      line-height: 1.55;
+      margin: 0 0 0.85rem;
+    }
+    .bank-email-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 0.68rem 1rem;
+      border-radius: 10px;
+      background: #0C4957;
+      color: #ffffff;
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .bank-email-btn:hover {
+      background: #093b47;
+      transform: translateY(-1px);
+    }
+
+    /* Right Side Stack Cards */
+    .pathway-card {
+      height: auto;
+      border-radius: 24px;
+      padding: 1.75rem;
+    }
+    .receipt-guide-card {
+      background: #ffffff;
+      border-radius: 20px;
+      border: 1.5px solid #cbd5e1;
+      padding: 1.45rem 1.5rem;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
+    }
+    .receipt-guide-card__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 50px;
+      background: #ECFEFF;
+      color: #0e7490;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 0.65rem;
+    }
+    .receipt-guide-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 0.5rem;
+    }
+    .receipt-guide-card p {
+      font-size: 0.86rem;
+      color: #475569;
+      line-height: 1.6;
+      margin: 0 0 0.9rem;
+    }
+    .receipt-guide-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+    .receipt-mail-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 0.72rem 1rem;
+      border-radius: 12px;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      color: #0f766e;
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+    .receipt-mail-pill:hover {
+      background: #ccfbf1;
+    }
+    .compliance-jump-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #0C4957;
+      text-decoration: underline;
+      padding: 0.35rem 0;
+    }
+    .tamper-shield-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 1.15rem 1.35rem;
+    }
+    .tamper-shield-card__title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--font-heading);
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 0.5rem;
+    }
+    .tamper-shield-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+      font-size: 0.78rem;
+      color: #475569;
+      line-height: 1.45;
+    }
+    .tamper-shield-card li {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    @media (max-width: 980px) {
+      .donate-portal-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .qr-terminal-body {
+        padding: 1.25rem 1rem 1.35rem;
+      }
+      .qr-merchant-strip {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .bank-card__body {
+        padding: 1.25rem 1.1rem 1.35rem;
+      }
+      .bank-details-grid {
+        grid-template-columns: 1fr;
+      }
+      .qr-frame-box {
+        padding: 10px;
+      }
+    }
   </style>
-  <script type="module" crossorigin src="/assets/main-DeD3etPZ.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/animations-B0IF--2B.css">
+  <script type="module" crossorigin src="/assets/donate-B8-Kqlzk.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/main-DeD3etPZ.js">
+  <link rel="stylesheet" crossorigin href="/assets/animations-CjwInDZS.css">
   <link rel="stylesheet" crossorigin href="/assets/enhancements-EEgid39b.css">
 </head>
 <body class="page-fade-in">
@@ -661,352 +1497,276 @@
     <section class="donate-flow" id="donate">
       <div class="donate-flow__container">
 
-        <!-- Step Progress -->
-        <div class="step-progress" id="stepProgress">
-          <div class="step-dot active" data-step="1">
-            1
-            <span class="step-label">Amount</span>
+        <!-- Hero Header -->
+        <div class="donate-hero-head">
+          <div class="donate-security-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Protected Payment &amp; Verified Foundation Portal
           </div>
-          <div class="step-line" data-line="1"></div>
-          <div class="step-dot" data-step="2">
-            2
-            <span class="step-label">Details</span>
-          </div>
-          <div class="step-line" data-line="2"></div>
-          <div class="step-dot" data-step="3">
-            3
-            <span class="step-label">Payment</span>
-          </div>
+          <h1>Support Every Child's <span class="highlight-yellow">Potential</span></h1>
+          <p>
+            Scan Kshamtalaya Foundation's official ICICI Bank UPI QR directly with zero platform fees, flip the card to inspect our verified bank &amp; tax credentials, or contribute through GiveIndia.
+          </p>
         </div>
 
-        <!-- ----------------------------------------
-             STEP 1: Amount Selection
-             ---------------------------------------- -->
-        <div class="donate-card" id="step1" data-step-panel="1">
-          <h2 class="donate-card__title">Choose Your Donation Amount</h2>
-          <p class="donate-card__subtitle">
-            Every contribution, big or small, helps a child discover their potential through joyful learning.
-          </p>
+        <!-- Global Tamper Alert Banner (Shown if DOM/QR integrity check fails) -->
+        <div class="form-alert form-alert--error" id="securityTamperBanner" role="alert"></div>
 
-          <div class="form-alert form-alert--error" id="step1Alert"></div>
+        <!-- ══════════════════════════════════════════════════
+             TWO DONATION SECTIONS:
+             1) Direct to Kshamtalaya (Interactive 3D Flip Card: QR <-> Bank & 80G Details)
+             2) GiveIndia Redirect (iDiscover Fellowship Campaign)
+             ══════════════════════════════════════════════════ -->
+        <div class="donate-portal-grid" aria-label="Donation Methods">
 
-          <div class="amount-grid" id="amountGrid">
-            <div class="amount-option" data-amount="280" tabindex="0">
-              <div class="amount-option__value">₹280</div>
-              <div class="amount-option__label">One day of learning</div>
-            </div>
-            <div class="amount-option" data-amount="500" tabindex="0">
-              <div class="amount-option__value">₹500</div>
-              <div class="amount-option__label">Books & materials</div>
-            </div>
-            <div class="amount-option" data-amount="1000" tabindex="0">
-              <div class="amount-option__value">₹1,000</div>
-              <div class="amount-option__label">A month of support</div>
-            </div>
-            <div class="amount-option" data-amount="2500" tabindex="0">
-              <div class="amount-option__value">₹2,500</div>
-              <div class="amount-option__label">Teacher training</div>
-            </div>
-            <div class="amount-option" data-amount="5000" tabindex="0">
-              <div class="amount-option__value">₹5,000</div>
-              <div class="amount-option__label">Classroom resources</div>
-            </div>
-            <div class="amount-option" data-amount="other" tabindex="0">
-              <div class="amount-option__value">Other</div>
-              <div class="amount-option__label">Custom amount</div>
-            </div>
-          </div>
+          <!-- SECTION 1: Direct to Kshamtalaya — 3D Flip Card -->
+          <div class="qr-flip-scene" id="directQrSection">
+            <div class="qr-flip-card" id="qrFlipCard">
+              <div class="qr-flip-inner">
 
-          <div class="custom-amount-wrap" id="customAmountWrap" style="display:none;">
-            <span class="custom-amount-wrap__symbol">₹</span>
-            <input type="number" id="customAmountInput" placeholder="Enter amount" min="1" step="1" inputmode="numeric" />
-          </div>
+                <!-- FRONT FACE: Immediate Official ICICI Bank UPI QR Scanner -->
+                <div class="qr-flip-face qr-flip-face--front" id="qrFlipFront" aria-hidden="false">
+                  <div class="qr-terminal-card" id="qrPaymentSection">
+                    <div class="qr-terminal-head">
+                      <div class="qr-terminal-brand">
+                        <img src="/assets/logo-Zw3lcZ7V.png" alt="Kshamtalaya Foundation" />
+                        <div>
+                          <div class="qr-terminal-brand__name">Kshamtalaya Foundation</div>
+                          <div class="qr-terminal-brand__sub">Option 1 &bull; Direct ICICI Bank UPI QR (0% Fee)</div>
+                        </div>
+                      </div>
+                      <div class="qr-terminal-head-actions">
+                        <div class="qr-integrity-badge" id="qrIntegrityBadge">
+                          Verifying Official QR…
+                        </div>
+                        <button type="button" class="qr-head-flip-pill" data-flip-action="to-bank" aria-label="Flip card for bank and institutional details">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                          Bank Details
+                        </button>
+                      </div>
+                    </div>
 
-          <div class="amount-selected-display" id="amountDisplay" style="display:none;">
-            <div class="amount-selected-display__label">Selected Amount</div>
-            <div class="amount-selected-display__value" id="amountDisplayValue">₹0</div>
-          </div>
+                    <div class="qr-terminal-body">
+                      <div class="qr-direct-pill">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg>
+                        Scan Directly with Any UPI App — Enter Any Amount
+                      </div>
 
-          <div class="btn-row">
-            <button class="donate-btn donate-btn--primary" id="step1Next" disabled>
-              Continue to Donor Details →
-            </button>
-          </div>
+                      <div class="qr-frame-box" id="qrCodeContainer">
+                        <img id="qrCodeImage" src="" alt="Kshamtalaya Foundation ICICI Bank Official UPI QR Code" style="display:none;" />
+                      </div>
 
-          <!-- GiveIndia Alternate -->
-          <div class="giveindia-alt">
-            <div class="giveindia-alt__badge">Also Available</div>
-            <p class="giveindia-alt__text">
-              You can also donate via <strong>GiveIndia (Give.do)</strong> with instant 80G tax exemption certificates.
-            </p>
-            <a href="https://give.do/nonprofits/kshamtalaya-foundation" class="btn btn--secondary btn--sm" target="_blank" rel="noopener noreferrer">
-              Donate on GiveIndia →
-            </a>
-          </div>
-        </div>
+                      <div class="qr-upi-apps-strip" aria-label="Supported UPI Apps">
+                        <span class="qr-upi-tag">Google Pay</span>
+                        <span class="qr-upi-tag">PhonePe</span>
+                        <span class="qr-upi-tag">Paytm</span>
+                        <span class="qr-upi-tag">BHIM UPI</span>
+                        <span class="qr-upi-tag">ICICI iMobile</span>
+                        <span class="qr-upi-tag">Any UPI App</span>
+                      </div>
 
-        <!-- ----------------------------------------
-             STEP 2: Donor Details Form
-             ---------------------------------------- -->
-        <div class="donate-card" id="step2" data-step-panel="2" style="display:none;">
-          <h2 class="donate-card__title">Complete Your Donor Details</h2>
-          <p class="donate-card__subtitle">
-            Please provide the following information before proceeding to your donation.
-            These details help Kshamtalaya Foundation maintain donor records and process donation-related documentation.
-          </p>
+                      <div class="qr-merchant-strip">
+                        <div>
+                          <span class="meta-lbl">Payee / Beneficiary</span>
+                          <span class="meta-val" id="qrMerchantName">KSHAMTALAYA FOUNDATION</span>
+                        </div>
+                        <div>
+                          <span class="meta-lbl">Registered Mobile</span>
+                          <span class="meta-val" id="qrMerchantMobile">9672988844</span>
+                        </div>
+                        <div>
+                          <span class="meta-lbl">Tax Exemption</span>
+                          <span class="meta-val" style="color:#0C4957;">Section 80G (50%)</span>
+                        </div>
+                      </div>
 
-          <div class="form-alert form-alert--error" id="step2Alert"></div>
+                      <div class="qr-flip-cta-wrap">
+                        <button type="button" class="flip-trigger-btn" id="flipToBankBtn" data-flip-action="to-bank">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                          Flip Card for Bank &amp; Institutional Details
+                        </button>
+                        <p class="qr-subnote">
+                          Need NEFT/RTGS details or your 80G receipt? Flip the card or write to <a href="mailto:mail_us@kshamtalaya.org">mail_us@kshamtalaya.org</a>.
+                        </p>
+                      </div>
+                    </div>
 
-          <!-- Amount badge -->
-          <div class="amount-selected-display" style="margin-bottom: 1.5rem;">
-            <div class="amount-selected-display__label">Donation Amount</div>
-            <div class="amount-selected-display__value" id="step2AmountDisplay">₹0</div>
-          </div>
-
-          <form id="donorForm" autocomplete="on" novalidate>
-            <!-- A. Full Name -->
-            <div class="form-section">
-              <div class="form-section__title">Personal Information</div>
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="donor-fullname">Full Name <span class="required">*</span></label>
-                  <input type="text" id="donor-fullname" name="fullName" placeholder="Enter your full legal name" required autocomplete="name" />
-                  <div class="field-error" id="err-fullname">Full name is required.</div>
-                </div>
-              </div>
-
-              <!-- B. Mobile Number -->
-              <div class="form-row form-row--2col">
-                <div class="form-field">
-                  <label for="donor-mobile">Mobile Number <span class="required">*</span></label>
-                  <div class="input-with-prefix" id="mobile-wrap">
-                    <span class="input-prefix">+91</span>
-                    <input type="tel" id="donor-mobile" name="mobile" placeholder="9876543210" required maxlength="10" autocomplete="tel-national" inputmode="tel" />
+                    <div class="security-trust-strip" style="margin-top:0; padding:0.9rem 1.25rem 1.15rem; background:#f8fafc;">
+                      <span>
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        SHA-256 QR Checksum Verified
+                      </span>
+                      <span>
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        100% Direct to Foundation
+                      </span>
+                    </div>
                   </div>
-                  <div class="field-error" id="err-mobile">A valid 10-digit Indian mobile number is required.</div>
                 </div>
 
-                <!-- C. Email -->
-                <div class="form-field">
-                  <label for="donor-email">Email Address <span class="required">*</span></label>
-                  <input type="email" id="donor-email" name="email" placeholder="you@example.com" required autocomplete="email" />
-                  <div class="field-error" id="err-email">A valid email address is required.</div>
+                <!-- BACK FACE: Verified Bank Partner & Institutional Details -->
+                <div class="qr-flip-face qr-flip-face--back" id="qrFlipBack" aria-hidden="true">
+                  <div class="bank-card">
+                    <div class="bank-card__head">
+                      <div class="qr-terminal-brand">
+                        <img src="/assets/logo-Zw3lcZ7V.png" alt="Kshamtalaya Foundation" />
+                        <div>
+                          <div class="qr-terminal-brand__name">Bank &amp; Institutional Details</div>
+                          <div class="qr-terminal-brand__sub">Verified Foundation Credentials &bull; 80G &amp; CSR-1 Trust</div>
+                        </div>
+                      </div>
+                      <button type="button" class="qr-head-flip-pill" data-flip-action="to-qr" aria-label="Flip back to UPI QR scanner">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                        Show QR
+                      </button>
+                    </div>
+
+                    <div class="bank-card__body">
+                      <div>
+                        <p class="bank-card__intro">
+                          All credentials below are verified directly against Kshamtalaya Foundation's official ICICI Bank UPI QR and statutory government registrations.
+                        </p>
+
+                        <div class="bank-details-grid" style="margin-top:1rem;">
+                          <div class="bank-detail-item">
+                            <span class="bank-detail-lbl">Beneficiary Legal Name</span>
+                            <span class="bank-detail-val" id="backMerchantName">KSHAMTALAYA FOUNDATION</span>
+                            <span class="bank-detail-sub">Official Merchant &amp; Trust Name</span>
+                          </div>
+                          <div class="bank-detail-item">
+                            <span class="bank-detail-lbl">Merchant Banking Partner</span>
+                            <span class="bank-detail-val" id="backBankName">ICICI Bank (eazypay UPI QR)</span>
+                            <span class="bank-detail-sub">Instant Direct UPI Settlement</span>
+                          </div>
+                          <div class="bank-detail-item">
+                            <span class="bank-detail-lbl">Registered Merchant Mobile</span>
+                            <span class="bank-detail-val" id="backMerchantMobile">9672988844</span>
+                            <span class="bank-detail-sub">Printed on Official ICICI QR</span>
+                          </div>
+                          <div class="bank-detail-item">
+                            <span class="bank-detail-lbl">Entity PAN Number</span>
+                            <span class="bank-detail-val" id="backEntityPan" style="font-family:monospace;">AAGCK2341H</span>
+                            <span class="bank-detail-sub">Income Tax Department</span>
+                          </div>
+                          <div class="bank-detail-item">
+                            <span class="bank-detail-lbl">MCA Form CSR-1 No.</span>
+                            <span class="bank-detail-val" id="backCsrNumber" style="font-family:monospace;">CSR00002738</span>
+                            <span class="bank-detail-sub">SRN: T14918551</span>
+                          </div>
+                          <div class="bank-detail-item">
+                            <span class="bank-detail-lbl">Section 80G Exemption URN</span>
+                            <span class="bank-detail-val" id="back80gUrn" style="font-family:monospace;">AAGCK2341H25JP02</span>
+                            <span class="bank-detail-sub">50% Tax Deduction Eligible</span>
+                          </div>
+                          <div class="bank-detail-item bank-detail-item--full">
+                            <span class="bank-detail-lbl">Registered Office Address (As per 80G &amp; CSR-1)</span>
+                            <span class="bank-detail-val">203, Second Floor, Satyam Estate, Opp. Goverdhan Vilas Police Station, Udaipur 313001, Rajasthan</span>
+                          </div>
+                        </div>
+
+                        <div class="neft-request-box" style="margin-top:1rem;">
+                          <div class="neft-request-box__title">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                            Direct Bank Transfer (NEFT / RTGS / IMPS)
+                          </div>
+                          <p class="neft-request-box__text">
+                            For bank wire transfers requiring our full Account Number &amp; IFSC Code, please email our finance desk directly at <strong>mail_us@kshamtalaya.org</strong> to receive our official signed bank mandate.
+                          </p>
+                          <a href="mailto:mail_us@kshamtalaya.org?subject=Request%20for%20Bank%20Account%20%26%20IFSC%20Details%20(NEFT%2FRTGS)" class="bank-email-btn">
+                            Request Account &amp; IFSC via mail_us@kshamtalaya.org →
+                          </a>
+                        </div>
+                      </div>
+
+                      <div class="qr-flip-cta-wrap" style="margin-top:0;">
+                        <button type="button" class="flip-trigger-btn flip-trigger-btn--light" id="flipToQrBtn" data-flip-action="to-qr">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                          Flip Back to ICICI Bank UPI QR Scanner
+                        </button>
+                      </div>
+                    </div>
+                  </div>
                 </div>
+
               </div>
-            </div>
-
-            <!-- D. Billing Address -->
-            <div class="form-section">
-              <div class="form-section__title">Billing Address</div>
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="donor-address1">Address Line 1 <span class="required">*</span></label>
-                  <input type="text" id="donor-address1" name="address1" placeholder="House/Flat No., Street, Area" required autocomplete="address-line1" />
-                  <div class="field-error" id="err-address1">Address Line 1 is required.</div>
-                </div>
-              </div>
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="donor-address2">Address Line 2 <span style="color: var(--color-text-muted); font-weight:500;">(optional)</span></label>
-                  <input type="text" id="donor-address2" name="address2" placeholder="Landmark, Colony, etc." autocomplete="address-line2" />
-                </div>
-              </div>
-              <div class="form-row form-row--3col">
-                <div class="form-field">
-                  <label for="donor-city">City / Town <span class="required">*</span></label>
-                  <input type="text" id="donor-city" name="city" placeholder="e.g. Jaipur" required autocomplete="address-level2" />
-                  <div class="field-error" id="err-city">City or Town is required.</div>
-                </div>
-                <div class="form-field">
-                  <label for="donor-state">State <span class="required">*</span></label>
-                  <select id="donor-state" name="state" required autocomplete="address-level1">
-                    <option value="">Select State</option>
-                    <option value="Andhra Pradesh">Andhra Pradesh</option>
-                    <option value="Arunachal Pradesh">Arunachal Pradesh</option>
-                    <option value="Assam">Assam</option>
-                    <option value="Bihar">Bihar</option>
-                    <option value="Chhattisgarh">Chhattisgarh</option>
-                    <option value="Delhi">Delhi</option>
-                    <option value="Goa">Goa</option>
-                    <option value="Gujarat">Gujarat</option>
-                    <option value="Haryana">Haryana</option>
-                    <option value="Himachal Pradesh">Himachal Pradesh</option>
-                    <option value="Jharkhand">Jharkhand</option>
-                    <option value="Karnataka">Karnataka</option>
-                    <option value="Kerala">Kerala</option>
-                    <option value="Madhya Pradesh">Madhya Pradesh</option>
-                    <option value="Maharashtra">Maharashtra</option>
-                    <option value="Manipur">Manipur</option>
-                    <option value="Meghalaya">Meghalaya</option>
-                    <option value="Mizoram">Mizoram</option>
-                    <option value="Nagaland">Nagaland</option>
-                    <option value="Odisha">Odisha</option>
-                    <option value="Punjab">Punjab</option>
-                    <option value="Rajasthan">Rajasthan</option>
-                    <option value="Sikkim">Sikkim</option>
-                    <option value="Tamil Nadu">Tamil Nadu</option>
-                    <option value="Telangana">Telangana</option>
-                    <option value="Tripura">Tripura</option>
-                    <option value="Uttar Pradesh">Uttar Pradesh</option>
-                    <option value="Uttarakhand">Uttarakhand</option>
-                    <option value="West Bengal">West Bengal</option>
-                    <option value="Andaman and Nicobar Islands">Andaman & Nicobar</option>
-                    <option value="Chandigarh">Chandigarh</option>
-                    <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra & Nagar Haveli</option>
-                    <option value="Jammu and Kashmir">Jammu & Kashmir</option>
-                    <option value="Ladakh">Ladakh</option>
-                    <option value="Lakshadweep">Lakshadweep</option>
-                    <option value="Puducherry">Puducherry</option>
-                  </select>
-                  <div class="field-error" id="err-state">State is required.</div>
-                </div>
-                <div class="form-field">
-                  <label for="donor-pincode">PIN Code <span class="required">*</span></label>
-                  <input type="text" id="donor-pincode" name="pinCode" placeholder="e.g. 302001" required maxlength="6" autocomplete="postal-code" inputmode="numeric" />
-                  <div class="field-error" id="err-pincode">A valid 6-digit PIN code is required.</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- E. PAN -->
-            <div class="form-section">
-              <div class="form-section__title">Tax Information</div>
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="donor-pan">PAN Number <span class="required">*</span></label>
-                  <input type="text" id="donor-pan" name="pan" placeholder="Enter your PAN number (e.g. ABCDE1234F)" required maxlength="10" style="text-transform:uppercase;" autocomplete="off" />
-                  <div class="field-error" id="err-pan">A valid PAN number is required (e.g. ABCDE1234F).</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- G. Communication Preferences -->
-            <label class="form-checkbox">
-              <input type="checkbox" id="donor-whatsapp" name="whatsappOptIn" />
-              <span class="form-checkbox__text">
-                Send me updates and notifications via WhatsApp/SMS.
-                <br><span style="font-size:0.78rem;color:#999;">This is optional and will not affect your donation.</span>
-              </span>
-            </label>
-
-            <!-- H. Privacy Notice -->
-            <div class="privacy-notice">
-              <strong>Privacy Notice:</strong> Kshamtalaya Foundation collects your personal and tax-related details for the purposes of donation processing, maintaining donor records, applicable regulatory compliance, and relevant communications. Your information is handled securely and is never shared publicly.
-              <a href="/policies/data-protection-policy.pdf" target="_blank" rel="noopener">Read our Privacy Policy</a>.
-            </div>
-
-            <div class="btn-row">
-              <button type="button" class="donate-btn donate-btn--secondary" id="step2Back">
-                ← Back
-              </button>
-              <button type="submit" class="donate-btn donate-btn--primary" id="step2Submit">
-                Continue to Payment →
-              </button>
-            </div>
-          </form>
-        </div>
-
-        <!-- ----------------------------------------
-             STEP 3: Payment / Confirmation
-             ---------------------------------------- -->
-        <div class="donate-card" id="step3" data-step-panel="3" style="display:none;">
-          <h2 class="donate-card__title" id="step3Title">Your Details Have Been Submitted</h2>
-          <p class="donate-card__subtitle" id="step3Subtitle">
-            Thank you for registering your donation to Kshamtalaya Foundation.
-          </p>
-
-          <!-- Donation Reference -->
-          <div class="amount-selected-display" style="margin-bottom: 1.5rem;">
-            <div class="amount-selected-display__label">Donation Reference</div>
-            <div class="amount-selected-display__value" id="donationRefDisplay" style="font-size:1.3rem; color: var(--color-charcoal);">—</div>
-          </div>
-
-          <!-- Review Summary -->
-          <div class="review-table" id="reviewSummary">
-            <div class="review-row">
-              <span class="review-row__label">Donation Amount</span>
-              <span class="review-row__value" id="review-amount">—</span>
-            </div>
-            <div class="review-row">
-              <span class="review-row__label">Donor Name</span>
-              <span class="review-row__value" id="review-name">—</span>
-            </div>
-            <div class="review-row">
-              <span class="review-row__label">Email</span>
-              <span class="review-row__value" id="review-email">—</span>
-            </div>
-            <div class="review-row">
-              <span class="review-row__label">Mobile</span>
-              <span class="review-row__value" id="review-mobile">—</span>
-            </div>
-            <div class="review-row">
-              <span class="review-row__label">Payment Status</span>
-              <span class="review-row__value">
-                <span class="status-badge status-badge--pending" id="review-status"><span class="status-dot"></span> Pending Payment</span>
-              </span>
             </div>
           </div>
 
-          <!-- Payment Section: Placeholder until QR is configured -->
-          <div class="payment-placeholder" id="paymentSection">
-            <div class="payment-placeholder__icon" style="color: var(--color-teal); margin-bottom: 1rem;">
-              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;">
-                <circle cx="12" cy="12" r="3"></circle>
-                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-              </svg>
-            </div>
-            <h3 class="payment-placeholder__title">Payment Facility Being Configured</h3>
-            <p class="payment-placeholder__text">
-              Thank you for registering your donation to Kshamtalaya Foundation.
-              The online payment facility is being configured. <strong>No payment has been initiated.</strong>
-            </p>
-            <p class="payment-placeholder__text" style="margin-top:0.75rem; font-size:0.85rem;">
-              A team member from Kshamtalaya Foundation will contact you with payment instructions.
-              You can also reach us directly at <a href="mailto:info@kshamtalaya.org" style="color:var(--color-teal);font-weight:700;">info@kshamtalaya.org</a> or via <a href="/contact.html" style="color:var(--color-teal);font-weight:700;">our contact page</a>.
-            </p>
-          </div>
+          <!-- SECTION 2: GiveIndia Redirect + 80G & Security Sidebar -->
+          <div class="donate-side-stack">
 
-          <!-- QR Payment Section: Hidden by default, activated when PAYMENT_ENABLED = true -->
-          <div id="qrPaymentSection" style="display:none;">
-            <div style="text-align:center; padding: 2rem; background: #f8fafc; border-radius: 16px; border: 2px solid #e0e0e0;">
-              <h3 style="font-family: var(--font-heading); font-size:1.2rem; color: var(--color-charcoal); margin-bottom:1rem;">
-                Scan to Pay
-              </h3>
-              <div id="qrCodeContainer" style="display:inline-block; padding:1rem; background:#fff; border-radius:12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
-                <!-- Official QR code image goes here when configured -->
-                <img id="qrCodeImage" src="" alt="Kshamtalaya Foundation Payment QR" style="width:220px; height:220px; display:none;" />
-              </div>
-              <div style="margin-top:1rem;">
-                <p style="font-size:0.9rem; color:var(--color-text-secondary); font-weight:600;" id="qrUpiId"></p>
-                <p style="font-size:0.85rem; color:var(--color-text-muted);" id="qrBeneficiary"></p>
-              </div>
-              <div style="margin-top:1.5rem; padding:1rem; background:#FFF9E6; border-radius:12px; border: 1px solid rgba(255,199,44,0.3); text-align:left;">
-                <p style="font-size:0.85rem; color:#856404; font-weight:600;">
-                  <strong>Note:</strong> After completing payment, please note your UTR or Transaction reference number. A team member will verify and update your receipt status.
+            <div class="pathway-card pathway-card--giveindia">
+              <div>
+                <span class="pathway-card__badge">Option 2 &bull; GiveIndia Fundraiser</span>
+                <h2 class="pathway-card__title">Donate via GiveIndia (Give.do)</h2>
+                <p class="pathway-card__desc">
+                  Support the <strong>iDiscover Fellowship — A 9-Year Grassroots Educational Leadership Program</strong> directly through GiveIndia's hosted checkout platform.
                 </p>
+                <ul class="pathway-card__points">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Supports Credit/Debit Cards, NetBanking &amp; International Cards</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Instant automated 80G tax receipt generated by GiveIndia</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Redirects straight to official Give.do campaign page</span>
+                  </li>
+                </ul>
+              </div>
+              <a
+                href="https://give.do/fundraisers/idiscover-fellowship-a-9-year-grassroots-educational-leadership-program"
+                class="pathway-cta-giveindia"
+                data-giveindia-link
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Proceed to GiveIndia →
+              </a>
+            </div>
+
+            <div class="receipt-guide-card">
+              <span class="receipt-guide-card__badge">Section 80G Tax Receipt</span>
+              <h3>Already Scanned the QR? Claim Your 80G Receipt</h3>
+              <p>
+                We don't block your donation with lengthy forms. Once your UPI payment is complete, simply email your payment reference/screenshot with your <strong>Full Name, PAN &amp; City</strong> so our team can issue your 80G tax exemption certificate.
+              </p>
+              <div class="receipt-guide-actions">
+                <a href="mailto:mail_us@kshamtalaya.org?subject=80G%20Tax%20Receipt%20Request%20-%20UPI%20Donation&body=Full%20Name%3A%0APAN%20Number%3A%0ACity%3A%0AAmount%20Paid%3A%0AUPI%20Transaction%20Ref%3A" class="receipt-mail-pill">
+                  Email Payment Details to mail_us@kshamtalaya.org
+                </a>
+                <a href="#compliance" class="compliance-jump-link">
+                  Inspect Verified CSR-1, 80G &amp; 12A Certificates ↓
+                </a>
               </div>
             </div>
+
+            <div class="tamper-shield-card">
+              <div class="tamper-shield-card__title">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Portal Payment Security Active
+              </div>
+              <ul>
+                <li>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>SHA-256 cryptographic pinning on official ICICI QR image</span>
+                </li>
+                <li>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Strict Content-Security-Policy (no inline scripts allowed)</span>
+                </li>
+                <li>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Live DOM MutationObserver lock on merchant info &amp; GiveIndia URL</span>
+                </li>
+              </ul>
+            </div>
+
           </div>
 
-          <!-- GiveIndia Alternate -->
-          <div class="giveindia-alt" style="margin-top:2rem;">
-            <div class="giveindia-alt__badge">Alternative Payment Option</div>
-            <p class="giveindia-alt__text">
-              You can also complete your donation via <strong>GiveIndia (Give.do)</strong> for instant 80G tax exemption certificates.
-            </p>
-            <a href="https://give.do/nonprofits/kshamtalaya-foundation" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer" style="background: var(--color-sunshine); color: var(--color-charcoal);">
-              Donate via GiveIndia →
-            </a>
-          </div>
-
-          <div class="btn-row" style="margin-top:2rem;">
-            <a href="/" class="donate-btn donate-btn--secondary" style="text-decoration:none;">
-              ← Back to Home
-            </a>
-            <a href="/donate.html" class="donate-btn donate-btn--primary" style="text-decoration:none;">
-              Make Another Donation
-            </a>
-          </div>
         </div>
 
       </div>
@@ -1247,7 +2007,7 @@
           </div>
           <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
             <a href="/press.html" class="btn btn--secondary btn--sm">View Annual Reports</a>
-            <a href="mailto:info@kshamtalaya.org" class="btn btn--primary btn--sm">Contact Compliance Desk</a>
+            <a href="mailto:mail_us@kshamtalaya.org" class="btn btn--primary btn--sm">Contact Compliance Desk</a>
           </div>
         </div>
       </div>
@@ -1373,11 +2133,11 @@
             Kshamta (क्षमता) means Potential.<br>Aalaya (आलय) means Abode or Home.<br>Kshamtalaya is where Potential finds a Home.
           </p>
           <div style="display: flex; gap: 0.75rem;">
-            <a href="https://www.facebook.com/kshamtalaya" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#fff'" onmouseout="this.style.borderColor='#555'"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg></a>
-            <a href="https://twitter.com/kshamtalaya" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#fff'" onmouseout="this.style.borderColor='#555'"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg></a>
-            <a href="https://www.instagram.com/kshamtalaya" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#fff'" onmouseout="this.style.borderColor='#555'"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-            <a href="https://www.youtube.com/@kshamtalayafoundation9946" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#fff'" onmouseout="this.style.borderColor='#555'"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 1.96C1 8.16 1 12 1 12s0 3.84.46 5.58a2.78 2.78 0 001.94 1.96c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-1.96C23 15.84 23 12 23 12s0-3.84-.46-5.58zM9.54 15.18V8.82l6.26 3.18-6.26 3.18z"></path></svg></a>
-            <a href="mailto:info@kshamtalaya.org" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#fff'" onmouseout="this.style.borderColor='#555'"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+            <a href="https://www.facebook.com/kshamtalaya" target="_blank" rel="noopener noreferrer" class="kf-footer-social" aria-label="Facebook" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path></svg></a>
+            <a href="https://twitter.com/kshamtalaya" target="_blank" rel="noopener noreferrer" class="kf-footer-social" aria-label="Twitter" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg></a>
+            <a href="https://www.instagram.com/kshamtalaya" target="_blank" rel="noopener noreferrer" class="kf-footer-social" aria-label="Instagram" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="https://www.youtube.com/@kshamtalayafoundation9946" target="_blank" rel="noopener noreferrer" class="kf-footer-social" aria-label="YouTube" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 1.96C1 8.16 1 12 1 12s0 3.84.46 5.58a2.78 2.78 0 001.94 1.96c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-1.96C23 15.84 23 12 23 12s0-3.84-.46-5.58zM9.54 15.18V8.82l6.26 3.18-6.26 3.18z"></path></svg></a>
+            <a href="mailto:mail_us@kshamtalaya.org" class="kf-footer-social" aria-label="Email Kshamtalaya" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #555555; border-radius: 50%; color: #fff; text-decoration: none; transition: all 0.3s ease;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
           </div>
         </div>
   
@@ -1385,13 +2145,13 @@
         <div>
           <h4 style="color: #FFC72C; font-size: 1rem; font-weight: 800; margin-bottom: 1.5rem; letter-spacing: 0.5px; text-transform: uppercase;">Explore</h4>
           <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem;">
-            <li><a href="/" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Home</a></li>
-            <li><a href="/story.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Our Story</a></li>
-            <li><a href="/programs.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Programs</a></li>
-            <li><a href="/press.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Press & Media</a></li>
-            <li><a href="/resources.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Resources</a></li>
-            <li><a href="/contact.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Contact</a></li>
-            <li><a href="/donate.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Give India</a></li>
+            <li><a href="/" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Home</a></li>
+            <li><a href="/story.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Our Story</a></li>
+            <li><a href="/programs.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Programs</a></li>
+            <li><a href="/press.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Press & Media</a></li>
+            <li><a href="/resources.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Resources</a></li>
+            <li><a href="/contact.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Contact</a></li>
+            <li><a href="/donate.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Donate / Give India</a></li>
           </ul>
         </div>
   
@@ -1399,14 +2159,14 @@
         <div>
           <h4 style="color: #FFC72C; font-size: 1rem; font-weight: 800; margin-bottom: 1.5rem; letter-spacing: 0.5px; text-transform: uppercase;">Programs</h4>
           <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem;">
-            <li><a href="/programs/cell.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">C.E.L.L.</a></li>
-            <li><a href="/programs/learning-festivals.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Learning Festivals</a></li>
-            <li><a href="/programs/diganth.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Project Diganth</a></li>
-            <li><a href="/programs/wst.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Whole School Transformation</a></li>
-            <li><a href="/programs/hausla.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Hausla</a></li>
-            <li><a href="/programs/fale-fale.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Fale Fale Shiksha Muhim</a></li>
-            <li><a href="/programs/khushishala.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Khushishala</a></li>
-            <li><a href="/programs/idiscover.html" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">iDiscover Fellowship</a></li>
+            <li><a href="/programs/cell.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">C.E.L.L.</a></li>
+            <li><a href="/programs/learning-festivals.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Learning Festivals</a></li>
+            <li><a href="/programs/diganth.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Project Diganth</a></li>
+            <li><a href="/programs/wst.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Whole School Transformation</a></li>
+            <li><a href="/programs/hausla.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Hausla</a></li>
+            <li><a href="/programs/fale-fale.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Fale Fale Shiksha Muhim</a></li>
+            <li><a href="/programs/khushishala.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Khushishala</a></li>
+            <li><a href="/programs/idiscover.html" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">iDiscover Fellowship</a></li>
           </ul>
         </div>
   
@@ -1414,9 +2174,9 @@
         <div>
           <h4 style="color: #FFC72C; font-size: 1rem; font-weight: 800; margin-bottom: 1.5rem; letter-spacing: 0.5px; text-transform: uppercase;">Policies</h4>
           <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem;">
-            <li><a href="/policies/child-protection-policy.pdf" target="_blank" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Child Protection Policy</a></li>
-            <li><a href="/policies/data-protection-policy.pdf" target="_blank" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">Data Protection Policy</a></li>
-            <li><a href="/policies/posh-policy.pdf" target="_blank" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#DDDDDD'">POSH Policy</a></li>
+            <li><a href="/policies/child-protection-policy.pdf" target="_blank" rel="noopener noreferrer" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Child Protection Policy</a></li>
+            <li><a href="/policies/data-protection-policy.pdf" target="_blank" rel="noopener noreferrer" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">Data Protection Policy</a></li>
+            <li><a href="/policies/posh-policy.pdf" target="_blank" rel="noopener noreferrer" class="kf-footer-link" style="color: #DDDDDD; text-decoration: none; font-size: 0.95rem; transition: color 0.2s ease;">POSH Policy</a></li>
           </ul>
         </div>
   
@@ -1428,7 +2188,7 @@
           </p>
           <form data-newsletter-form style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
             <input type="email" name="email" autocomplete="email" placeholder="you@school.org" aria-label="Email address" style="flex: 1; min-width: 150px; padding: 0.75rem 1rem; background-color: #2D2D2D; border: 1px solid #555555; border-radius: 30px; color: #fff; font-family: 'Inter', sans-serif; font-size: 0.9rem; outline: none;" required>
-            <button type="submit" style="background-color: #FFC72C; color: #111111; padding: 0.75rem 1.5rem; border: none; border-radius: 30px; font-weight: 600; cursor: pointer; transition: background-color 0.2s ease;" onmouseover="this.style.backgroundColor='#ffdb6b'" onmouseout="this.style.backgroundColor='#FFC72C'">
+            <button type="submit" class="kf-footer-newsletter-btn" style="background-color: #FFC72C; color: #111111; padding: 0.75rem 1.5rem; border: none; border-radius: 30px; font-weight: 600; cursor: pointer; transition: background-color 0.2s ease;">
               Join
             </button>
             <span class="sr-only" data-newsletter-status aria-live="polite"></span>
@@ -1437,511 +2197,6 @@
   
       </div>
     </footer>
-
-  <script>
-    /* ----------------------------------------
-       DONATION FLOW LOGIC
-       Multi-step: Amount → Details → Payment
-       ---------------------------------------- */
-    (function() {
-      'use strict';
-
-      // -- Payment Configuration --
-      // Set PAYMENT_ENABLED to true and configure below when official QR is ready
-      const PAYMENT_ENABLED = false;
-      const PAYMENT_CONFIG = {
-        qrImageUrl: '',          // Path to official QR code image
-        upiId: '',               // Verified UPI ID
-        beneficiaryName: '',     // Official beneficiary name
-        paymentInstructions: '', // Payment support instructions
-        supportContact: 'info@kshamtalaya.org',      // Support contact info
-      };
-
-      // -- State --
-      let currentStep = 1;
-      let selectedAmount = 0;
-      let submissionKey = generateSubmissionKey();
-      let isSubmitting = false;
-
-      // -- DOM References --
-      const stepPanels = document.querySelectorAll('[data-step-panel]');
-      const stepDots   = document.querySelectorAll('.step-dot');
-      const stepLines  = document.querySelectorAll('.step-line');
-      const amountGrid = document.getElementById('amountGrid');
-      const customWrap = document.getElementById('customAmountWrap');
-      const customInput = document.getElementById('customAmountInput');
-      const amountDisplay = document.getElementById('amountDisplay');
-      const amountDisplayValue = document.getElementById('amountDisplayValue');
-      const step1Next  = document.getElementById('step1Next');
-      const step2Back  = document.getElementById('step2Back');
-      const step2Submit = document.getElementById('step2Submit');
-      const donorForm  = document.getElementById('donorForm');
-
-      // -- Helpers --
-      function generateSubmissionKey() {
-        return 'sub_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
-      }
-
-      function formatINR(n) {
-        return '₹' + Number(n).toLocaleString('en-IN');
-      }
-
-      function showAlert(id, msg) {
-        const el = document.getElementById(id);
-        el.textContent = msg;
-        el.style.display = 'block';
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-
-      function hideAlert(id) {
-        document.getElementById(id).style.display = 'none';
-      }
-
-      // -- Step Navigation --
-      function goToStep(step) {
-        currentStep = step;
-
-        stepPanels.forEach(p => {
-          p.style.display = Number(p.dataset.stepPanel) === step ? 'block' : 'none';
-          if (Number(p.dataset.stepPanel) === step) {
-            p.style.animation = 'none';
-            p.offsetHeight; // trigger reflow
-            p.style.animation = 'cardAppear 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)';
-          }
-        });
-
-        stepDots.forEach(d => {
-          const s = Number(d.dataset.step);
-          d.classList.remove('active', 'complete');
-          if (s < step)  d.classList.add('complete');
-          if (s === step) d.classList.add('active');
-          // Update checkmark for completed steps
-          if (s < step) d.innerHTML = '✓<span class="step-label">' + d.querySelector('.step-label').textContent + '</span>';
-        });
-
-        stepLines.forEach(l => {
-          const lineIdx = Number(l.dataset.line);
-          l.classList.toggle('complete', lineIdx < step);
-        });
-
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-
-      // ----------------------------------------
-      // STEP 1: Amount Selection
-      // ----------------------------------------
-
-      amountGrid.addEventListener('click', function(e) {
-        const option = e.target.closest('.amount-option');
-        if (!option) return;
-
-        // Clear all selections
-        amountGrid.querySelectorAll('.amount-option').forEach(o => o.classList.remove('selected'));
-        option.classList.add('selected');
-
-        const val = option.dataset.amount;
-        if (val === 'other') {
-          customWrap.style.display = 'flex';
-          customInput.focus();
-          selectedAmount = Number(customInput.value) || 0;
-        } else {
-          customWrap.style.display = 'none';
-          customInput.value = '';
-          selectedAmount = Number(val);
-        }
-
-        updateAmountDisplay();
-        hideAlert('step1Alert');
-      });
-
-      // Keyboard nav for amount options
-      amountGrid.addEventListener('keydown', function(e) {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          e.target.click();
-        }
-      });
-
-      customInput.addEventListener('input', function() {
-        selectedAmount = Number(this.value) || 0;
-        updateAmountDisplay();
-      });
-
-      function updateAmountDisplay() {
-        if (selectedAmount > 0) {
-          amountDisplay.style.display = 'block';
-          amountDisplayValue.textContent = formatINR(selectedAmount);
-          step1Next.disabled = false;
-        } else {
-          amountDisplay.style.display = 'none';
-          step1Next.disabled = true;
-        }
-      }
-
-      step1Next.addEventListener('click', function() {
-        if (selectedAmount < 1) {
-          showAlert('step1Alert', 'Please select or enter a donation amount.');
-          return;
-        }
-        // Update Step 2's amount display
-        document.getElementById('step2AmountDisplay').textContent = formatINR(selectedAmount);
-        goToStep(2);
-      });
-
-      // ----------------------------------------
-      // STEP 2: Donor Details
-      // ----------------------------------------
-
-      step2Back.addEventListener('click', function() {
-        goToStep(1);
-      });
-
-      // PAN auto-uppercase
-      document.getElementById('donor-pan').addEventListener('input', function() {
-        this.value = this.value.toUpperCase();
-      });
-
-      // PIN code: digits only
-      document.getElementById('donor-pincode').addEventListener('input', function() {
-        this.value = this.value.replace(/\D/g, '').slice(0, 6);
-      });
-
-      // Mobile: digits only
-      document.getElementById('donor-mobile').addEventListener('input', function() {
-        this.value = this.value.replace(/\D/g, '').slice(0, 10);
-      });
-
-      // -- Client-side validation --
-      const MOBILE_RE = /^[6-9]\d{9}$/;
-      const EMAIL_RE  = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-      const PAN_RE    = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
-      const PIN_RE    = /^\d{6}$/;
-
-      function validateField(id, wrapId, errId, testFn) {
-        const el = document.getElementById(id);
-        const val = el.value.trim();
-        const isValid = testFn(val);
-
-        if (wrapId) {
-          const wrap = document.getElementById(wrapId);
-          wrap.classList.toggle('error', !isValid);
-        } else {
-          el.classList.toggle('error', !isValid);
-        }
-
-        const errEl = document.getElementById(errId);
-        if (errEl) errEl.style.display = isValid ? 'none' : 'block';
-
-        return isValid;
-      }
-
-      function validateAllFields() {
-        let valid = true;
-
-        if (!validateField('donor-fullname', null, 'err-fullname', v => v.length > 0)) valid = false;
-        if (!validateField('donor-mobile', 'mobile-wrap', 'err-mobile', v => MOBILE_RE.test(v))) valid = false;
-        if (!validateField('donor-email', null, 'err-email', v => EMAIL_RE.test(v))) valid = false;
-        if (!validateField('donor-address1', null, 'err-address1', v => v.length > 0)) valid = false;
-        if (!validateField('donor-city', null, 'err-city', v => v.length > 0)) valid = false;
-        if (!validateField('donor-state', null, 'err-state', v => v.length > 0)) valid = false;
-        if (!validateField('donor-pincode', null, 'err-pincode', v => PIN_RE.test(v))) valid = false;
-        if (!validateField('donor-pan', null, 'err-pan', v => PAN_RE.test(v.toUpperCase()))) valid = false;
-
-        return valid;
-      }
-
-      // Real-time validation on blur
-      ['donor-fullname', 'donor-mobile', 'donor-email', 'donor-address1', 'donor-city', 'donor-state', 'donor-pincode', 'donor-pan'].forEach(id => {
-        const el = document.getElementById(id);
-        el.addEventListener('blur', function() {
-          if (this.value.trim()) {
-            // Run validation for this field
-            switch(id) {
-              case 'donor-fullname': validateField(id, null, 'err-fullname', v => v.length > 0); break;
-              case 'donor-mobile': validateField(id, 'mobile-wrap', 'err-mobile', v => MOBILE_RE.test(v)); break;
-              case 'donor-email': validateField(id, null, 'err-email', v => EMAIL_RE.test(v)); break;
-              case 'donor-address1': validateField(id, null, 'err-address1', v => v.length > 0); break;
-              case 'donor-city': validateField(id, null, 'err-city', v => v.length > 0); break;
-              case 'donor-state': validateField(id, null, 'err-state', v => v.length > 0); break;
-              case 'donor-pincode': validateField(id, null, 'err-pincode', v => PIN_RE.test(v)); break;
-              case 'donor-pan': validateField(id, null, 'err-pan', v => PAN_RE.test(v.toUpperCase())); break;
-            }
-          }
-        });
-      });
-
-      // -- Form Submission --
-      donorForm.addEventListener('submit', async function(e) {
-        e.preventDefault();
-        if (isSubmitting) return;
-
-        hideAlert('step2Alert');
-
-        if (!validateAllFields()) {
-          showAlert('step2Alert', 'Please fill all required fields correctly before continuing.');
-          return;
-        }
-
-        isSubmitting = true;
-        step2Submit.disabled = true;
-        step2Submit.innerHTML = '<span class="spinner"></span> Submitting…';
-
-        const payload = {
-          amount: selectedAmount,
-          fullName: document.getElementById('donor-fullname').value.trim(),
-          mobile: document.getElementById('donor-mobile').value.trim(),
-          email: document.getElementById('donor-email').value.trim(),
-          address1: document.getElementById('donor-address1').value.trim(),
-          address2: document.getElementById('donor-address2').value.trim(),
-          city: document.getElementById('donor-city').value.trim(),
-          state: document.getElementById('donor-state').value,
-          pinCode: document.getElementById('donor-pincode').value.trim(),
-          pan: document.getElementById('donor-pan').value.trim().toUpperCase(),
-          whatsappOptIn: document.getElementById('donor-whatsapp').checked,
-          _submissionKey: submissionKey,
-        };
-
-        try {
-          const res = await fetch('/api/donate', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload),
-          });
-
-          const data = await res.json();
-
-          if (!res.ok || !data.success) {
-            // Handle validation errors from server
-            if (data.errors && data.errors.length) {
-              const msgs = data.errors.map(e => e.message).join('\n');
-              showAlert('step2Alert', msgs);
-            } else if (data.retryable) {
-              // Email failed but record saved - allow retry
-              showAlert('step2Alert', data.error || 'Submission partially failed. Please try again.');
-            } else {
-              showAlert('step2Alert', data.error || 'An error occurred. Please try again.');
-            }
-
-            isSubmitting = false;
-            step2Submit.disabled = false;
-            step2Submit.innerHTML = 'Continue to Payment →';
-            return;
-          }
-
-          // Success — go to Step 3
-          const donationRef = data.donationRef;
-          populateStep3(donationRef, payload);
-
-          // Generate a fresh submission key to prevent duplicate submissions
-          submissionKey = generateSubmissionKey();
-          isSubmitting = false;
-          step2Submit.disabled = false;
-          step2Submit.innerHTML = 'Continue to Payment →';
-
-          goToStep(3);
-
-        } catch (err) {
-          console.error('Submission error:', err);
-          showAlert('step2Alert', 'Network error. Please check your connection and try again.');
-          isSubmitting = false;
-          step2Submit.disabled = false;
-          step2Submit.innerHTML = 'Continue to Payment →';
-        }
-      });
-
-      // ----------------------------------------
-      // STEP 3: Payment / Confirmation
-      // ----------------------------------------
-
-      function populateStep3(donationRef, donor) {
-        document.getElementById('donationRefDisplay').textContent = donationRef;
-        document.getElementById('review-amount').textContent = formatINR(donor.amount);
-        document.getElementById('review-name').textContent = donor.fullName;
-        document.getElementById('review-email').textContent = donor.email;
-        document.getElementById('review-mobile').textContent = '+91 ' + donor.mobile;
-
-        // Show payment section or placeholder
-        if (PAYMENT_ENABLED && PAYMENT_CONFIG.qrImageUrl) {
-          document.getElementById('paymentSection').style.display = 'none';
-          document.getElementById('qrPaymentSection').style.display = 'block';
-
-          const qrImg = document.getElementById('qrCodeImage');
-          qrImg.src = PAYMENT_CONFIG.qrImageUrl;
-          qrImg.style.display = 'block';
-
-          if (PAYMENT_CONFIG.upiId) {
-            document.getElementById('qrUpiId').textContent = 'UPI: ' + PAYMENT_CONFIG.upiId;
-          }
-          if (PAYMENT_CONFIG.beneficiaryName) {
-            document.getElementById('qrBeneficiary').textContent = PAYMENT_CONFIG.beneficiaryName;
-          }
-
-          document.getElementById('step3Title').textContent = 'Complete Your Payment';
-          document.getElementById('step3Subtitle').textContent =
-            'Scan the QR code below to pay ' + formatINR(donor.amount) + ' to Kshamtalaya Foundation.';
-        } else {
-          document.getElementById('paymentSection').style.display = 'block';
-          document.getElementById('qrPaymentSection').style.display = 'none';
-        }
-      }
-
-      // Initialize
-      goToStep(1);
-
-    })();
-
-    /* ----------------------------------------
-       COMPLIANCE CERTIFICATE VIEWER MODAL
-       ---------------------------------------- */
-    (function() {
-      'use strict';
-
-      const CERTIFICATES_DATA = {
-        csr1: {
-          id: 'csr1',
-          title: 'Approval Letter for Form CSR-1',
-          badge: 'MCA Approved • Form CSR-1',
-          authority: 'Ministry of Corporate Affairs (RoC - Jaipur)',
-          ref: 'CSR00002738 (SRN: T14918551)',
-          pdfUrl: '/certificates/csr-registration.pdf',
-          filename: 'CSR-1_Registration_Kshamtalaya.pdf',
-        },
-        '80g': {
-          id: '80g',
-          title: '80G Tax Exemption Certificate',
-          badge: '50% Tax Relief • Section 80G',
-          authority: 'Income Tax Department, Govt of India (ITBA)',
-          ref: 'ITBA/EXM/F/EXM44/2025-26/1087166745(1)',
-          pdfUrl: '/certificates/80g-certificate.pdf',
-          filename: '80G_Certificate_Kshamtalaya.pdf',
-        },
-        '12a': {
-          id: '12a',
-          title: '12A Income Tax Registration',
-          badge: 'Charitable Trust • Section 12A / 12AA',
-          authority: 'Income Tax Department, Govt of India (ITBA)',
-          ref: 'ITBA/EXM/F/EXM44/2025-26/1087166735(1)',
-          pdfUrl: '/certificates/12aa-certificate.pdf',
-          filename: '12AA_Certificate_Kshamtalaya.pdf',
-        }
-      };
-
-      const certModal = document.getElementById('certModal');
-      const certModalBackdrop = document.getElementById('certModalBackdrop');
-      const certModalClose = document.getElementById('certModalClose');
-      const certModalBadge = document.getElementById('certModalBadge');
-      const certModalTitle = document.getElementById('certModalTitle');
-      const certModalAuthority = document.getElementById('certModalAuthority');
-      const certModalRef = document.getElementById('certModalRef');
-      const certModalIframe = document.getElementById('certModalIframe');
-      const certModalLoader = document.getElementById('certModalLoader');
-      const certModalNewTab = document.getElementById('certModalNewTab');
-      const certModalDownload = document.getElementById('certModalDownload');
-      const certTabs = document.querySelectorAll('[data-switch-cert]');
-
-      let currentCertId = 'csr1';
-      let loaderTimeout = null;
-
-      function updateModal(certId) {
-        const data = CERTIFICATES_DATA[certId];
-        if (!data) return;
-        currentCertId = certId;
-
-        if (certModalBadge) certModalBadge.textContent = data.badge;
-        if (certModalTitle) certModalTitle.textContent = data.title;
-        if (certModalAuthority) certModalAuthority.textContent = data.authority;
-        if (certModalRef) certModalRef.textContent = data.ref;
-        if (certModalNewTab) certModalNewTab.href = data.pdfUrl;
-        if (certModalDownload) {
-          certModalDownload.href = data.pdfUrl;
-          certModalDownload.setAttribute('download', data.filename);
-        }
-
-        // Update tabs active state
-        certTabs.forEach(tab => {
-          const isSelected = tab.getAttribute('data-switch-cert') === certId;
-          tab.classList.toggle('active', isSelected);
-          tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
-        });
-
-        // Show loader and update iframe src
-        if (certModalLoader) certModalLoader.classList.remove('hidden');
-        if (certModalIframe) {
-          // Setting src to PDF
-          certModalIframe.src = data.pdfUrl;
-        }
-
-        clearTimeout(loaderTimeout);
-        // Fallback hide loader after 3.5s in case iframe load event is suppressed
-        loaderTimeout = setTimeout(() => {
-          if (certModalLoader) certModalLoader.classList.add('hidden');
-        }, 3500);
-      }
-
-      function openModal(certId) {
-        if (!certModal) return;
-        updateModal(certId || 'csr1');
-        certModal.classList.add('active');
-        certModal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeModal() {
-        if (!certModal) return;
-        certModal.classList.remove('active');
-        certModal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-        clearTimeout(loaderTimeout);
-        if (certModalIframe) {
-          certModalIframe.src = '';
-        }
-      }
-
-      // Iframe load listener
-      if (certModalIframe && certModalLoader) {
-        certModalIframe.addEventListener('load', () => {
-          if (certModalIframe.src && certModalIframe.src !== 'about:blank' && !certModalIframe.src.endsWith('/')) {
-            certModalLoader.classList.add('hidden');
-          }
-        });
-      }
-
-      // Card buttons click
-      document.querySelectorAll('[data-open-cert]').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          e.preventDefault();
-          const certId = btn.getAttribute('data-open-cert');
-          openModal(certId);
-        });
-      });
-
-      // Tab switcher clicks
-      certTabs.forEach(tab => {
-        tab.addEventListener('click', (e) => {
-          e.preventDefault();
-          const certId = tab.getAttribute('data-switch-cert');
-          updateModal(certId);
-        });
-      });
-
-      // Close handlers
-      if (certModalClose) certModalClose.addEventListener('click', closeModal);
-      if (certModalBackdrop) certModalBackdrop.addEventListener('click', closeModal);
-
-      window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && certModal && certModal.classList.contains('active')) {
-          closeModal();
-        }
-      });
-
-      // Check URL params or hash on load (e.g. #csr1 or ?cert=80g)
-      const urlParams = new URLSearchParams(window.location.search);
-      const certParam = urlParams.get('cert') || (window.location.hash ? window.location.hash.replace('#', '') : null);
-      if (certParam && CERTIFICATES_DATA[certParam]) {
-        setTimeout(() => openModal(certParam), 300);
-      }
-
-    })();
-  </script>
+
 </body>
 </html>
